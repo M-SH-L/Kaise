@@ -1,0 +1,35 @@
+{
+  "id": "aadhaar-enrol",
+  "area": "identity-papers",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "aadhaar",
+  "stepPictures": ["search", "paper", "camera", "read", "keep", "download"],
+  "contacts": ["aadhaar", "aadhaar-online"],
+  "sources": [
+    {
+      "title": "UIDAI, page 1",
+      "url": "https://uidai.gov.in/contact-support/have-any-question/299-faqs/enrolment-update/enrolling-children.html",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "UIDAI, page 2",
+      "url": "https://mndc.uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "righttoinformation.wiki",
+      "url": "https://righttoinformation.wiki/apply-new-aadhaar-enrolment-2026",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

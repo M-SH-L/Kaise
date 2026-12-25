@@ -1,0 +1,35 @@
+{
+  "title": "Get a birth certificate",
+  "who": "For parents of a new baby.",
+  "needs": ["Birth paper from the hospital", "ID and address proof of the parents"],
+  "cost": "Free within 21 days",
+  "time": "Register within 21 days of the birth.",
+  "steps": [
+    {
+      "text": "Born in hospital? The hospital must report the birth."
+    },
+    {
+      "text": "Born at home? Tell the panchayat or municipality."
+    },
+    {
+      "text": "Ask for the registration number."
+    },
+    {
+      "text": "Check the spelling of every name.",
+      "warning": "Do this before it is final."
+    },
+    {
+      "text": "Collect the certificate. The first copy is free."
+    }
+  ],
+  "warnings": [
+    "Do not delay. This is now the main proof of birth.",
+    "Fake websites sell birth certificates. Real ones end in “dot gov dot in”."
+  ],
+  "problems": [
+    "21 to 30 days late? You pay a late fee.",
+    "More than 30 days late? You also need the District Registrar’s permission.",
+    "More than 1 year late? A magistrate must give an order."
+  ],
+  "searchWords": ["janam praman patra", "birth certificate", "janm", "baby registration"]
+}

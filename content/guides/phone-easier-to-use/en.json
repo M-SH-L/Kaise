@@ -1,0 +1,39 @@
+{
+  "title": "Make your phone easier to see and hear",
+  "who": "For older people, and anyone who finds it hard to see, hear or tap.",
+  "needs": ["An Android phone"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Open Settings, then “Accessibility”."
+    },
+    {
+      "text": "Bigger words? Open “Display and font size”. Move the slider."
+    },
+    {
+      "text": "Zoom any screen? Turn on “Magnification”."
+    },
+    {
+      "text": "Hear text read aloud? Turn on “Select to Speak”."
+    },
+    {
+      "text": "Cannot hear well? Try “Live Transcribe”. It shows speech as words."
+    }
+  ],
+  "warnings": ["Never give Accessibility permission to an unknown app. Fraud apps use it."],
+  "problems": [
+    "Cannot see the screen? “TalkBack” speaks everything you touch.",
+    "TalkBack changes how touch works. Try it with someone beside you.",
+    "Names change by brand. Ask the brand’s service centre."
+  ],
+  "searchWords": [
+    "bade akshar",
+    "font size",
+    "bada text",
+    "sunna",
+    "dekhna",
+    "talkback",
+    "accessibility"
+  ]
+}

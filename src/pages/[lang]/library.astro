@@ -1,7 +1,7 @@
 ---
 import Picture from '../../components/Picture.astro';
 import { guides as all, guidesIn, libraryCodes } from '../../content/guides.ts';
-import { sectionOf, sections } from '../../content/sections.ts';
+import { groupByArea, sectionOf, sections } from '../../content/sections.ts';
 import { lookOf } from '../../content/show.ts';
 import { guideWords } from '../../i18n/guide-words.ts';
 import { ui } from '../../i18n/ui.ts';
@@ -63,20 +63,25 @@ const searchText = (id: string) => {
             <section id={id}>
               <h2>{words.sections[id]}</h2>
               {here.length ? (
-                <ul class="tiles">
-                  {here.map(({ guide, text }) => (
-                    <li
-                      data-look={lookOf(guide)}
-                      data-guide={guide.id}
-                      data-words={searchText(guide.id)}
-                    >
-                      <a href={`/${code}/guides/${guide.id}/`}>
-                        <Picture name={guide.picture} />
-                        <span>{text.title}</span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
+                groupByArea(id, here).map(({ area, guides: group }) => (
+                  <>
+                    {area && <h3>{words.areas[area]}</h3>}
+                    <ul class="tiles">
+                      {group.map(({ guide, text }) => (
+                        <li
+                          data-look={lookOf(guide)}
+                          data-guide={guide.id}
+                          data-words={searchText(guide.id)}
+                        >
+                          <a href={`/${code}/guides/${guide.id}/`}>
+                            <Picture name={guide.picture} />
+                            <span>{text.title}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                ))
               ) : (
                 <p>{words.soon}</p>
               )}

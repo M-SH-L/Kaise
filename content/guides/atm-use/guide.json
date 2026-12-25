@@ -1,0 +1,35 @@
+{
+  "id": "atm-use",
+  "area": "bank-account",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "cash",
+  "stepPictures": ["read", "card", "tap", "password", "cash", "chat"],
+  "contacts": ["rbi-complaints"],
+  "sources": [
+    {
+      "title": "Reserve Bank of India, page 1",
+      "url": "https://www.rbi.org.in/scripts/faqview.aspx?id=75",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "oneindia.com",
+      "url": "https://www.oneindia.com/india/atm-users-alert-5-free-transactions-then-extra-charges-what-rbis-new-rules-mean-for-you-8273507.html",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Reserve Bank of India, page 2",
+      "url": "https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=3074",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

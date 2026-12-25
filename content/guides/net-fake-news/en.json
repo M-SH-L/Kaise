@@ -1,0 +1,30 @@
+{
+  "title": "Check if a forward is true",
+  "who": "For anyone who gets forwarded messages.",
+  "needs": ["Internet"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Stop before you share. Who said it first, and when?"
+    },
+    {
+      "text": "Look for it on two known news sites."
+    },
+    {
+      "text": "About the central government? Look at {site:fact-check}."
+    },
+    {
+      "text": "A picture? Hold it in Chrome. Search with Google Lens."
+    },
+    {
+      "text": "False? Tell the group kindly."
+    }
+  ],
+  "warnings": ["“Forwarded many times” is a warning sign."],
+  "problems": [
+    "Cannot check it? Do not share it.",
+    "The government site does not check private news or opinions."
+  ],
+  "searchWords": ["fake news", "jhoothi khabar", "forward", "whatsapp message sach", "fact check"]
+}

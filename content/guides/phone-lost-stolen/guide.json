@@ -1,0 +1,41 @@
+{
+  "id": "phone-lost-stolen",
+  "area": "phone",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "block",
+  "stepPictures": ["search", "sim", "building", "report", "sim", "block", "save-number"],
+  "contacts": ["sanchar-saathi", "mobile-company"],
+  "sources": [
+    {
+      "title": "Sanchar Saathi portal",
+      "url": "https://www.sancharsaathi.gov.in/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, find, secure or erase a lost device",
+      "url": "https://support.google.com/android/answer/6160491?hl=en-IN",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, IMEI tampering backgrounder, 23 Sep 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313715&lang=2&reg=48",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "ComplaintAdda CEIR guide",
+      "url": "https://complaintadda.com/en/blog/how-to-block-lost-stolen-mobile-ceir",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

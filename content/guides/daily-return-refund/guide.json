@@ -1,0 +1,53 @@
+{
+  "id": "daily-return-refund",
+  "area": "everyday",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "money-back",
+  "stepPictures": ["phone", "tap", "camera", "money-back", "mail", "call"],
+  "contacts": ["consumer", "consumer-case"],
+  "sources": [
+    {
+      "title": "Consumer Protection (E-Commerce) Rules, 2020",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, online shopping rules from 1 January 2027",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, consumer helpline and e-Jagriti",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026130774701.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Department of Consumer Affairs, helpline",
+      "url": "https://consumeraffairs.gov.in/pages/nch",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "National Consumer Helpline, Consumer Protection Act questions",
+      "url": "https://consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "RBI, BE(A)WARE booklet on frauds",
+      "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

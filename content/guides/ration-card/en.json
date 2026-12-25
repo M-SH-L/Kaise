@@ -1,0 +1,34 @@
+{
+  "title": "Get a ration card",
+  "who": "For families who need low-cost or free grain.",
+  "needs": ["Aadhaar of every family member", "The papers your state asks for"],
+  "cost": "Each state is different",
+  "time": "Each state is different",
+  "steps": [
+    {
+      "text": "Open {site:food}."
+    },
+    {
+      "text": "Choose “Apply for Ration Card”."
+    },
+    {
+      "text": "Pick your state. Each state has its own form."
+    },
+    {
+      "text": "Fill the form with every family member."
+    },
+    {
+      "text": "Then go to a ration shop for e-KYC."
+    },
+    {
+      "text": "Each member gives a fingerprint or an eye scan."
+    }
+  ],
+  "warnings": ["Install only the official Mera Ration app."],
+  "problems": [
+    "Fingerprint fails? Ask for the eye scan.",
+    "Moved for work? You can take grain in your new state too.",
+    "Need help? Call {phone:food}."
+  ],
+  "searchWords": ["rashan card", "ration", "ekyc", "one nation one ration", "anaaj"]
+}

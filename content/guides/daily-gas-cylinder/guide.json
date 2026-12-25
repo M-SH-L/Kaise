@@ -1,0 +1,59 @@
+{
+  "id": "daily-gas-cylinder",
+  "area": "everyday",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "gas",
+  "stepPictures": ["phone", "call", "call", "call", "parcel", "code"],
+  "contacts": ["gas-leak", "consumer"],
+  "sources": [
+    {
+      "title": "PIB, gas booking numbers of all three companies (2021)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1725944",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, Indane booking numbers (2021)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1744014&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "HP Gas, book a refill",
+      "url": "https://myhpgas.in/myHPGas/HPGas/BookRefill.aspx",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Bharat Gas, book by phone",
+      "url": "https://my.ebharatgas.com/BookCylinder/IVRS",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "IndianOil, LPG citizen charter, Sep 2026",
+      "url": "https://www.iocl.com/download/CitizenCharterofLPG21092026.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, 25-day gap for all homes, Sep 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308625&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "India.com, booking numbers",
+      "url": "https://www.india.com/photos/news/lpg-cylinder-refill-booking-how-to-book-bharatgas-indane-and-hp-gas-refills-through-whatsapp-ivrs-and-missed-call-amid-lpg-lpg-cylinder-shortage-484215/",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

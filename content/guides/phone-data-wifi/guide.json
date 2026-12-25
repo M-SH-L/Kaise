@@ -1,0 +1,29 @@
+{
+  "id": "phone-data-wifi",
+  "area": "phone",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "signal",
+  "stepPictures": ["settings", "signal", "phone", "settings", "people"],
+  "contacts": ["mobile-company", "android-help"],
+  "sources": [
+    {
+      "title": "Google, share a connection by hotspot",
+      "url": "https://support.google.com/android/answer/9059108?hl=en-IN",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, Data Saver",
+      "url": "https://support.google.com/pixelphone/answer/7055392",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

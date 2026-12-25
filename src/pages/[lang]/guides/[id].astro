@@ -52,6 +52,7 @@ const unchecked = code !== 'en' && !text.translation?.reviewers.length;
         <h1>{text.title}</h1>
         <p class="lead">{text.who}</p>
         {guide.status === 'draft' && <p class="note">{words.draft}</p>}
+        {guide.status === 'untested' && <p class="note">{words.untested}</p>}
       </div>
       <div class="actions">
         {urgentPhone && (
@@ -151,13 +152,16 @@ const unchecked = code !== 'en' && !text.translation?.reviewers.length;
     <section class="screen" id="help">
       <div class="middle">
         <h2>{words.official}</h2>
-        {help.map(({ phone, site }) => (
+        {help.map(({ name, phone, site, calledOn }) => (
           <p class="contact">
+            {/* Names are in English only for now. */}
+            {code === 'en' && help.length > 1 && <span>{name}</span>}
             {phone && (
               <a class="button" href={telephone(phone)}>
                 {words.call} <bdi>{phone}</bdi>
               </a>
             )}
+            {phone && !calledOn && <small>{words.notCalled}</small>}
             {site && (
               <a href={site} dir="ltr">
                 {siteName(site)}
@@ -176,14 +180,19 @@ const unchecked = code !== 'en' && !text.translation?.reviewers.length;
       <div class="middle">
         <h2>{ui[code].otherLanguages}</h2>
         <nav aria-label={ui[code].otherLanguages}>
-          <LanguageList except={code} {codes} {path} />
+          {/* A guide in one language only leads to the home page of the others. */}
+          {codes.length > 1 ? (
+            <LanguageList except={code} {codes} {path} />
+          ) : (
+            <LanguageList except={code} />
+          )}
         </nav>
         <div class="small">
           {unchecked && <p>{ui[code].unchecked}</p>}
           <p>{ui[code].notOfficial}</p>
           {guide.secrets && <p>{words.neverAsks}</p>}
           <p>
-            {words.checkedOn}: {checkedOn}
+            {guide.status === 'untested' ? words.readOn : words.checkedOn}: {checkedOn}
           </p>
           <details>
             <summary>{words.sources}</summary>

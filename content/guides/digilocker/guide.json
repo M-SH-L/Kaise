@@ -1,0 +1,23 @@
+{
+  "id": "digilocker",
+  "area": "identity-papers",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "file-locked",
+  "stepPictures": ["download", "password", "aadhaar", "search", "tap", "keep"],
+  "contacts": ["digilocker", "digilocker-help"],
+  "sources": [
+    {
+      "title": "DigiLocker",
+      "url": "https://www.digilocker.gov.in/assets/DIGILOCKER%20ASK%20EXPERT.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

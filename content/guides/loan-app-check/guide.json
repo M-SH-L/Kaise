@@ -1,0 +1,23 @@
+{
+  "id": "loan-app-check",
+  "area": "loans-savings-insurance",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "search",
+  "stepPictures": ["search", "website", "check", "read", "block"],
+  "contacts": ["rbi", "cyber-fraud"],
+  "sources": [
+    {
+      "title": "Press Information Bureau",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287195",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

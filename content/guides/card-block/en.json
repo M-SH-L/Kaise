@@ -1,0 +1,40 @@
+{
+  "title": "Lost your card or phone? Block it now",
+  "who": "For anyone who lost a card, or sees a payment they did not make.",
+  "needs": ["Another phone", "Your account number or linked phone number"],
+  "cost": "Blocking is free. A new card may cost money.",
+  "time": "Do it in the first few minutes.",
+  "steps": [
+    {
+      "text": "Open your bank app. Tap “Block Card”."
+    },
+    {
+      "text": "No app? Call the number on your passbook."
+    },
+    {
+      "text": "Ask them to block the card, UPI and net banking."
+    },
+    {
+      "text": "Write down the complaint number and the time."
+    },
+    {
+      "text": "Phone lost too? Ask your mobile company to block the SIM."
+    },
+    {
+      "text": "Money already gone? Call {phone:cyber-fraud}."
+    },
+    {
+      "text": "Ask for a new card. Set a new PIN.",
+      "warning": "Never share the new PIN."
+    }
+  ],
+  "warnings": [
+    "Do not search the internet for your bank’s number. Fake ones steal money.",
+    "Save your bank’s number today."
+  ],
+  "problems": [
+    "State Bank (SBI)? Call {phone:sbi}.",
+    "Bank does not help? Complain to it in writing first."
+  ],
+  "searchWords": ["atm card kho gaya", "card block", "card chori", "lost card", "stolen"]
+}

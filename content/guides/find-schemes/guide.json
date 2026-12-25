@@ -1,0 +1,29 @@
+{
+  "id": "find-schemes",
+  "area": "schemes-benefits",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "search",
+  "stepPictures": ["website", "tap", "report", "read", "tap"],
+  "contacts": ["myscheme"],
+  "sources": [
+    {
+      "title": "Press Information Bureau",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/sep/doc2022921106701.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "myScheme",
+      "url": "https://www.myscheme.gov.in/faqs",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

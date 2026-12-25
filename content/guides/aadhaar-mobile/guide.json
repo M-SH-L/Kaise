@@ -1,0 +1,29 @@
+{
+  "id": "aadhaar-mobile",
+  "area": "identity-papers",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "sim",
+  "stepPictures": ["help", "phone", "tap", "code", "camera", "check"],
+  "contacts": ["aadhaar"],
+  "sources": [
+    {
+      "title": "UIDAI, page 1",
+      "url": "https://uidai.gov.in/en/aadhaar-app-faq",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "UIDAI, page 2",
+      "url": "https://mndc.uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

@@ -39,3 +39,19 @@ export function sectionOf(area: Guide['area']): SectionId {
   if (!section) throw new Error(`No section has the area "${area}"`);
   return section.id;
 }
+
+/** A part with more guides than this gets a heading for each area. */
+const longPart = 12;
+
+/** The guides of one part, split by area when there are many. */
+export function groupByArea<T extends { guide: Pick<Guide, 'area'> }>(
+  id: SectionId,
+  guides: T[],
+): { area?: Guide['area']; guides: T[] }[] {
+  const areas: readonly Guide['area'][] =
+    sections.find((section) => section.id === id)?.areas ?? [];
+  if (guides.length <= longPart) return [{ guides }];
+  return areas
+    .map((area) => ({ area, guides: guides.filter(({ guide }) => guide.area === area) }))
+    .filter((group) => group.guides.length);
+}

@@ -1,0 +1,37 @@
+{
+  "title": "See your PF money",
+  "who": "For workers whose employer cuts PF from their pay.",
+  "needs": ["Aadhaar with a linked phone number", "The UMANG and AadhaarFaceRD apps"],
+  "cost": "Free",
+  "time": "A few minutes",
+  "steps": [
+    {
+      "text": "Install UMANG and AadhaarFaceRD from the Play Store."
+    },
+    {
+      "text": "In UMANG, open the EPFO services for UAN."
+    },
+    {
+      "text": "Choose activation. Type your Aadhaar and phone number."
+    },
+    {
+      "text": "Type the OTP.",
+      "warning": "Never share this OTP with anyone."
+    },
+    {
+      "text": "Take the face photo. The outline turns green."
+    },
+    {
+      "text": "See your PF at {site:epf-passbook}."
+    }
+  ],
+  "warnings": [
+    "PF services are free. Do not pay an agent or cyber cafe.",
+    "Never share your PF password or OTP."
+  ],
+  "problems": [
+    "No passbook? Your company may keep its own PF. Ask your employer.",
+    "Stuck? Call {phone:epfo}."
+  ],
+  "searchWords": ["pf balance", "uan activate", "provident fund", "pf kaise dekhe", "epfo"]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Link PAN with Aadhaar",
+  "who": "For people who got their PAN on or before 1 July 2017.",
+  "needs": ["PAN", "Aadhaar", "Your phone"],
+  "cost": "₹1,000 late fee",
+  "time": "The payment can take 4 to 5 working days to show.",
+  "steps": [
+    {
+      "text": "Open {site:income-tax}."
+    },
+    {
+      "text": "Tap “Link Aadhaar Status”. It may be linked already."
+    },
+    {
+      "text": "Not linked? Pay the fee through “e-Pay Tax”."
+    },
+    {
+      "text": "Open “Link Aadhaar”. Type your PAN and Aadhaar."
+    },
+    {
+      "text": "Type the OTP and submit.",
+      "warning": "Never share this OTP with anyone."
+    },
+    {
+      "text": "Check the status again after a few days."
+    }
+  ],
+  "warnings": [
+    "An unlinked PAN stops working. Tax refunds and bank work can get stuck.",
+    "Do not tap SMS links that say your PAN closes today."
+  ],
+  "problems": [
+    "Details do not match? Correct your PAN or Aadhaar first.",
+    "Some people need not link, such as those aged 80 or older.",
+    "Stuck? Call {phone:income-tax}."
+  ],
+  "searchWords": ["pan aadhaar link", "pan link", "pan band", "inoperative pan"]
+}

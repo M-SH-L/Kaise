@@ -1,0 +1,30 @@
+{
+  "title": "Free up space on a full phone",
+  "who": "For anyone whose phone says storage is full.",
+  "needs": ["An Android phone"],
+  "cost": "Free",
+  "time": "10 minutes",
+  "steps": [
+    {
+      "text": "Open Settings, then “Storage”."
+    },
+    {
+      "text": "Tap “Free up space”. Move files you do not need to Trash."
+    },
+    {
+      "text": "Delete apps you do not use."
+    },
+    {
+      "text": "In WhatsApp Settings, open “Storage and data”. Delete big videos."
+    },
+    {
+      "text": "Check that photos are saved in Google Photos."
+    }
+  ],
+  "warnings": [
+    "Deleting in Google Photos can delete the photo everywhere.",
+    "You do not need a paid cleaner app."
+  ],
+  "problems": ["Still full? Move files to a computer with a cable."],
+  "searchWords": ["storage full", "jagah khali", "memory full", "phone slow", "delete photos"]
+}

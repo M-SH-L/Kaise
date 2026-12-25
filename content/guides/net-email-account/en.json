@@ -1,0 +1,34 @@
+{
+  "title": "Make an email account",
+  "who": "For anyone who needs an email address for forms or jobs.",
+  "needs": ["A phone with internet", "Your phone number"],
+  "cost": "Free",
+  "time": "15 minutes",
+  "steps": [
+    {
+      "text": "Open the Gmail app. Choose “Create account”."
+    },
+    {
+      "text": "Type your name and birth date."
+    },
+    {
+      "text": "Pick a simple address with your name."
+    },
+    {
+      "text": "Make a strong password. Write it down at home.",
+      "warning": "Never share this password."
+    },
+    {
+      "text": "Add your own phone number. It helps you get back in."
+    },
+    {
+      "text": "To write an email, tap “Compose”."
+    },
+    {
+      "text": "To add a photo or paper, tap the clip sign."
+    }
+  ],
+  "warnings": ["Do not let a shop use its own phone number. You could lose the account."],
+  "problems": ["Name taken? Add a number to it.", "File too big? Over 25 MB goes as a link."],
+  "searchWords": ["gmail", "email id banana", "email bhejna", "google account"]
+}

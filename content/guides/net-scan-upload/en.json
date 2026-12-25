@@ -1,0 +1,36 @@
+{
+  "title": "Scan a paper with your phone",
+  "who": "For anyone filling in an online form.",
+  "needs": ["Your papers", "Good light", "The Google Drive app"],
+  "cost": "Free",
+  "time": "15 minutes",
+  "steps": [
+    {
+      "text": "Read the form first. What file type and size does it want?"
+    },
+    {
+      "text": "Open Google Drive. Tap the camera button."
+    },
+    {
+      "text": "Hold the phone over the paper. Take the picture."
+    },
+    {
+      "text": "Choose PDF or JPG. Give it a clear name."
+    },
+    {
+      "text": "Upload it to the form."
+    },
+    {
+      "text": "Open it once. Can you read it?"
+    }
+  ],
+  "warnings": [
+    "Do not put Aadhaar or bank papers on free converter sites.",
+    "At a cyber cafe, delete your files and sign out."
+  ],
+  "problems": [
+    "File too big? Scan it again in black and white.",
+    "A Common Service Centre can scan for a small fee."
+  ],
+  "searchWords": ["scan karna", "pdf banana", "photo upload", "form bharna", "document"]
+}

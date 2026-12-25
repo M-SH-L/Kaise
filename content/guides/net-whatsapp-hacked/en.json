@@ -1,0 +1,34 @@
+{
+  "title": "Get back a hacked WhatsApp",
+  "who": "For anyone who lost control of WhatsApp.",
+  "needs": ["Your SIM in your phone"],
+  "cost": "Free",
+  "time": "Minutes. It takes longer if the thief set a PIN.",
+  "steps": [
+    {
+      "text": "Does it still open? In “Linked devices”, log out every device."
+    },
+    {
+      "text": "Logged out? Type your number, then the code you get.",
+      "warning": "Never share this code or OTP."
+    },
+    {
+      "text": "Turn on two-step verification with your own PIN."
+    },
+    {
+      "text": "Phone your family. Tell them not to send money."
+    },
+    {
+      "text": "Cannot get in? Ask for help at {site:whatsapp-help}."
+    },
+    {
+      "text": "Report it at {site:cyber-fraud}. Keep screenshots."
+    }
+  ],
+  "warnings": ["Do not pay anyone who promises to get it back."],
+  "problems": [
+    "Money gone? Call {phone:cyber-fraud} and your bank at once.",
+    "No network on your SIM? Call your mobile company now."
+  ],
+  "searchWords": ["whatsapp hack ho gaya", "whatsapp chori", "account hacked", "whatsapp wapas"]
+}

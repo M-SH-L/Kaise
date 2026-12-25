@@ -1,0 +1,38 @@
+{
+  "title": "Change the phone number in Aadhaar",
+  "who": "For anyone whose Aadhaar has an old number, or none.",
+  "needs": [
+    "Your Aadhaar number",
+    "The new SIM, switched on",
+    "Your old number, if it still works"
+  ],
+  "cost": "₹75",
+  "time": "Up to 30 days",
+  "steps": [
+    {
+      "text": "Does your old number still work? If not, go to an Aadhaar centre."
+    },
+    {
+      "text": "Old number works? Open the official Aadhaar app."
+    },
+    {
+      "text": "Choose to update your mobile number."
+    },
+    {
+      "text": "Type the OTPs sent to your old and new numbers.",
+      "warning": "Never share an OTP with anyone."
+    },
+    {
+      "text": "Do the face check and pay."
+    },
+    {
+      "text": "Look in the app later. Your new number should show."
+    }
+  ],
+  "warnings": ["Nobody can link your number over a phone call. Such calls are fraud."],
+  "problems": [
+    "No number in Aadhaar before? The app cannot add one. Go to a centre.",
+    "Face check fails? Go to a centre."
+  ],
+  "searchWords": ["mobile number link aadhaar", "number badalna", "aadhaar phone number"]
+}

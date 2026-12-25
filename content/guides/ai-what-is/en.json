@@ -1,0 +1,30 @@
+{
+  "title": "What is AI?",
+  "who": "For anyone who keeps hearing about AI.",
+  "needs": ["Nothing"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "AI is a computer program. It learned from writing, pictures and sound."
+    },
+    {
+      "text": "You ask in normal words. It answers."
+    },
+    {
+      "text": "It is good at explaining, writing and translating."
+    },
+    {
+      "text": "It is weak at new facts, prices and law."
+    },
+    {
+      "text": "It can be wrong and still sound sure."
+    }
+  ],
+  "warnings": ["Do not use AI as your only help for health, money or law."],
+  "problems": [
+    "Not sure? Ask it something you already know.",
+    "Want to learn? The government has a free course, “YUVA AI for All”."
+  ],
+  "searchWords": ["ai kya hai", "artificial intelligence", "chatgpt", "gemini"]
+}

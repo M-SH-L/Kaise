@@ -48,7 +48,11 @@ export const guideSchema = z.strictObject({
   risk: z.enum(['normal', 'high']),
   urgent: z.boolean(),
   byState: z.boolean(),
-  status: z.enum(['draft', 'published']),
+  /**
+   * "untested": live, with a note that nobody has tried the steps or called every number.
+   * "published": a person has checked it.
+   */
+  status: z.enum(['draft', 'untested', 'published']),
   /** True when the task touches an OTP, PIN or password. The text must then say never to share it. */
   secrets: z.boolean(),
   /** Shown beside the guide's name. */

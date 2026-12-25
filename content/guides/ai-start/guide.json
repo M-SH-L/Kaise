@@ -1,0 +1,53 @@
+{
+  "id": "ai-start",
+  "area": "ai",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "ai",
+  "stepPictures": ["tap", "download", "mail", "chat", "help"],
+  "contacts": ["play-help"],
+  "sources": [
+    {
+      "title": "Google, use Gemini on Android",
+      "url": "https://support.google.com/gemini/answer/13275745?hl=en-GB&co=GENIE.Platform%3DAndroid",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, Gemini app languages and phones",
+      "url": "https://support.google.com/gemini/answer/14579026",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "OpenAI, ChatGPT free plan",
+      "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "OpenAI, terms of use",
+      "url": "https://openai.com/policies/row-terms-of-use/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Anthropic, get started with Claude",
+      "url": "https://support.claude.com/en/articles/8114491-get-started-with-claude",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google Play, cancel a subscription",
+      "url": "https://support.google.com/googleplay/answer/7018481",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

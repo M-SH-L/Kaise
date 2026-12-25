@@ -1,0 +1,50 @@
+{
+  "id": "fraud-signs",
+  "area": "fraud-complaints",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "alarm",
+  "stepPictures": [
+    "call",
+    "people",
+    "chat",
+    "payment",
+    "phone",
+    "work",
+    "money-stuck",
+    "file-locked"
+  ],
+  "contacts": ["cyber-fraud"],
+  "sources": [
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2020570&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "CERT-In",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&amp=&VLCODE=CIAD-2024-0050",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Sanchar Saathi",
+      "url": "https://sancharsaathi.gov.in/SancharSaathiDocuments/FakeTrafficChallan/FakeTrafficChallan.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

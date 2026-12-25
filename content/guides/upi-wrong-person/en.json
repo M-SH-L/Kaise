@@ -1,0 +1,31 @@
+{
+  "title": "Money sent to the wrong person",
+  "who": "For anyone who paid the wrong number or UPI ID.",
+  "needs": ["The transaction number (UTR)", "The date, amount and wrong ID"],
+  "cost": "Free",
+  "time": "Act the same day.",
+  "steps": [
+    {
+      "text": "Ask that person to send the money back."
+    },
+    {
+      "text": "Open the payment in your UPI app. Raise a complaint."
+    },
+    {
+      "text": "Call or visit your bank too."
+    },
+    {
+      "text": "Give the transaction number. Save the complaint number."
+    },
+    {
+      "text": "Your bank can ask the other bank."
+    }
+  ],
+  "warnings": ["Never scan a QR code or type a PIN to get money back."],
+  "problems": [
+    "There is no guarantee. The other person must agree to return it.",
+    "No answer in 30 days? Complain at {site:rbi-complaints}.",
+    "Were you tricked? That is fraud. Call {phone:cyber-fraud} now."
+  ],
+  "searchWords": ["galat number", "wrong upi", "galat payment", "paisa wapas", "wrong transfer"]
+}

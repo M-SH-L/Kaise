@@ -1,0 +1,29 @@
+{
+  "id": "phone-sims-in-my-name",
+  "area": "phone",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "sim",
+  "stepPictures": ["website", "tap", "code", "read", "block", "save-number"],
+  "contacts": ["sanchar-saathi", "mobile-company"],
+  "sources": [
+    {
+      "title": "Sanchar Saathi portal",
+      "url": "https://www.sancharsaathi.gov.in/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Internet Freedom Foundation on the 2026 SIM identity rules",
+      "url": "https://internetfreedom.in/a-face-scan-for-a-sim-new-biometric-telecom-rules-raise-serious-privacy-and-exclusion-concerns/",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

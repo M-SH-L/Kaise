@@ -1,0 +1,33 @@
+{
+  "title": "See a doctor online for free",
+  "who": "For anyone with a problem that is not an emergency.",
+  "needs": ["A phone with internet", "Old reports, if you have them"],
+  "cost": "Free",
+  "time": "15 minutes to a few hours",
+  "steps": [
+    {
+      "text": "Open {site:esanjeevani}. Go to the “Patient” section."
+    },
+    {
+      "text": "Register with your phone number."
+    },
+    {
+      "text": "Write what is wrong. Add photos of old reports."
+    },
+    {
+      "text": "Start the call. Stay on the page."
+    },
+    {
+      "text": "Tell the doctor when it started. Name your medicines."
+    },
+    {
+      "text": "Download the prescription."
+    }
+  ],
+  "warnings": ["Emergency? Do not wait. Call {phone:emergency} or go to hospital."],
+  "problems": [
+    "No doctor online? Hours are different in each state.",
+    "Cannot use it? Go to your nearest Ayushman Arogya Mandir."
+  ],
+  "searchWords": ["online doctor", "esanjeevani", "muft doctor", "telemedicine", "ilaj"]
+}

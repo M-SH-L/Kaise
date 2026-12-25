@@ -1,0 +1,29 @@
+{
+  "id": "daily-consumer-complaint",
+  "area": "everyday",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "report",
+  "stepPictures": ["mail", "call", "tell", "save-number", "wait", "website"],
+  "contacts": ["consumer", "consumer-case"],
+  "sources": [
+    {
+      "title": "Department of Consumer Affairs, helpline",
+      "url": "https://consumeraffairs.gov.in/pages/nch",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Consumer Arena, how to file",
+      "url": "https://consumerarena.in/how-to-file-consumer-complaint-india-helpline-1915-e-jagriti/",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

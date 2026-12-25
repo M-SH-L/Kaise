@@ -1,0 +1,42 @@
+{
+  "title": "Spot money frauds",
+  "who": "For everyone. Read this before you need it.",
+  "needs": ["Nothing"],
+  "cost": "Free",
+  "time": "3 minutes",
+  "steps": [
+    {
+      "text": "“Police” on a video call ask for money? Cut the call."
+    },
+    {
+      "text": "“Your relative is in trouble”? Call that relative yourself."
+    },
+    {
+      "text": "“Update KYC” with a link? Do not tap. Call your bank."
+    },
+    {
+      "text": "“Scan to get money”? A PIN only sends money."
+    },
+    {
+      "text": "“Install this app to get help”? They want to see your screen."
+    },
+    {
+      "text": "“Pay for this job”? Real employers never ask for money."
+    },
+    {
+      "text": "“Double your money fast”? It is a trap."
+    },
+    {
+      "text": "A file ending in “apk” on WhatsApp? Do not open it."
+    }
+  ],
+  "warnings": [
+    "Never share an OTP, PIN, CVV or password.",
+    "No bank, police or government office asks for them."
+  ],
+  "problems": [
+    "Already paid or shared a code? Call {phone:cyber-fraud} now.",
+    "Then ask your bank to block your card and account."
+  ],
+  "searchWords": ["thagi", "dhokha", "scam", "fraud", "digital arrest", "fake call", "otp"]
+}

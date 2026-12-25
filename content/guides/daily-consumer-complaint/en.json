@@ -1,0 +1,34 @@
+{
+  "title": "Complain about a shop or company",
+  "who": "For anyone cheated by a shop, company or service.",
+  "needs": ["The bill and proof of payment", "Messages and photos"],
+  "cost": "Free",
+  "time": "15 minutes to complain",
+  "steps": [
+    {
+      "text": "Write to the company first. Say what you want."
+    },
+    {
+      "text": "Not solved? Call {phone:consumer}, 8 am to 8 pm."
+    },
+    {
+      "text": "Give the company’s name and what happened."
+    },
+    {
+      "text": "Save the docket number."
+    },
+    {
+      "text": "The helpline asks the company to answer."
+    },
+    {
+      "text": "Still not solved? File a case at {site:consumer-case}."
+    }
+  ],
+  "warnings": ["File the case within two years."],
+  "problems": [
+    "You do not need a lawyer.",
+    "No fee for a case up to ₹5 lakh.",
+    "The helpline cannot punish a company. Only the commission can."
+  ],
+  "searchWords": ["consumer court", "dukan shikayat", "grahak", "company complaint", "upbhokta"]
+}

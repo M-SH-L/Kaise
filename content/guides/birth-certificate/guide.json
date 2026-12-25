@@ -1,0 +1,29 @@
+{
+  "id": "birth-certificate",
+  "area": "certificates",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": true,
+  "status": "untested",
+  "secrets": false,
+  "picture": "paper",
+  "stepPictures": ["building", "people", "save-number", "read", "paper"],
+  "contacts": ["births"],
+  "sources": [
+    {
+      "title": "Birth and death registration",
+      "url": "https://dc.crsorgi.gov.in/assets/download/FAQ_of_CRS_Latest.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "righttoinformation.wiki",
+      "url": "https://righttoinformation.wiki/birth-certificate-online-application-by-state",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

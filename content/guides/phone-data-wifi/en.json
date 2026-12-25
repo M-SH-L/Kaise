@@ -1,0 +1,33 @@
+{
+  "title": "Get online with Wi-Fi or mobile data",
+  "who": "For anyone going online on a phone.",
+  "needs": ["A SIM with data, or a Wi-Fi name and password"],
+  "cost": "Free, apart from your data pack",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Open Settings, then “Network and internet”."
+    },
+    {
+      "text": "Wi-Fi? Pick the name and type the password."
+    },
+    {
+      "text": "Mobile data? Swipe down from the top. Tap “Mobile data”."
+    },
+    {
+      "text": "Use less data? Turn on “Data Saver” in the same settings."
+    },
+    {
+      "text": "Share your internet? Swipe down and tap “Hotspot”."
+    }
+  ],
+  "warnings": [
+    "Do not do banking on free public Wi-Fi.",
+    "Hotspot uses data fast. Turn it off when you finish."
+  ],
+  "problems": [
+    "Not working? Turn on airplane mode for ten seconds, then turn it off.",
+    "Still not working? Check that your data pack is active."
+  ],
+  "searchWords": ["internet chalu", "wifi", "data", "hotspot", "net nahi chal raha"]
+}

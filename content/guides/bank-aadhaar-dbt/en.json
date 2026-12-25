@@ -1,0 +1,34 @@
+{
+  "title": "Get government money in your bank",
+  "who": "For people who get pension, scholarship, PM-KISAN or gas subsidy.",
+  "needs": ["Aadhaar", "Bank passbook", "The phone number linked to your bank"],
+  "cost": "Free",
+  "time": "A few days",
+  "steps": [
+    {
+      "text": "Go to your bank branch."
+    },
+    {
+      "text": "Say “I want Aadhaar seeding for DBT”."
+    },
+    {
+      "text": "Sign the consent form."
+    },
+    {
+      "text": "Wait a few days."
+    },
+    {
+      "text": "Check “Bank Seeding Status” at {site:aadhaar-online}."
+    },
+    {
+      "text": "The bank shown there gets the money."
+    }
+  ],
+  "warnings": ["Do not give your Aadhaar or fingerprint to people who come home."],
+  "problems": [
+    "Many accounts? Money goes to the last bank you linked.",
+    "Linking Aadhaar for KYC is not the same. Say “DBT” clearly.",
+    "You can also ask online at {site:npci}. Choose “Consumer”."
+  ],
+  "searchWords": ["dbt", "aadhaar seeding", "bank aadhaar link", "subsidy nahi aayi", "npci"]
+}

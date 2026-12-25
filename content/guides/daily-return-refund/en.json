@@ -1,0 +1,33 @@
+{
+  "title": "Return an item and get your money back",
+  "who": "For anyone who got a wrong, broken or fake item.",
+  "needs": ["The order number and bill", "Photos or a video"],
+  "cost": "Free if the item is wrong or broken",
+  "time": "A few days. A complaint can take a month.",
+  "steps": [
+    {
+      "text": "Open the app the same day. Find the order."
+    },
+    {
+      "text": "Tap “Return” or “Help”."
+    },
+    {
+      "text": "Add photos. Say what is wrong."
+    },
+    {
+      "text": "Ask for money, not app points."
+    },
+    {
+      "text": "Refused? Write to the grievance officer named on the site."
+    },
+    {
+      "text": "Still no? Call {phone:consumer}."
+    }
+  ],
+  "warnings": ["You never need a PIN or QR scan to get a refund. Never share an OTP."],
+  "problems": [
+    "Says “delivered” but nothing came? Ask for the delivery proof.",
+    "Still not solved? File a case at {site:consumer-case} within two years."
+  ],
+  "searchWords": ["return", "refund", "wapas", "kharab saman", "paise wapas", "online order"]
+}

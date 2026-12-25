@@ -1,0 +1,32 @@
+{
+  "title": "Lock your phone",
+  "who": "For everyone.",
+  "needs": ["An Android phone"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Open Settings. Find “Security” or “Lock screen”."
+    },
+    {
+      "text": "Choose “PIN”. Set at least six numbers.",
+      "warning": "Do not use your birth year."
+    },
+    {
+      "text": "Add your fingerprint or face, if you like."
+    },
+    {
+      "text": "Write the PIN on paper. Keep it at home."
+    }
+  ],
+  "warnings": [
+    "Never share your PIN with a caller or a shop.",
+    "Nobody can unlock your phone and keep your data by phone call."
+  ],
+  "problems": [
+    "Forgot the PIN? The phone must be erased.",
+    "Erasing removes everything that is not backed up.",
+    "First make sure you can open your Google account."
+  ],
+  "searchWords": ["phone lock", "pin bhul gaya", "pattern", "fingerprint", "lock bhul gaye"]
+}

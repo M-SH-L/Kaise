@@ -1,0 +1,29 @@
+{
+  "id": "ayushman-card",
+  "area": "schemes-benefits",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "doctor",
+  "stepPictures": ["website", "search", "aadhaar", "download", "building"],
+  "contacts": ["ayushman", "ayushman-online"],
+  "sources": [
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "National Health Authority",
+      "url": "https://nha.gov.in/Contact-Us",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

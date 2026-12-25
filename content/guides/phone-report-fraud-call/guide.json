@@ -1,0 +1,23 @@
+{
+  "id": "phone-report-fraud-call",
+  "area": "phone",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "report",
+  "stepPictures": ["block", "website", "tap", "report", "code"],
+  "contacts": ["sanchar-saathi", "cyber-fraud"],
+  "sources": [
+    {
+      "title": "Sanchar Saathi portal",
+      "url": "https://www.sancharsaathi.gov.in/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

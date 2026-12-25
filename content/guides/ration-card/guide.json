@@ -1,0 +1,53 @@
+{
+  "id": "ration-card",
+  "area": "identity-papers",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": true,
+  "status": "untested",
+  "secrets": false,
+  "picture": "farm",
+  "stepPictures": ["website", "tap", "map", "report", "people", "tap"],
+  "contacts": ["food"],
+  "sources": [
+    {
+      "title": "National Food Security portal",
+      "url": "https://nfsa.gov.in/portal/apply_ration_card",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Department of Food, page 1",
+      "url": "https://dfpd.gov.in/WriteReadData/CircularManagement/8e4e0815-9251-40b9-a72e-22ba172aaa84_100%20e-KYC%20and%20Adhaar%20Validation%20Advisory_compressed.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Department of Food, page 2",
+      "url": "https://dfpd.gov.in/WriteReadData/AnnualRecordUploadDocuments/43bf089b-73cc-4329-aeb6-c883d2f2ea55_Food%20AR%202025-26%20English.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 1",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335306&reg=1&lang=1",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 2",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=155580&ModuleId=3",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Food Department, Maharashtra",
+      "url": "https://mahafood.gov.in/en/grievance-redressal/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

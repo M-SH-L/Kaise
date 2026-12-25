@@ -1,0 +1,54 @@
+{
+  "id": "itr-file",
+  "area": "work-tax-pension",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "report",
+  "stepPictures": ["website", "read", "tap", "report", "check", "code"],
+  "contacts": ["income-tax"],
+  "sources": [
+    {
+      "title": "Income Tax Department, page 1",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Income Tax Department, page 2",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Income Tax Department, page 3",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/how-to-file-itr1-form-sahaj",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Income Tax Department, page 4",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-v-faqs30-days-timeline-e-verification-returns",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Income Tax Department, page 5",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Income Tax Department, page 6",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/check-refund-status",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30,
+  "changesOn": "2027-01-01"
+}

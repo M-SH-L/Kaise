@@ -1,0 +1,35 @@
+{
+  "title": "Check if a loan app is real",
+  "who": "For anyone thinking of a loan from an app.",
+  "needs": ["The name of the app"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Find the bank or lender’s name in the app.",
+      "warning": "No name? Do not use it."
+    },
+    {
+      "text": "Open {site:rbi}. Find the “Digital Lending Apps” list."
+    },
+    {
+      "text": "Is the app on the list? If not, stop."
+    },
+    {
+      "text": "Ask for the Key Fact Statement. It shows the full cost."
+    },
+    {
+      "text": "Say no when the app asks for contacts or photos."
+    }
+  ],
+  "warnings": [
+    "Real lenders do not ask for a fee before the loan.",
+    "A 7 day loan with huge charges is a trap."
+  ],
+  "problems": [
+    "On the list? Still read the costs.",
+    "Being threatened? Save proof and call {phone:cyber-fraud}.",
+    "Report illegal lenders at {site:sachet}."
+  ],
+  "searchWords": ["loan app", "karz", "udhar", "instant loan", "fake loan"]
+}

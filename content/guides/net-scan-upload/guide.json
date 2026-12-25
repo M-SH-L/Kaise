@@ -1,0 +1,29 @@
+{
+  "id": "net-scan-upload",
+  "area": "internet",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "camera",
+  "stepPictures": ["read", "camera", "paper", "keep", "website", "check"],
+  "contacts": ["drive-help"],
+  "sources": [
+    {
+      "title": "Google Drive, scan documents",
+      "url": "https://support.google.com/drive/answer/3145835?hl=en",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Income Tax Department, tips on scanning",
+      "url": "https://www.incometax.gov.in/iec/foportal/scanning-document",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

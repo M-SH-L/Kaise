@@ -1,0 +1,33 @@
+{
+  "title": "Move to a new phone",
+  "who": "For anyone changing phones, with photos and WhatsApp chats.",
+  "needs": ["Both phones and chargers", "Internet", "Your Google account"],
+  "cost": "Free, up to 15 GB",
+  "time": "1 to 3 hours. A first backup can take a day.",
+  "steps": [
+    {
+      "text": "Old phone: open Settings, “Google”, then “Backup”."
+    },
+    {
+      "text": "Tap “Back up now”."
+    },
+    {
+      "text": "In WhatsApp, open Settings, “Chats”, then “Chat backup”."
+    },
+    {
+      "text": "Switch on the new phone. Tap “Copy” when it asks."
+    },
+    {
+      "text": "Join the phones and wait until it says done."
+    },
+    {
+      "text": "Install WhatsApp with the same number. Choose “Restore”."
+    }
+  ],
+  "warnings": ["Do not erase the old phone until you check the new one."],
+  "problems": [
+    "WhatsApp chats come back only on the same number.",
+    "Check that both phones use the same Google account."
+  ],
+  "searchWords": ["naya phone", "data transfer", "backup", "whatsapp chat wapas", "phone badalna"]
+}

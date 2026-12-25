@@ -1,3 +1,4 @@
+import { readdirSync } from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
@@ -59,7 +60,7 @@ test('every guide is listed without scripts', async ({ browser }) => {
   });
   const page = await context.newPage();
   await page.goto('/en/library/');
-  await expect(page.locator('#sections a')).toHaveCount(3);
+  await expect(page.locator('#sections a')).toHaveCount(readdirSync('content/guides').length);
   await expect(page.getByRole('searchbox')).toBeHidden();
   await context.close();
 });
@@ -77,11 +78,12 @@ test('the home page leads to a part of the library, and has no dead ends', async
     });
     expect(spare, `${code} home fits`).toBeGreaterThanOrEqual(-2);
   }
-  await page.goto('/en/');
+  await page.goto('/hi/');
   await expect(page.locator('#guides li')).toHaveCount(4);
   // Parts with no guides yet say so and are not links.
-  await expect(page.locator('#guides li', { hasText: 'Coming soon' }).locator('a')).toHaveCount(0);
+  await expect(page.locator('#guides li', { hasText: 'जल्द आ रहा है' }).locator('a')).toHaveCount(0);
+  await page.goto('/en/');
   await page.getByRole('link', { name: 'Government and bank' }).click();
   await expect(page).toHaveURL(/\/en\/library\/#official$/);
-  await expect(page.locator('#official').getByRole('heading')).toBeInViewport();
+  await expect(page.locator('#official').getByRole('heading', { level: 2 })).toBeInViewport();
 });

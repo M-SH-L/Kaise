@@ -1,0 +1,23 @@
+{
+  "id": "net-recover-account",
+  "area": "internet",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "lock",
+  "stepPictures": ["website", "mail", "help", "code", "password", "save-number"],
+  "contacts": ["account-help"],
+  "sources": [
+    {
+      "title": "Google, account recovery tips",
+      "url": "https://support.google.com/accounts/answer/7299973?hl=en",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

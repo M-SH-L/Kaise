@@ -1,0 +1,40 @@
+{
+  "title": "Register to vote",
+  "who": "For Indian citizens aged 18 or above.",
+  "needs": [
+    "A new colour photo, white background",
+    "Proof of age, such as Aadhaar or birth certificate",
+    "Proof of address, such as Aadhaar or a power bill"
+  ],
+  "cost": "Free",
+  "time": "The official pages give no fixed time.",
+  "steps": [
+    {
+      "text": "Search your name at {site:voter-search}. You may already be on the list."
+    },
+    {
+      "text": "Not there? Open {site:voter}."
+    },
+    {
+      "text": "Choose Form 6. Fill in your details."
+    },
+    {
+      "text": "Upload your photo and papers."
+    },
+    {
+      "text": "Submit. Save the reference number."
+    },
+    {
+      "text": "Use it to track your application."
+    },
+    {
+      "text": "Approved? Download your digital voter card."
+    }
+  ],
+  "warnings": ["Do not register in two places.", "A false statement can bring a fine or jail."],
+  "problems": [
+    "No internet? Ask your booth level officer (BLO) for a paper form.",
+    "Some states are checking the whole list. Ask your BLO, or call {phone:voter}."
+  ],
+  "searchWords": ["voter id", "vote card", "matdata pehchan patra", "epic", "form 6"]
+}

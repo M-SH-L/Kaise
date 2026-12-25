@@ -1,0 +1,33 @@
+{
+  "title": "Make strong passwords",
+  "who": "For everyone with an online account.",
+  "needs": ["Your phone"],
+  "cost": "Free",
+  "time": "15 minutes",
+  "steps": [
+    {
+      "text": "Use a long password. Four words that do not go together work well."
+    },
+    {
+      "text": "Use a different one for email, bank and WhatsApp."
+    },
+    {
+      "text": "Save them in your phone, or in a book at home."
+    },
+    {
+      "text": "Open {site:google-security}. Follow the advice."
+    },
+    {
+      "text": "Turn on “2-Step Verification”. A thief then needs your phone too."
+    },
+    {
+      "text": "An app offers a passkey? Say yes."
+    }
+  ],
+  "warnings": [
+    "Never tell anyone an OTP or password, not even bank staff.",
+    "Do not use your name or birth date."
+  ],
+  "problems": ["Someone knows your password? Change your email password first."],
+  "searchWords": ["password", "strong password", "two step", "passkey", "account safe"]
+}

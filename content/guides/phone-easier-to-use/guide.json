@@ -1,0 +1,23 @@
+{
+  "id": "phone-easier-to-use",
+  "area": "phone",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "read",
+  "stepPictures": ["settings", "read", "search", "tell", "speak"],
+  "contacts": ["android-help"],
+  "sources": [
+    {
+      "title": "Google, Android accessibility",
+      "url": "https://support.google.com/accessibility/android/answer/6006564?hl=en",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

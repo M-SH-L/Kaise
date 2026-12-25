@@ -1,0 +1,33 @@
+{
+  "title": "Check if AI is right",
+  "who": "For everyone who uses AI.",
+  "needs": ["Internet"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Ask “Where did you get this? Give me the link.”"
+    },
+    {
+      "text": "Open the link. Does it say the same thing?"
+    },
+    {
+      "text": "Schemes, fees or dates? Check the government website."
+    },
+    {
+      "text": "Numbers? Do the sum again on a calculator."
+    },
+    {
+      "text": "Ask again in another way. Does the answer change?"
+    }
+  ],
+  "warnings": [
+    "Never call a help number that only an AI gave you.",
+    "For health, law or money, ask a real person first."
+  ],
+  "problems": [
+    "Cannot check it? Treat it as a guess.",
+    "If you argue, it may agree even when you are wrong."
+  ],
+  "searchWords": ["ai galat", "ai sach", "chatgpt wrong", "check answer"]
+}

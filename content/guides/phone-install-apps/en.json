@@ -1,0 +1,34 @@
+{
+  "title": "Install an app safely",
+  "who": "For anyone who wants to add an app.",
+  "needs": ["Internet", "A Google account"],
+  "cost": "Most apps are free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Open the Play Store. Search the name of the app."
+    },
+    {
+      "text": "Check who made it. Read some bad reviews."
+    },
+    {
+      "text": "Tap “Install”."
+    },
+    {
+      "text": "It asks for permissions? Say no to what it does not need."
+    },
+    {
+      "text": "Remove an app? Hold its icon and tap “Uninstall”."
+    }
+  ],
+  "warnings": [
+    "Never install a file ending in “apk” from WhatsApp or SMS.",
+    "Never turn off Play Protect because a caller says so."
+  ],
+  "problems": [
+    "Installed a bad app? Turn off the internet and remove it.",
+    "Then tell your bank from another phone.",
+    "Money gone? Call {phone:cyber-fraud}."
+  ],
+  "searchWords": ["app download", "app install", "play store", "app hatana", "uninstall"]
+}

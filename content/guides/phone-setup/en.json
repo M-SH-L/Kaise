@@ -1,0 +1,39 @@
+{
+  "title": "Set up a new Android phone",
+  "who": "For anyone with a new phone.",
+  "needs": ["The phone and charger", "Your SIM", "Internet"],
+  "cost": "Free",
+  "time": "30 to 60 minutes",
+  "steps": [
+    {
+      "text": "Charge the phone. Put in the SIM and switch it on."
+    },
+    {
+      "text": "Choose your language and tap “Start”."
+    },
+    {
+      "text": "Connect to Wi-Fi or mobile data."
+    },
+    {
+      "text": "Have an old phone? Choose to copy your things."
+    },
+    {
+      "text": "Sign in to your Google account, or make one."
+    },
+    {
+      "text": "Set a screen lock. A 6 digit PIN is safer than 4."
+    },
+    {
+      "text": "Open Settings and install any updates."
+    }
+  ],
+  "warnings": [
+    "Shop set it up for you? Change the password and PIN at home.",
+    "Never share your PIN or password with the shop."
+  ],
+  "problems": [
+    "Screens look different on each brand.",
+    "Asks for an old owner’s account? Return it to the seller."
+  ],
+  "searchWords": ["naya phone", "new mobile", "phone chalu karna", "android setup"]
+}

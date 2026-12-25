@@ -1,0 +1,47 @@
+{
+  "id": "epf-withdraw",
+  "area": "work-tax-pension",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "work",
+  "stepPictures": ["check", "website", "report", "code", "wait"],
+  "contacts": ["epfo", "epf-passbook"],
+  "sources": [
+    {
+      "title": "Gazette of India",
+      "url": "https://egazette.gov.in/WriteReadData/2026/273957.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 1",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338531&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "EPFO, page 1",
+      "url": "https://www.epfindia.gov.in/site_en/FAQ.php",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 2",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2136592&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "EPFO, page 2",
+      "url": "https://www.epfindia.gov.in/site_en/Help.php",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

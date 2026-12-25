@@ -1,0 +1,29 @@
+{
+  "id": "phone-install-apps",
+  "area": "phone",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "download",
+  "stepPictures": ["search", "read", "download", "block", "bin"],
+  "contacts": ["play-help", "cyber-fraud"],
+  "sources": [
+    {
+      "title": "Google, Play Protect",
+      "url": "https://support.google.com/android/answer/2812853?hl=en-IN",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "A. K. Singh, fake challan app guide",
+      "url": "https://advocateankitkumarsingh.in/blog-view.php?slug=rto-challan-apk-fraud-mparivahan-echallan-malware-otp-bank-safety-india",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

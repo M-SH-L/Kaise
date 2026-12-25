@@ -1,0 +1,40 @@
+{
+  "title": "Use your phone in your language",
+  "who": "For anyone who wants menus and typing in their language.",
+  "needs": ["An Android phone"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Open Settings. Search for “language”."
+    },
+    {
+      "text": "Pick your language. Drag it to the top."
+    },
+    {
+      "text": "Open the settings of the Google keyboard."
+    },
+    {
+      "text": "Tap “Languages”, then “Add keyboard”. Pick your language."
+    },
+    {
+      "text": "To switch while typing, hold the space bar."
+    },
+    {
+      "text": "To speak instead, tap the microphone on the keyboard."
+    }
+  ],
+  "warnings": ["Voice typing makes mistakes. Read the message before you send it."],
+  "problems": [
+    "Samsung: look under “General management”.",
+    "Redmi: look under “Additional settings”.",
+    "Voice typing does not work in every language."
+  ],
+  "searchWords": [
+    "bhasha badalna",
+    "hindi keyboard",
+    "language change",
+    "voice typing",
+    "hindi mein likhna"
+  ]
+}

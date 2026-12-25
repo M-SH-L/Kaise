@@ -1,0 +1,36 @@
+{
+  "title": "Find the real website",
+  "who": "For anyone looking for an office, bank or helpline.",
+  "needs": ["Internet"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Type a few clear words, like “ration card Bihar apply”."
+    },
+    {
+      "text": "See “Sponsored” or “Ad”? Someone paid for that place."
+    },
+    {
+      "text": "Government addresses end in “dot gov dot in”."
+    },
+    {
+      "text": "Bank addresses end in “dot bank dot in”."
+    },
+    {
+      "text": "Look for small spelling changes in the name."
+    },
+    {
+      "text": "Take help numbers from your card, bill or the official site."
+    }
+  ],
+  "warnings": [
+    "A lock sign does not prove that a site is honest.",
+    "Do not call a helpline number shown in search results."
+  ],
+  "problems": [
+    "Typed details into a fake site? Change that password. Call your bank.",
+    "Money gone? Call {phone:cyber-fraud}."
+  ],
+  "searchWords": ["fake website", "asli website", "google search", "customer care number"]
+}

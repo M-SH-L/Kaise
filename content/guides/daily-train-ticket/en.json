@@ -1,0 +1,42 @@
+{
+  "title": "Book a train ticket",
+  "who": "For anyone booking a reserved seat.",
+  "needs": [
+    "An IRCTC account linked with Aadhaar",
+    "Names and ages of passengers",
+    "UPI or a card"
+  ],
+  "cost": "The fare and a small fee",
+  "time": "15 minutes",
+  "steps": [
+    {
+      "text": "Install RailOne, or open {site:irctc}. Make an account."
+    },
+    {
+      "text": "Link your Aadhaar before the booking day."
+    },
+    {
+      "text": "Type from, to and the date. Pick a train."
+    },
+    {
+      "text": "“Available” means a seat. “WL” means a waiting list."
+    },
+    {
+      "text": "Add passengers. Check the names."
+    },
+    {
+      "text": "Pay.",
+      "warning": "Never give your password or OTP to an agent."
+    },
+    {
+      "text": "Save the ticket and the 10 digit PNR."
+    }
+  ],
+  "warnings": ["Carry your original photo ID on the train."],
+  "problems": [
+    "Booking opens 60 days before travel, at 8 am.",
+    "Tatkal opens one day before. AC at 10 am, non-AC at 11 am.",
+    "Stuck? Go to a railway counter, or call {phone:rail}."
+  ],
+  "searchWords": ["train ticket", "rail ticket", "irctc", "tatkal", "reservation", "pnr"]
+}

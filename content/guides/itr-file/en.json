@@ -1,0 +1,38 @@
+{
+  "title": "File your income tax return",
+  "who": "For people who earn above the tax-free limit, or want tax money back.",
+  "needs": ["PAN linked with Aadhaar", "Form 16 from your employer", "Bank account details"],
+  "cost": "Free. A late return costs ₹1,000 or ₹5,000.",
+  "time": "You can still file last year’s return until 31 December 2026.",
+  "steps": [
+    {
+      "text": "Log in at {site:income-tax}."
+    },
+    {
+      "text": "Open “AIS” and “Form 26AS”. Check your income and tax."
+    },
+    {
+      "text": "Go to “e-File”. Choose “File Income Tax Return”."
+    },
+    {
+      "text": "Pick your form. Most people with a salary use ITR-1."
+    },
+    {
+      "text": "Check every part, then submit."
+    },
+    {
+      "text": "Choose “e-Verify Now”.",
+      "warning": "Never share the OTP or your password."
+    }
+  ],
+  "warnings": [
+    "Do not claim something false, even if an agent says it is fine.",
+    "The tax office does not ask for card details by SMS or email."
+  ],
+  "problems": [
+    "Not verified within 30 days? A late fee may apply.",
+    "Made a mistake? You can correct the return until 31 March 2027.",
+    "Stuck? Call {phone:income-tax}."
+  ],
+  "searchWords": ["itr", "income tax return", "tax refund", "form 16", "aaykar"]
+}

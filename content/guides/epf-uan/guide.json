@@ -1,0 +1,47 @@
+{
+  "id": "epf-uan",
+  "area": "work-tax-pension",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "work",
+  "stepPictures": ["download", "tap", "aadhaar", "code", "camera", "money-back"],
+  "contacts": ["epfo", "epf-passbook"],
+  "sources": [
+    {
+      "title": "Press Information Bureau, page 1",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2120326&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "EPFO, page 1",
+      "url": "https://www.epfindia.gov.in/site_en/FAQ.php",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 2",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1523909&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 3",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2136592&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "EPFO, page 2",
+      "url": "https://www.epfindia.gov.in/site_en/Help.php",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

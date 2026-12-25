@@ -1,0 +1,31 @@
+{
+  "title": "Report a suspicious call or message",
+  "who": "For anyone who got one and has not lost money.",
+  "needs": ["The number, date and time", "A screenshot, if you have one"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Do not call back. Do not tap any link."
+    },
+    {
+      "text": "Open {site:sanchar-saathi}. Choose “Chakshu”."
+    },
+    {
+      "text": "Pick call, SMS or WhatsApp."
+    },
+    {
+      "text": "Say what happened."
+    },
+    {
+      "text": "Confirm with the OTP from the site.",
+      "warning": "Never share this OTP with a caller."
+    }
+  ],
+  "warnings": ["Money gone? This does not get it back. Call {phone:cyber-fraud} now."],
+  "problems": [
+    "Foreign call with an Indian number? Call {phone:foreign-call}.",
+    "Block the number. Tell your family about the trick."
+  ],
+  "searchWords": ["fraud call report", "chakshu", "fake call", "suspicious sms", "scam number"]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Phone lost or stolen? Block it",
+  "who": "For anyone whose phone is lost or stolen.",
+  "needs": ["The IMEI number, on the box or bill", "Your ID", "A copy of the police report"],
+  "cost": "Free, apart from the new SIM",
+  "time": "Block the SIM in minutes.",
+  "steps": [
+    {
+      "text": "From another phone, open Find Hub at {site:find-hub}. Lock your phone."
+    },
+    {
+      "text": "Call your mobile company. Block the SIM."
+    },
+    {
+      "text": "Tell your bank to stop UPI and mobile banking."
+    },
+    {
+      "text": "Report it to the police. Keep the copy."
+    },
+    {
+      "text": "Get a new SIM with the same number."
+    },
+    {
+      "text": "Open {site:sanchar-saathi}. Choose to block your lost mobile."
+    },
+    {
+      "text": "Save the Request ID. You need it to unblock."
+    }
+  ],
+  "warnings": [
+    "Do not go alone to the place on the map. Tell the police.",
+    "“Phone found” messages with a link are a trick. Never share a password."
+  ],
+  "problems": [
+    "OTP not coming on the new SIM? Try again the next day.",
+    "Found the phone? Unblock it with the same Request ID.",
+    "Money gone? Call {phone:cyber-fraud}."
+  ],
+  "searchWords": ["phone chori", "phone kho gaya", "imei block", "ceir", "lost mobile", "stolen"]
+}

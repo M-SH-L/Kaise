@@ -1,0 +1,35 @@
+{
+  "id": "daily-find-job",
+  "area": "everyday",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "work",
+  "stepPictures": ["website", "report", "search", "read", "building"],
+  "contacts": ["jobs", "overseas-work"],
+  "sources": [
+    {
+      "title": "National Career Service",
+      "url": "https://ncs.gov.in/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Sarkaritel, fake NCS offers",
+      "url": "https://www.sarkaritel.com/labour-ministry-warning-fake-national-career-service-job-offers/",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "External Affairs Ministry, FAQ for emigrants",
+      "url": "https://www.mea.gov.in/issues-of-intending-emigrants.htm",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

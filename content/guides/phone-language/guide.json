@@ -1,0 +1,47 @@
+{
+  "id": "phone-language",
+  "area": "phone",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "speak",
+  "stepPictures": ["settings", "tap", "phone", "tap", "tap", "speak"],
+  "contacts": ["android-help"],
+  "sources": [
+    {
+      "title": "Samsung, change language settings",
+      "url": "https://www.samsung.com/us/support/answer/ANS10001356/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Xiaomi, set a language on the Redmi 13C 5G",
+      "url": "https://www.mi.com/global/support/faq/details/KA-509256/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, change language on a Pixel phone",
+      "url": "https://support.google.com/pixelphone/answer/12571227?hl=en",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, type in a different language",
+      "url": "https://support.google.com/gboard/answer/7068494?hl=en",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, type with your voice",
+      "url": "https://support.google.com/gboard/answer/2781851?hl=en&co=GENIE.Platform%3DAndroid",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

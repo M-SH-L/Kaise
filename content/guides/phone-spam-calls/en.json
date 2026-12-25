@@ -1,0 +1,40 @@
+{
+  "title": "Stop sales calls and SMS",
+  "who": "For anyone tired of sales calls.",
+  "needs": ["Your phone and SIM"],
+  "cost": "Free",
+  "time": "5 minutes. It starts working in a few days.",
+  "steps": [
+    {
+      "text": "Call {phone:dnd}."
+    },
+    {
+      "text": "Choose to block all sales calls, or some kinds."
+    },
+    {
+      "text": "Wait a few days."
+    },
+    {
+      "text": "Still getting calls? Report each one within 7 days."
+    },
+    {
+      "text": "Give the number, the date and what they said."
+    }
+  ],
+  "warnings": [
+    "Blocking sales calls does not stop fraud calls. Never share an OTP.",
+    "A normal number that claims to be a bank is a warning sign."
+  ],
+  "problems": [
+    "You can also block a number from your call list.",
+    "Your mobile company’s app can turn this on too."
+  ],
+  "searchWords": [
+    "dnd",
+    "spam call",
+    "sales call",
+    "call band karna",
+    "faltu call",
+    "do not disturb"
+  ]
+}

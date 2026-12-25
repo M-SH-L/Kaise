@@ -1,0 +1,41 @@
+{
+  "title": "Start using WhatsApp",
+  "who": "For first-time users.",
+  "needs": ["A smartphone with internet", "A SIM that gets SMS"],
+  "cost": "Free, apart from data",
+  "time": "15 minutes",
+  "steps": [
+    {
+      "text": "Install WhatsApp from the Play Store."
+    },
+    {
+      "text": "Choose India. Type your number without a 0 in front."
+    },
+    {
+      "text": "Type the 6 digit code from the SMS.",
+      "warning": "Never share this code or any OTP."
+    },
+    {
+      "text": "Add your name and a photo."
+    },
+    {
+      "text": "Tap the new chat sign. Pick a person and type."
+    },
+    {
+      "text": "Hold the microphone to send your voice."
+    },
+    {
+      "text": "Tap the phone or camera sign to call."
+    }
+  ],
+  "warnings": [
+    "Whoever has your code can take your account.",
+    "Someone offers to “check your SIM” for you? They want your code."
+  ],
+  "problems": [
+    "No SMS? It can take 10 minutes. Then tap “Call me”.",
+    "From 1 January 2027, new accounts need their own SIM in the phone.",
+    "Leave a group? Tap its name, scroll down and tap “Exit”."
+  ],
+  "searchWords": ["whatsapp chalu karna", "whatsapp install", "whatsapp group", "voice message"]
+}

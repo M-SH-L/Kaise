@@ -1,0 +1,47 @@
+{
+  "id": "net-search-real-site",
+  "area": "internet",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "search",
+  "stepPictures": ["search", "alarm", "website", "building", "read", "card"],
+  "contacts": ["cyber-fraud", "sanchar-saathi"],
+  "sources": [
+    {
+      "title": ".IN Registry, who can use .gov.in",
+      "url": "https://registry.gov.in/faq",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "RBI, banks to move to .bank.in",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12837&Mode=0",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "RBI, BE(A)WARE booklet on frauds",
+      "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google Chrome, check a site",
+      "url": "https://support.google.com/chrome/answer/95617?hl=en&co=GENIE.Platform%3DAndroid",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Sanchar Saathi portal",
+      "url": "https://www.sancharsaathi.gov.in/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

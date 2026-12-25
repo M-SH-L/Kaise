@@ -1,0 +1,47 @@
+{
+  "id": "upi-wrong-person",
+  "area": "upi-online-banking",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "people",
+  "stepPictures": ["chat", "tap", "building", "save-number", "wait"],
+  "contacts": ["rbi-complaints", "npci"],
+  "sources": [
+    {
+      "title": "BHIM",
+      "url": "https://www.bhimupi.org.in/faq-s.html",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "NPCI",
+      "url": "https://npci.org.in/what-we-do/upi/dispute-redressal-mechanism",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Axis Bank",
+      "url": "https://application.axis.bank.in/webforms/axis-support/sub-issues/FND-Dispute-upi-6.aspx",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Reserve Bank of India, page 1",
+      "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Reserve Bank of India, page 2",
+      "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ai-own-language",
+  "area": "ai",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "speak",
+  "stepPictures": ["speak", "tell", "chat", "help"],
+  "contacts": ["gemini-help"],
+  "sources": [
+    {
+      "title": "Google, talk with Gemini Live",
+      "url": "https://support.google.com/gemini/answer/15274899",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google India, Gemini Live in nine Indian languages",
+      "url": "https://blog.google/intl/en-in/company-news/outreach-initiatives/google-for-india-2024-bringing-ai-to-every-indian-across-our-products/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, Gemini app languages and phones",
+      "url": "https://support.google.com/gemini/answer/14579026",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "OpenAI, ChatGPT menu languages",
+      "url": "https://help.openai.com/en/articles/8357869-changing-the-language-of-chatgpts-menus-and-controls",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

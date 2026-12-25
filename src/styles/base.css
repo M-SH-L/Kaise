@@ -66,6 +66,8 @@
   --field: #fff1cc;
   --on-field: var(--ink);
   --pop: var(--yellow);
+  /* A note stays visible on a yellow page. */
+  --caution-paper: var(--yellow);
 }
 
 [data-look='urgent'] {
@@ -98,6 +100,7 @@ body {
 
 h1,
 h2,
+h3,
 p,
 ul,
 dl,
@@ -543,6 +546,11 @@ dd {
 
 #sections h2 {
   font-size: calc(var(--size) * 1.375rem);
+}
+
+#sections h3 {
+  margin-block-start: 0.75rem;
+  font-size: 1.0625rem;
 }
 
 .library .picture {

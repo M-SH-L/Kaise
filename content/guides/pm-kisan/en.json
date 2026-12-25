@@ -1,0 +1,35 @@
+{
+  "title": "Get PM-KISAN money",
+  "who": "For farmer families who own farm land.",
+  "needs": ["Aadhaar", "Land papers", "A bank account linked to Aadhaar"],
+  "cost": "Free",
+  "time": "₹2,000 comes three times a year.",
+  "steps": [
+    {
+      "text": "Ask your block office if your state needs a Farmer ID."
+    },
+    {
+      "text": "Register at {site:pm-kisan}."
+    },
+    {
+      "text": "Get your land record added."
+    },
+    {
+      "text": "Link your bank account with Aadhaar."
+    },
+    {
+      "text": "Do e-KYC by OTP, fingerprint or face.",
+      "warning": "Never share the OTP with a caller."
+    },
+    {
+      "text": "Tap “Know Your Status” to see your payments."
+    }
+  ],
+  "warnings": ["Fake PM-KISAN apps come on WhatsApp. Install only from the Play Store."],
+  "problems": [
+    "Money stopped? Check e-KYC, the Aadhaar bank link and your land record.",
+    "Paid income tax last year? You cannot join.",
+    "Stuck? Call {phone:pm-kisan}."
+  ],
+  "searchWords": ["pm kisan", "kisan samman nidhi", "2000 rupaye", "farmer money", "kist"]
+}

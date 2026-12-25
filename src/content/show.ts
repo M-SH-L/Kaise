@@ -32,10 +32,11 @@ export function splitText(text: string, contacts: Map<string, Contact>): Piece[]
 }
 
 /**
- * Drafts are built everywhere except on the live site. Their helplines have not been called yet.
+ * Drafts are built everywhere except on the live site. Untested guides are live, with a note.
  * Cloudflare Pages gives the branch name while it builds.
  */
-export const showsDrafts = (branch: string | undefined) => branch !== 'main';
+export const showsGuide = (status: Guide['status'], branch: string | undefined) =>
+  branch !== 'main' || status !== 'draft';
 
 /**
  * A high-risk translation goes live only when people have checked it. Other machine translations
