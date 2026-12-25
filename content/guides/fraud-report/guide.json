@@ -1,0 +1,36 @@
+{
+  "id": "fraud-report",
+  "launch": true,
+  "byState": false,
+  "status": "published",
+  "checkedOn": "2026-12-25",
+  "area": "fraud-complaints",
+  "risk": "high",
+  "urgent": true,
+  "secrets": true,
+  "picture": "alarm",
+  "stepPictures": ["call-now", "tell", "block", "save-number", "report", "keep"],
+  "contacts": ["cyber-fraud", "rbi-complaints"],
+  "recheckDays": 30,
+  "changesOn": "2027-01-01",
+  "sources": [
+    {
+      "title": "How to report cyber fraud on 1930",
+      "url": "https://righttoinformation.wiki/cyber/report-cyber-fraud-1930",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "RBI: telling your bank about fraud",
+      "url": "https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "RBI Ombudsman, questions and answers",
+      "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ]
+}

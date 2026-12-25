@@ -1,0 +1,150 @@
+/*
+ * --main is Noto Sans, drawn to look alike in every script. Urdu uses Noto Nastaliq.
+ * --brand is Stack Sans Notch, for the logo. It has only Latin letters and the question mark,
+ * so the word itself comes from --main in other scripts.
+ * The files are cut down by scripts/make-fonts.ts, and each page downloads only its own script.
+ * Write :lang() with one language only. Chrome ignores a rule with a list, such as :lang(hi, mr).
+ * "fallback" keeps the phone's own font when the connection is slow.
+ */
+@font-face {
+  font-family: 'Kaise Brand';
+  src: url('/fonts/3/brand.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0020-007E, U+00B7, U+2013-2014, U+2018-201D, U+2026;
+}
+
+@font-face {
+  font-family: 'Kaise Latin';
+  src: url('/fonts/3/latin.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0020-007E, U+00B7, U+2013-2014, U+2018-201D, U+2026, U+20B9;
+}
+
+@font-face {
+  font-family: 'Kaise Devanagari';
+  src: url('/fonts/3/devanagari.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0900-097F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Bengali';
+  src: url('/fonts/3/bengali.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0964, U+0980-09FF, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Tamil';
+  src: url('/fonts/3/tamil.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0B80-0BFF, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Telugu';
+  src: url('/fonts/3/telugu.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0C00-0C7F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Gujarati';
+  src: url('/fonts/3/gujarati.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0A80-0AFF, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Kannada';
+  src: url('/fonts/3/kannada.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0C80-0CFF, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Odia';
+  src: url('/fonts/3/oriya.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0964, U+0B00-0B7F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Malayalam';
+  src: url('/fonts/3/malayalam.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0D00-0D7F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Punjabi';
+  src: url('/fonts/3/gurmukhi.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0964, U+0A00-0A7F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Urdu';
+  src: url('/fonts/3/arabic.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: fallback;
+  unicode-range: U+0600-06FF, U+200C-200D;
+}
+
+:root {
+  --main: 'Kaise Latin', system-ui, sans-serif;
+  --brand: 'Kaise Brand', var(--main);
+}
+
+:root:lang(hi),
+:root:lang(mr) {
+  --main: 'Kaise Latin', 'Kaise Devanagari', system-ui, sans-serif;
+}
+
+:root:lang(bn),
+:root:lang(as) {
+  --main: 'Kaise Latin', 'Kaise Bengali', system-ui, sans-serif;
+}
+
+:root:lang(ta) {
+  --main: 'Kaise Latin', 'Kaise Tamil', system-ui, sans-serif;
+}
+
+:root:lang(te) {
+  --main: 'Kaise Latin', 'Kaise Telugu', system-ui, sans-serif;
+}
+
+:root:lang(gu) {
+  --main: 'Kaise Latin', 'Kaise Gujarati', system-ui, sans-serif;
+}
+
+:root:lang(kn) {
+  --main: 'Kaise Latin', 'Kaise Kannada', system-ui, sans-serif;
+}
+
+:root:lang(or) {
+  --main: 'Kaise Latin', 'Kaise Odia', system-ui, sans-serif;
+}
+
+:root:lang(ml) {
+  --main: 'Kaise Latin', 'Kaise Malayalam', system-ui, sans-serif;
+}
+
+:root:lang(pa) {
+  --main: 'Kaise Latin', 'Kaise Punjabi', system-ui, sans-serif;
+}
+
+:root:lang(ur) {
+  --main: 'Kaise Latin', 'Kaise Urdu', system-ui, sans-serif;
+}

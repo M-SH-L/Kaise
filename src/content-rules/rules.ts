@@ -242,6 +242,9 @@ export function checkGuide(raw: RawGuide, contacts: Map<string, Contact>): Probl
   }
 
   const english = texts.get('en');
+  if (english && guide.stepPictures.length !== english.steps.length) {
+    inGuide(`has ${guide.stepPictures.length} step pictures for ${english.steps.length} steps`);
+  }
   for (const [code, text] of texts) {
     const where = at(`${code}.json`);
     checkText(text, where, contacts, problems);

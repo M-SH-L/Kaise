@@ -1,0 +1,11 @@
+---
+/** The logo is each language's word for "how?", with the question mark in our yellow. */
+interface Props {
+  how: string;
+}
+
+const { how } = Astro.props;
+---
+
+{how.slice(0, -1)}
+<span class="mark">{how.slice(-1)}</span>

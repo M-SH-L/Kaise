@@ -1,0 +1,35 @@
+{
+  "id": "upi-failed",
+  "launch": true,
+  "byState": false,
+  "status": "published",
+  "checkedOn": "2026-12-25",
+  "area": "upi-online-banking",
+  "risk": "high",
+  "urgent": false,
+  "secrets": true,
+  "picture": "money-stuck",
+  "stepPictures": ["wait", "payment", "money-back", "help", "save-number", "call"],
+  "contacts": ["rbi-complaints"],
+  "recheckDays": 90,
+  "sources": [
+    {
+      "title": "RBI: failed payments, questions and answers",
+      "url": "https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=3074",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "NPCI: UPI complaints",
+      "url": "https://npci.org.in/what-we-do/upi/dispute-redressal-mechanism",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "RBI Ombudsman, questions and answers",
+      "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ]
+}

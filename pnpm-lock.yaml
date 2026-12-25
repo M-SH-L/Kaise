@@ -24,6 +24,42 @@ importers:
       '@eslint/js':
         specifier: 10.0.1
         version: 10.0.1(eslint@10.17.0)
+      '@fontsource-variable/noto-nastaliq-urdu':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/noto-sans':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/noto-sans-bengali':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/noto-sans-devanagari':
+        specifier: 5.3.2
+        version: 5.3.2
+      '@fontsource-variable/noto-sans-gujarati':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/noto-sans-gurmukhi':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/noto-sans-kannada':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/noto-sans-malayalam':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/noto-sans-oriya':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/noto-sans-tamil':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/noto-sans-telugu':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/stack-sans-notch':
+        specifier: 5.3.1
+        version: 5.3.1
       '@playwright/test':
         specifier: 1.66.1
         version: 1.66.1
@@ -42,6 +78,9 @@ importers:
       prettier-plugin-astro:
         specifier: 1.1.2
         version: 1.1.2(prettier@3.10.3)
+      subset-font:
+        specifier: 2.10.0
+        version: 2.10.0
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -638,6 +677,42 @@ packages:
   '@eslint/plugin-kit@0.7.3':
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
+
+  '@fontsource-variable/noto-nastaliq-urdu@5.3.1':
+    resolution: {integrity: sha512-gvVyNlNfMAmpzUvkc4ha1/LdwpPvt0VooRuAsiNqOJUs204AUrajZosRvpQbnC2Hcqo7Hwa71y60VOU3h1v51w==}
+
+  '@fontsource-variable/noto-sans-bengali@5.3.1':
+    resolution: {integrity: sha512-FuG9twjYlDO7PGkWYx72FgDUmDx1O7BnUdejlBxWFi3vEJYs/nkm8zFWnKRedhZZEcZQFeLsst7yRS7mxJ0QqA==}
+
+  '@fontsource-variable/noto-sans-devanagari@5.3.2':
+    resolution: {integrity: sha512-ofAB91kO8Nxt/FbV7GPXBN/KLSC9Gi49/b13jbLMmhYeSxxK+LyAVfiYigFtm0WE0VwAuAv5UMYK5dYxvhjWCQ==}
+
+  '@fontsource-variable/noto-sans-gujarati@5.3.1':
+    resolution: {integrity: sha512-rTCy8yDftj1DVNVkjnn53WrD/8uGID/1R50szoEpGlCWXMp6DISyPjn/0QjGYE9ZF1zvf243NTa3y+GuGbvxXw==}
+
+  '@fontsource-variable/noto-sans-gurmukhi@5.3.1':
+    resolution: {integrity: sha512-sJBvfjjhtJFsNrKFznxpn3v1JA8qJBngmjnbv9YDTfGGq4HoCe5nF78LjAinD3HVEq+WZtoYlRR4ZSPp9SkYqg==}
+
+  '@fontsource-variable/noto-sans-kannada@5.3.1':
+    resolution: {integrity: sha512-IcFacNOr2pTRWCfwO8Do6WVnPyHVLRvox3CMKcuQdmEGWKQfQtgyev5KxY59OKW65X6zz+59uHDwMRW00mzpLg==}
+
+  '@fontsource-variable/noto-sans-malayalam@5.3.1':
+    resolution: {integrity: sha512-y9PyFrpualuL3NRYykRio1Nw2BA8EMssuUJVcYQ5wj6wMrTJVWjncj0dxHcXCDl+PNQyl4iXllG3v56RUhIinQ==}
+
+  '@fontsource-variable/noto-sans-oriya@5.3.1':
+    resolution: {integrity: sha512-/Z9W6fDl5iqSvmxl4BbwPMGvOuxgnqWMw92RQnZH4dicCkuf5mIeu/kOTN+qUH/bd6XsGBR0i3XlaBcU2lLynA==}
+
+  '@fontsource-variable/noto-sans-tamil@5.3.1':
+    resolution: {integrity: sha512-IShW2ZlFrjBB8vKvfre6Y/kQigbTJDy8r5xVb5UNIhzcH1DqSlBmzjvhoPB/ORcisVeDk6hdUGBsyypqnUsftg==}
+
+  '@fontsource-variable/noto-sans-telugu@5.3.1':
+    resolution: {integrity: sha512-6KKtX/y0NC8z9FqqE9oQdV53vCIxtfz8Vto+bdnCdVTmWKrHJDeyLMQwTNwkEtFh9tYzt4Wf9LhXp2OshH02kA==}
+
+  '@fontsource-variable/noto-sans@5.3.1':
+    resolution: {integrity: sha512-0gTcGz9cgdVkek5D/eg611+2tb+cksWMBU76i/FJZmBIUraTDUDJKRiyxWGneubCbOUY1aQURcNzvzMFJBvQug==}
+
+  '@fontsource-variable/stack-sans-notch@5.3.1':
+    resolution: {integrity: sha512-xl/Haej0odK4pouDRfj1yXz5qGBU4MTCJjh0osHgEd77V1tf9RqxnBufmuqxdi6/LtMzFMGjQQTbjwby8nvNKQ==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -1461,6 +1536,9 @@ packages:
     resolution: {integrity: sha512-KMReFUr0B4t+D+OBkjR3KYqvocp2XaSzO55UcB6mgQMd3KbcE+mWTyvVV7D/zsdEbNnV6acZUutkiHQXvTr1Rw==}
     engines: {node: '>= 8'}
 
+  argparse@2.0.1:
+    resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
+
   aria-query@5.3.2:
     resolution: {integrity: sha512-COROpnaoap1E2F000S62r6A60uHZnmlvomhfyT2DlTcrY1OrBKn2UhH7qn5wTC9zMvD0AY7csdPSNwKP+7WiQw==}
     engines: {node: '>= 0.4'}
@@ -1814,6 +1892,9 @@ packages:
     resolution: {integrity: sha512-Wp1zXWPVUPBmfoa3Cqc9ctaKuzKAV6uLstRqlR56kSjplf5uAce+qeyYym7F+PHbGTk+tCEdkCW6RD7DX/gBZw==}
     engines: {node: '>=20'}
 
+  fontverter@2.1.0:
+    resolution: {integrity: sha512-UhH5aYymXL1bM8V5CA88V+aUe5Ypxu810AYjepQpdk5mLb8SA3xs+HeSr/vUkhEBL9oLhWCx7ezuge6/mqpT0A==}
+
   fsevents@2.3.3:
     resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
@@ -1844,6 +1925,9 @@ packages:
 
   h3@1.15.11:
     resolution: {integrity: sha512-L3THSe2MPeBwgIZVSH5zLdBBU90TOxarvhK9d04IDY2AmVS8j2Jz2LIWtwsGOU3lu2I5jCN7FNvVfY2+XyF+mg==}
+
+  harfbuzzjs@1.6.4:
+    resolution: {integrity: sha512-T/PyfhVt1gGR2Tkf5KJUj1DQFkVBXHw552lS1iLEEDhV1Lukb3eq1pk2ov85kgbT2YUiZtJBTak9w+M7YgzUEQ==}
 
   hashery@1.5.1:
     resolution: {integrity: sha512-iZyKG96/JwPz1N55vj2Ie2vXbhu440zfUfJvSwEqEbeLluk7NnapfGqa7LH0mOsnDxTF85Mx8/dyR6HfqcbmbQ==}
@@ -2142,6 +2226,9 @@ packages:
   package-manager-detector@1.10.0:
     resolution: {integrity: sha512-FlC7wr4YYRfVyk1E3u3qwi7Vh6qVvPowYkHQSDEoSKCN0o0F7w0TzNfJSBb/1rwEQbU3c96Exx/2vMYiCIx+wQ==}
 
+  pako@1.0.11:
+    resolution: {integrity: sha512-4hLB8Py4zZce5s4yd9XzopqwVv/yGNhV1Bl8NTmCq1763HeK2+EwVTv+leGeL13Dnh2wfbqowVPXCIO0z4taYw==}
+
   path-browserify@1.0.1:
     resolution: {integrity: sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g==}
 
@@ -2348,6 +2435,9 @@ packages:
   strip-ansi@7.2.0:
     resolution: {integrity: sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==}
     engines: {node: '>=12'}
+
+  subset-font@2.10.0:
+    resolution: {integrity: sha512-aXgsM9K4JxDzZtCE7YaYsFGDaMwok6mwDi0yyAFelpA5UwX7DAAk/UgDVxIIHBf1mt3aGLf4EWtcetEHMl82Ww==}
 
   suf-log@2.5.3:
     resolution: {integrity: sha512-KvC8OPjzdNOe+xQ4XWJV2whQA0aM1kGVczMQ8+dStAO6KfEB140JEVQ9dE76ONZ0/Ylf67ni4tILPJB41U0eow==}
@@ -2742,6 +2832,10 @@ packages:
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
 
+  wawoff2@2.0.1:
+    resolution: {integrity: sha512-r0CEmvpH63r4T15ebFqeOjGqU4+EgTx4I510NtK35EMciSdcTxCw3Byy3JnBonz7iyIFZ0AbVo0bbFpEVuhCYA==}
+    hasBin: true
+
   which@2.0.2:
     resolution: {integrity: sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA==}
     engines: {node: '>= 8'}
@@ -2751,6 +2845,9 @@ packages:
     resolution: {integrity: sha512-Tb2FUhB4vUsGQlfSquQLYkApkuPAFQXGFzxWKHHumVz2dK+X1RUm/HnID4+TfIGYJ1kTcwOaCk/buYCEJr6YjQ==}
     engines: {node: '>=20.11'}
     hasBin: true
+
+  woff2sfnt-sfnt2woff@1.0.0:
+    resolution: {integrity: sha512-edK4COc1c1EpRfMqCZO1xJOvdUtM5dbVb9iz97rScvnTevqEB3GllnLWCmMVp1MfQBdF1DFg/11I0rSyAdS4qQ==}
 
   word-wrap@1.2.5:
     resolution: {integrity: sha512-BN22B5eaMMI9UMtjrGd5g5eCYPpCPDUy0FJXbYsaT5zYxjFOckS53SQDE3pWkVoWpHXVb3BrYcEN4Twa55B5cA==}
@@ -3339,6 +3436,30 @@ snapshots:
     dependencies:
       '@eslint/core': 1.2.1
       levn: 0.4.1
+
+  '@fontsource-variable/noto-nastaliq-urdu@5.3.1': {}
+
+  '@fontsource-variable/noto-sans-bengali@5.3.1': {}
+
+  '@fontsource-variable/noto-sans-devanagari@5.3.2': {}
+
+  '@fontsource-variable/noto-sans-gujarati@5.3.1': {}
+
+  '@fontsource-variable/noto-sans-gurmukhi@5.3.1': {}
+
+  '@fontsource-variable/noto-sans-kannada@5.3.1': {}
+
+  '@fontsource-variable/noto-sans-malayalam@5.3.1': {}
+
+  '@fontsource-variable/noto-sans-oriya@5.3.1': {}
+
+  '@fontsource-variable/noto-sans-tamil@5.3.1': {}
+
+  '@fontsource-variable/noto-sans-telugu@5.3.1': {}
+
+  '@fontsource-variable/noto-sans@5.3.1': {}
+
+  '@fontsource-variable/stack-sans-notch@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -4049,6 +4170,8 @@ snapshots:
       normalize-path: 3.0.0
       picomatch: 2.3.2
 
+  argparse@2.0.1: {}
+
   aria-query@5.3.2: {}
 
   assertion-error@2.0.1: {}
@@ -4484,6 +4607,11 @@ snapshots:
     dependencies:
       tiny-inflate: 1.0.3
 
+  fontverter@2.1.0:
+    dependencies:
+      wawoff2: 2.0.1
+      woff2sfnt-sfnt2woff: 1.0.0
+
   fsevents@2.3.3:
     optional: true
 
@@ -4514,6 +4642,8 @@ snapshots:
       radix3: 1.1.2
       ufo: 1.6.4
       uncrypto: 0.1.3
+
+  harfbuzzjs@1.6.4: {}
 
   hashery@1.5.1:
     dependencies:
@@ -4782,6 +4912,8 @@ snapshots:
   p-queue@10.0.0: {}
 
   package-manager-detector@1.10.0: {}
+
+  pako@1.0.11: {}
 
   path-browserify@1.0.1: {}
 
@@ -5054,6 +5186,12 @@ snapshots:
   strip-ansi@7.2.0:
     dependencies:
       ansi-regex: 6.6.0
+
+  subset-font@2.10.0:
+    dependencies:
+      fontverter: 2.1.0
+      harfbuzzjs: 1.6.4
+      p-limit: 3.1.0
 
   suf-log@2.5.3:
     dependencies:
@@ -5349,11 +5487,19 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
+  wawoff2@2.0.1:
+    dependencies:
+      argparse: 2.0.1
+
   which@2.0.2:
     dependencies:
       isexe: 2.0.0
 
   why-is-node-running@3.2.1: {}
+
+  woff2sfnt-sfnt2woff@1.0.0:
+    dependencies:
+      pako: 1.0.11
 
   word-wrap@1.2.5: {}
 

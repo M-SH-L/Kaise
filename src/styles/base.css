@@ -1,20 +1,65 @@
-/* Tokens from the plan's "Look" table. Phase 1 builds the full design system. */
+/*
+ * One idea per screen, centred at any width and height. See "Look" in the plan.
+ * No scroll snapping: it stops links inside a page from working on iPhones (WebKit bug 272079).
+ * Movement: only the press of a button and the slide to the next screen.
+ */
 :root {
   --ink: #1c1b1f;
   --quiet: #55535c;
-  --paper: #ffffff;
+  --white: #ffffff;
   --primary: #3a2e9e;
+  --yellow: #ffc93c;
+  --urgent: #b3261e;
   --caution-ink: #5c3b00;
   --caution-paper: #fff1cc;
-  --line-height: 1.75;
+
+  /* Colours of the page, changed by data-look. */
+  --field: var(--primary);
+  --on-field: var(--white);
+  --pop: var(--yellow);
+  --link: var(--primary);
+
+  --leading: 1.7;
+  --tight: 1.3;
+  /* Tamil and Malayalam words are long, so their headings are smaller. */
+  --size: 1;
+  --bar: 3.5rem;
+  --edge: max(1.25rem, env(safe-area-inset-left), env(safe-area-inset-right));
+  --press: 160ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 :root:lang(en) {
-  --line-height: 1.6;
+  --leading: 1.5;
+  --tight: 1.15;
 }
 
 :root:lang(ur) {
-  --line-height: 2.2;
+  --leading: 1.9;
+  --tight: 1.8;
+  --bar: 4.25rem;
+}
+
+:root:lang(ta),
+:root:lang(ml) {
+  --size: 0.84;
+}
+
+[data-look='papers'] {
+  --field: #e9e5ff;
+  --on-field: var(--ink);
+  --pop: #a797ff;
+}
+
+[data-look='money'] {
+  --field: #d9f5e4;
+  --on-field: var(--ink);
+  --pop: #55d08f;
+}
+
+[data-look='urgent'] {
+  --field: #ffe3dc;
+  --on-field: var(--ink);
+  --pop: #ff8a70;
 }
 
 *,
@@ -24,96 +69,587 @@
 }
 
 html {
+  color: var(--on-field);
+  background: var(--field);
+  scroll-padding-top: var(--bar);
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
   margin: 0;
-  color: var(--ink);
-  background: var(--paper);
-  font-family: system-ui, sans-serif;
+  font-family: var(--main);
   font-size: 1.125rem;
-  line-height: var(--line-height);
+  line-height: var(--leading);
 }
 
-main {
-  max-width: 40rem;
-  margin-inline: auto;
-  padding: 2.5rem 1rem 4rem;
-}
-
-h1 {
-  margin: 0;
-  color: var(--primary);
-  font-size: clamp(3rem, 16vw, 5rem);
-  line-height: 1.4;
-  overflow-wrap: break-word;
-}
-
-:root:lang(en) h1 {
-  line-height: 1.1;
-}
-
-:root:lang(ur) h1 {
-  line-height: 2;
-}
-
-h2 {
-  margin: 2.5rem 0 0.5rem;
-  font-size: 1.25rem;
-}
-
-p {
-  margin: 0 0 1rem;
-}
-
-a {
-  color: var(--primary);
-}
-
-:focus-visible {
-  outline: 3px solid var(--primary);
-  outline-offset: 2px;
-}
-
-.name {
-  margin: 0;
-  color: var(--quiet);
-}
-
-.tagline {
-  font-size: 1.375rem;
-  font-weight: 600;
-}
-
-.quiet {
-  color: var(--quiet);
-}
-
-.caution {
-  padding: 0.5rem 1rem;
-  color: var(--caution-ink);
-  background: var(--caution-paper);
-  border-radius: 0.5rem;
-}
-
-.languages {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
-  gap: 0.5rem;
+h1,
+h2,
+p,
+ul,
+dl,
+dd {
   margin: 0;
   padding: 0;
+}
+
+ul {
   list-style: none;
 }
 
-.languages a {
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid currentcolor;
+  outline-offset: 3px;
+}
+
+/* The bar at the top of every page */
+
+.bar {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0.75rem;
+  align-items: center;
+  min-height: var(--bar);
+  padding-inline: var(--edge);
+  background: var(--field);
+}
+
+.bar p {
+  max-width: 11rem;
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  text-wrap: balance;
+  text-align: center;
+}
+
+.bar a {
   display: flex;
   align-items: center;
   min-height: 3rem;
-  padding-inline: 1rem;
-  border: 1px solid #8a8792;
-  border-radius: 0.5rem;
-  line-height: 1.6;
   text-decoration: none;
+}
+
+.logo {
+  justify-self: start;
+  font-family: var(--brand);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+:root:lang(ur) .bar p {
+  line-height: 1.8;
+}
+
+:root:lang(ur) .logo {
+  padding-block-start: 0.375rem;
+  font-size: 1.1875rem;
+  line-height: 2.4;
+}
+
+.language {
+  grid-column: 3;
+  justify-self: end;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.mark {
+  margin-inline-start: 0.03em;
+  color: var(--yellow);
+}
+
+:root:not([data-look='brand']) .mark {
+  color: var(--primary);
+}
+
+/* A screen: the idea in the middle, the button under it */
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  min-height: calc(100vh - var(--bar));
+  min-height: calc(100svh - var(--bar));
+  padding: 1rem var(--edge) max(1.5rem, env(safe-area-inset-bottom));
+  text-align: center;
+}
+
+.middle {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 44rem;
+}
+
+.middle > * {
+  max-width: 100%;
+}
+
+h1,
+h2,
+.step {
+  font-family: var(--main);
+  font-size: calc(var(--size) * clamp(1.625rem, 1.1rem + 2.6vw, 2.75rem));
+  font-weight: 600;
+  line-height: var(--tight);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.how {
+  font-family: var(--brand);
+  font-size: calc(var(--size) * clamp(4.25rem, 23vmin, 13rem));
+}
+
+.lead {
+  max-width: 32rem;
+  font-size: clamp(1.125rem, 1rem + 0.6vw, 1.375rem);
+  text-wrap: balance;
+}
+
+.step + .lead {
+  margin-block-start: 0.75rem;
+  margin-inline: auto;
+}
+
+.small {
+  max-width: 34rem;
+  font-size: 0.9375rem;
+}
+
+.small > * + * {
+  margin-block-start: 0.5rem;
+}
+
+.count {
+  margin-block-end: 0.5rem;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: var(--leading);
+}
+
+.step a {
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.note {
+  display: inline-block;
+  padding: 0.375rem 1.25rem;
+  color: var(--caution-ink);
+  background: var(--caution-paper);
+  border-radius: 1.25rem;
+  text-wrap: balance;
+}
+
+.step ~ .note {
+  margin-block-start: 1rem;
+}
+
+/* Buttons */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  width: 100%;
+}
+
+.button {
+  display: inline-flex;
+  gap: 0.4em;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 22rem;
+  min-height: 3.75rem;
+  padding: 0.5rem 1.5rem;
+  color: var(--white);
+  background: var(--primary);
+  border: 2px solid transparent;
+  border-radius: 2rem;
+  font-family: var(--main);
+  font-size: 1.3125rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+:root:lang(ur) .count {
+  margin-block-end: 1rem;
+}
+
+:root:lang(ur) .button {
+  padding-block: 0;
+  line-height: 2.2;
+}
+
+[data-look='brand'] .screen:not(.paper) > .button {
+  color: var(--ink);
+  background: var(--yellow);
+}
+
+.button.urgent {
+  background: var(--urgent);
+}
+
+.button.second {
+  color: var(--ink);
+  background: transparent;
+  border-color: currentcolor;
+}
+
+/* Short lists */
+
+.list {
+  display: grid;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 34rem;
+}
+
+.list li {
+  padding: 1rem 1.25rem;
+  background: var(--white);
+  border-radius: 1.5rem;
+  font-size: 1.1875rem;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.5rem;
+  justify-content: center;
+}
+
+.facts > div {
+  max-width: 20rem;
+}
+
+dt {
+  font-size: 0.9375rem;
+}
+
+dd {
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.contact {
+  display: grid;
+  gap: 0.5rem;
+  justify-items: center;
+  width: 100%;
+}
+
+.contact > a:not(.button) {
+  padding-block: 0.5rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Pictures */
+
+.picture {
+  flex: none;
+  width: min(56vw, 26vh, 17rem);
+  height: auto;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Two buttons need the room. */
+.screen:has(.urgent) .picture {
+  width: min(44vw, 19vh, 17rem);
+}
+
+.picture .disc {
+  fill: var(--white);
+  stroke: none;
+}
+
+.picture .white {
+  fill: var(--white);
+}
+
+.picture .pop {
+  fill: var(--pop);
+}
+
+.picture .thick {
+  stroke-width: 6;
+}
+
+.picture .line-pop {
+  stroke-width: 8;
+}
+
+/* The home page */
+
+.paper {
+  color: var(--ink);
+  background: var(--white);
+}
+
+.tiles {
+  display: grid;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.tiles a {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  height: 100%;
+  padding: 0.75rem;
+  padding-inline-end: 1.25rem;
+  color: var(--ink);
+  background: var(--field);
+  border-radius: 2rem;
+  font-family: var(--main);
+  font-size: calc(var(--size) * 1.25rem);
+  font-weight: 600;
+  line-height: var(--tight);
+  text-align: start;
+  text-decoration: none;
+}
+
+.tiles li,
+.tiles span {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.tiles .picture {
+  width: 5.5rem;
+}
+
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  justify-content: center;
+  max-width: 34rem;
+}
+
+/* Names of languages use the phone's fonts, so this list does not download eleven of ours. */
+.languages a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 6.5rem;
+  min-height: 3rem;
+  padding-inline: 1.125rem;
+  color: var(--ink);
+  background: var(--white);
+  border: 2px solid transparent;
+  border-radius: 1.5rem;
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+summary {
+  padding-block: 0.75rem;
+  cursor: pointer;
+}
+
+details li {
+  padding-block: 0.5rem;
+}
+
+/* Wide screens: the button comes up to the idea, and guides stand side by side */
+
+@media (min-width: 48rem) and (min-height: 36rem) {
+  .screen {
+    gap: 2rem;
+    justify-content: center;
+  }
+
+  .middle {
+    flex: none;
+    gap: 1.75rem;
+  }
+
+  .tiles {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  .tiles a {
+    flex-direction: column;
+    padding: 1.5rem;
+    text-align: center;
+  }
+
+  .tiles .picture {
+    width: 9rem;
+  }
+}
+
+@media (min-width: 36rem) {
+  .bar p {
+    max-width: none;
+  }
+
+  .actions .button {
+    width: 18rem;
+  }
+}
+
+@media (max-width: 22rem) {
+  .tiles .picture {
+    width: 3.75rem;
+  }
+
+  .tiles a {
+    gap: 0.75rem;
+    padding-inline-end: 0.75rem;
+  }
+}
+
+/* Small phones: everything a little closer */
+
+@media (max-height: 42rem) {
+  .screen,
+  .middle {
+    gap: 0.875rem;
+  }
+
+  .screen {
+    padding-block: 0.5rem 1rem;
+  }
+
+  .list {
+    gap: 0.5rem;
+  }
+
+  .list li {
+    padding: 0.75rem 1rem;
+    font-size: 1.125rem;
+  }
+
+  .lead {
+    font-size: 1.125rem;
+  }
+}
+
+/* A phone held sideways: picture and words side by side */
+
+@media (max-height: 30rem) and (min-width: 36rem) {
+  :root:not(:lang(ur)) {
+    --bar: 3rem;
+  }
+
+  .screen,
+  .middle {
+    gap: 0.625rem;
+  }
+
+  h1:not(.how),
+  h2,
+  .step {
+    font-size: calc(var(--size) * 1.625rem);
+  }
+
+  .button {
+    min-height: 3rem;
+  }
+
+  .list {
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    max-width: none;
+  }
+
+  .screen > .middle:has(> .picture) {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 2rem;
+    align-content: center;
+    justify-items: center;
+  }
+
+  .screen .middle > .picture {
+    grid-row: 1 / span 4;
+    width: 44vh;
+  }
+
+  .tiles {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .tiles .picture {
+    width: 4rem;
+  }
+
+  .tiles a {
+    font-size: 1rem;
+  }
+}
+
+@media (hover: hover) {
+  .button:hover,
+  .tiles a:hover span,
+  .languages a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .button,
+  .tiles a,
+  .languages a {
+    transition: transform var(--press);
+  }
+
+  .button:active,
+  .tiles a:active,
+  .languages a:active {
+    transform: scale(0.97);
+  }
+}
+
+@media print {
+  .bar,
+  .button:not([href^='tel:']),
+  #languages nav {
+    display: none;
+  }
+
+  .screen {
+    min-height: 0;
+    break-inside: avoid;
+  }
+
+  .picture {
+    width: 6rem;
+  }
 }

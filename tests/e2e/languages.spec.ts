@@ -7,14 +7,25 @@ const site = 'https://kaise.mishaalshetty.com';
 for (const { code, dir, how, english } of languages) {
   test(`${english} page`, async ({ page }) => {
     let bytes = 0;
+    let lettering = 0;
     page.on('response', async (response) => {
-      bytes += (await response.body()).length;
+      const size = (await response.body()).length;
+      if (response.url().includes('/fonts/')) lettering += size;
+      else bytes += size;
     });
     await page.goto(`/${code}/`, { waitUntil: 'networkidle' });
 
     await expect(page.locator('html')).toHaveAttribute('lang', code);
     await expect(page.locator('html')).toHaveAttribute('dir', dir);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(how);
+
+    // "loaded" means the page draws letters with it, so this fails if a script falls back
+    // to the phone's own font.
+    const used = await page.evaluate(() =>
+      [...document.fonts].filter((font) => font.status === 'loaded').map((font) => font.family),
+    );
+    const own = used.filter((family) => !/Kaise (Brand|Latin)/.test(family));
+    expect(own, 'main font of this script').toHaveLength(code === 'en' ? 0 : 1);
 
     const alternates = await page
       .locator('link[rel="alternate"]')
@@ -31,7 +42,9 @@ for (const { code, dir, how, english } of languages) {
       );
     }
 
-    expect(bytes, 'page weight').toBeLessThan(100 * 1024);
+    expect(bytes, 'page weight').toBeLessThan(40 * 1024);
+    // Kept by the phone for a year. Slow connections show the phone's own letters meanwhile.
+    expect(lettering, 'lettering of one script, Latin and the logo').toBeLessThan(150 * 1024);
     const sideways = await page.evaluate(
       () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
     );

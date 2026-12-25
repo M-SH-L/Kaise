@@ -1,0 +1,29 @@
+{
+  "id": "aadhaar-download",
+  "launch": true,
+  "byState": false,
+  "status": "published",
+  "checkedOn": "2026-12-25",
+  "area": "identity-papers",
+  "risk": "high",
+  "urgent": false,
+  "secrets": true,
+  "picture": "aadhaar",
+  "stepPictures": ["website", "tap", "code", "file-locked", "password"],
+  "contacts": ["aadhaar-online", "aadhaar"],
+  "recheckDays": 90,
+  "sources": [
+    {
+      "title": "UIDAI: Aadhaar online services",
+      "url": "https://uidai.gov.in/en/aadhaar-online-services",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "UIDAI: password of e-Aadhaar",
+      "url": "https://uidai.gov.in/283-faqs/aadhaar-online-services/e-aadhaar/1891-what-is-the-password-of-e-aadhaar.html",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ]
+}

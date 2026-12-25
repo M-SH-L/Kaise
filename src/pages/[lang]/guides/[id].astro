@@ -1,0 +1,204 @@
+---
+import Picture from '../../../components/Picture.astro';
+import Words from '../../../components/Words.astro';
+import { contacts, guides } from '../../../content/guides.ts';
+import { leadSentence, lookOf, siteName, telephone } from '../../../content/show.ts';
+import { guideWords } from '../../../i18n/guide-words.ts';
+import { ui } from '../../../i18n/ui.ts';
+import Base from '../../../layouts/Base.astro';
+import LanguageList from '../../../layouts/LanguageList.astro';
+
+export function getStaticPaths() {
+  return guides.flatMap(({ guide, texts }) =>
+    [...texts].map(([code, text]) => ({
+      params: { lang: code, id: guide.id },
+      props: { guide, text, code, codes: [...texts.keys()] },
+    })),
+  );
+}
+
+const { guide, text, code, codes } = Astro.props;
+const words = guideWords[code];
+if (!words) throw new Error(`src/i18n/guide-words.ts has no words for "${code}"`);
+
+const path = `guides/${guide.id}/`;
+const help = guide.contacts.flatMap((id) => contacts.get(id) ?? []);
+const urgentPhone = guide.urgent && help.find(({ phone }) => phone)?.phone;
+const total = text.steps.length;
+const steps = text.steps.map(({ text: words, warning }) => {
+  const [lead, rest] = leadSentence(words);
+  return { lead, rest, warning };
+});
+const stepName = (n: number) =>
+  words.step.replace('{n}', String(n)).replace('{total}', String(total));
+const checkedOn = new Intl.DateTimeFormat(`${code}-IN-u-nu-latn`, { dateStyle: 'long' }).format(
+  new Date(`${guide.checkedOn}T12:00:00Z`),
+);
+const unchecked = code !== 'en' && !text.translation?.reviewers.length;
+---
+
+<Base
+  lang={code}
+  title={`${text.title} · Kaise`}
+  description={text.who}
+  {path}
+  {codes}
+  look={lookOf(guide)}
+>
+  <main>
+    <section class="screen">
+      <div class="middle">
+        <Picture name={guide.picture} />
+        <h1>{text.title}</h1>
+        <p class="lead">{text.who}</p>
+        {guide.status === 'draft' && <p class="note">{words.draft}</p>}
+      </div>
+      <div class="actions">
+        {urgentPhone && (
+          <a class="button urgent" href={telephone(urgentPhone)}>
+            {words.call} <bdi>{urgentPhone}</bdi>
+          </a>
+        )}
+        <a class:list={['button', urgentPhone && 'second']} href="#ready">
+          {words.start}
+        </a>
+      </div>
+    </section>
+
+    <section class="screen" id="ready">
+      <div class="middle">
+        <h2>{words.needs}</h2>
+        <ul class="list">
+          {text.needs.map((need) => (
+            <li>{need}</li>
+          ))}
+        </ul>
+        <dl class="facts">
+          <div>
+            <dt>{words.cost}</dt>
+            <dd>{text.cost}</dd>
+          </div>
+          <div>
+            <dt>{words.time}</dt>
+            <dd>{text.time}</dd>
+          </div>
+        </dl>
+      </div>
+      <a class="button" href="#step-1">
+        {words.next}
+      </a>
+    </section>
+
+    {steps.map((step, i) => (
+      <section class="screen" id={`step-${i + 1}`}>
+        <div class="middle">
+          <Picture name={guide.stepPictures[i] ?? guide.picture} />
+          <div>
+            <h2 class="count">{stepName(i + 1)}</h2>
+            <p class="step">
+              <Words text={step.lead} />
+            </p>
+            {step.rest && (
+              <p class="lead">
+                <Words text={step.rest} />
+              </p>
+            )}
+            {step.warning && (
+              <p class="note">
+                <Words text={step.warning} />
+              </p>
+            )}
+          </div>
+        </div>
+        <a class="button" href={i + 1 < total ? `#step-${i + 2}` : '#safe'}>
+          {words.next}
+        </a>
+      </section>
+    ))}
+
+    <section class="screen" id="safe">
+      <div class="middle">
+        <h2>{words.safe}</h2>
+        <ul class="list">
+          {text.warnings.map((warning) => (
+            <li>
+              <Words text={warning} />
+            </li>
+          ))}
+        </ul>
+      </div>
+      <a class="button" href="#problem">
+        {words.next}
+      </a>
+    </section>
+
+    <section class="screen" id="problem">
+      <div class="middle">
+        <h2>{words.problem}</h2>
+        <ul class="list">
+          {text.problems.map((problem) => (
+            <li>
+              <Words text={problem} />
+            </li>
+          ))}
+        </ul>
+      </div>
+      <a class="button" href="#help">
+        {words.next}
+      </a>
+    </section>
+
+    <section class="screen" id="help">
+      <div class="middle">
+        <h2>{words.official}</h2>
+        {help.map(({ phone, site }) => (
+          <p class="contact">
+            {phone && (
+              <a class="button" href={telephone(phone)}>
+                {words.call} <bdi>{phone}</bdi>
+              </a>
+            )}
+            {site && (
+              <a href={site} dir="ltr">
+                {siteName(site)}
+              </a>
+            )}
+          </p>
+        ))}
+        <p>{words.change}</p>
+      </div>
+      <a class="button second" href={`/${code}/#guides`}>
+        {words.allGuides}
+      </a>
+    </section>
+
+    <section class="screen" id="languages">
+      <div class="middle">
+        <h2>{ui[code].otherLanguages}</h2>
+        <nav aria-label={ui[code].otherLanguages}>
+          <LanguageList except={code} {codes} {path} />
+        </nav>
+        <div class="small">
+          {unchecked && <p>{ui[code].unchecked}</p>}
+          <p>{ui[code].notOfficial}</p>
+          {guide.secrets && <p>{words.neverAsks}</p>}
+          <p>
+            {words.checkedOn}: {checkedOn}
+          </p>
+          <details>
+            <summary>{words.sources}</summary>
+            <ul>
+              {guide.sources.map(({ title, url }) => (
+                <li>
+                  <a href={url} lang="en" dir="ltr">
+                    {title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>

@@ -1,16 +1,22 @@
 ---
+import Logo from '../components/Logo.astro';
 import Base from '../layouts/Base.astro';
 import LanguageList from '../layouts/LanguageList.astro';
 import { ui } from '../i18n/ui.ts';
 ---
 
-<Base lang="en" title="Kaise · Choose your language" description={ui.en.tagline}>
+<Base lang="en" title="Kaise · Choose your language" description={ui.en.tagline} bar={false}>
   <main>
-    <h1>How?</h1>
-    <p class="name">kaise</p>
-    <p class="tagline">Choose your language</p>
-    <nav aria-label="Languages">
-      <LanguageList />
-    </nav>
+    <section class="screen">
+      <div class="middle">
+        <h1 class="how">
+          <Logo how="How?" />
+        </h1>
+        <p class="lead">Choose your language</p>
+        <nav aria-label="Languages">
+          <LanguageList />
+        </nav>
+      </div>
+    </section>
   </main>
 </Base>

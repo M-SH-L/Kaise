@@ -4,17 +4,21 @@ import { languages, type LanguageCode } from '../i18n/languages.ts';
 interface Props {
   /** The language of this page, left out of the list. */
   except?: LanguageCode;
+  /** Languages to list. All of them unless given. */
+  codes?: LanguageCode[];
+  /** Path after the language code. */
+  path?: string;
 }
 
-const { except } = Astro.props;
+const { except, codes, path = '' } = Astro.props;
 ---
 
 <ul class="languages">
   {languages
-    .filter(({ code }) => code !== except)
+    .filter(({ code }) => code !== except && (!codes || codes.includes(code)))
     .map(({ code, native, dir }) => (
       <li>
-        <a href={`/${code}/`} lang={code} dir={dir} hreflang={code}>
+        <a href={`/${code}/${path}`} lang={code} dir={dir} hreflang={code}>
           {native}
         </a>
       </li>

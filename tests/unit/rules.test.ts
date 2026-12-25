@@ -59,6 +59,8 @@ const guide = {
   byState: false,
   status: 'published',
   secrets: true,
+  picture: 'alarm',
+  stepPictures: ['call-now'],
   contacts: ['fraud'],
   sources: [
     { title: 'Portal', url: 'https://cybercrime.gov.in', kind: 'official', readOn: '2026-12-25' },
@@ -178,6 +180,12 @@ describe('translation rules', () => {
       expect.objectContaining({ level: 'warning', where: expect.stringContaining('hi.json') }),
     ]);
   });
+});
+
+it('refuses a guide without one picture for each step', () => {
+  expect(errors({ guide: { stepPictures: ['call-now', 'keep'] } })).toContain(
+    'has 2 step pictures for 1 steps',
+  );
 });
 
 describe('contacts', () => {
