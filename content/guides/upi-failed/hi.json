@@ -35,8 +35,8 @@
   ],
   "searchWords": ["paisa kat gaya", "पैसे कट गए"],
   "translation": {
-    "status": "machine",
-    "reviewers": ["Mishaal"],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "e286511d7305"
   }
 }

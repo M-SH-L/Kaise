@@ -29,8 +29,8 @@
   "problems": ["आधार नंबर खो गया? वह इसी वेबसाइट पर मिल जाएगा।"],
   "searchWords": ["aadhaar download kaise kare", "आधार पासवर्ड"],
   "translation": {
-    "status": "machine",
-    "reviewers": ["Mishaal"],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "b8d78c2c7faa"
   }
 }
