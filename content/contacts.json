@@ -22,5 +22,21 @@
     "site": "https://uidai.gov.in",
     "source": "https://uidai.gov.in/en/aadhaar-online-services",
     "calledOn": null
+  },
+  {
+    "id": "aadhaar-online",
+    "name": "Aadhaar online (UIDAI)",
+    "phone": null,
+    "site": "https://myaadhaar.uidai.gov.in",
+    "source": "https://uidai.gov.in/en/aadhaar-online-services",
+    "calledOn": null
+  },
+  {
+    "id": "rbi-complaints",
+    "name": "Bank complaints (RBI)",
+    "phone": "14448",
+    "site": "https://cms.rbi.org.in",
+    "source": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf",
+    "calledOn": null
   }
 ]

@@ -1,0 +1,136 @@
+/*
+ * Our lettering: Anek and Noto Nastaliq Urdu, cut down by scripts/make-fonts.ts.
+ * Each page downloads only its own script. "fallback" keeps the phone's own font when the
+ * connection is slow, so words are never hidden for long.
+ */
+@font-face {
+  font-family: 'Kaise Latin';
+  src: url('/fonts/1/latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0020-007E, U+00B7, U+2013-2014, U+2018-201D, U+2026, U+20B9;
+}
+
+@font-face {
+  font-family: 'Kaise Devanagari';
+  src: url('/fonts/1/devanagari.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0900-097F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Bengali';
+  src: url('/fonts/1/bangla.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0964, U+0980-09FF, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Tamil';
+  src: url('/fonts/1/tamil.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0B80-0BFF, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Telugu';
+  src: url('/fonts/1/telugu.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0C00-0C7F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Gujarati';
+  src: url('/fonts/1/gujarati.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0A80-0AFF, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Kannada';
+  src: url('/fonts/1/kannada.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0C80-0CFF, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Odia';
+  src: url('/fonts/1/odia.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0964, U+0B00-0B7F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Malayalam';
+  src: url('/fonts/1/malayalam.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0D00-0D7F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Punjabi';
+  src: url('/fonts/1/gurmukhi.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0964, U+0A00-0A7F, U+200C-200D;
+}
+
+@font-face {
+  font-family: 'Kaise Urdu';
+  src: url('/fonts/1/urdu.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: fallback;
+  unicode-range: U+0600-06FF, U+200C;
+}
+
+:root {
+  --display: 'Kaise Latin', system-ui, sans-serif;
+}
+
+:root:lang(hi, mr) {
+  --display: 'Kaise Latin', 'Kaise Devanagari', system-ui, sans-serif;
+}
+
+:root:lang(bn, as) {
+  --display: 'Kaise Latin', 'Kaise Bengali', system-ui, sans-serif;
+}
+
+:root:lang(ta) {
+  --display: 'Kaise Latin', 'Kaise Tamil', system-ui, sans-serif;
+}
+
+:root:lang(te) {
+  --display: 'Kaise Latin', 'Kaise Telugu', system-ui, sans-serif;
+}
+
+:root:lang(gu) {
+  --display: 'Kaise Latin', 'Kaise Gujarati', system-ui, sans-serif;
+}
+
+:root:lang(kn) {
+  --display: 'Kaise Latin', 'Kaise Kannada', system-ui, sans-serif;
+}
+
+:root:lang(or) {
+  --display: 'Kaise Latin', 'Kaise Odia', system-ui, sans-serif;
+}
+
+:root:lang(ml) {
+  --display: 'Kaise Latin', 'Kaise Malayalam', system-ui, sans-serif;
+}
+
+:root:lang(pa) {
+  --display: 'Kaise Latin', 'Kaise Punjabi', system-ui, sans-serif;
+}
+
+:root:lang(ur) {
+  --display: 'Kaise Latin', 'Kaise Urdu', system-ui, sans-serif;
+}

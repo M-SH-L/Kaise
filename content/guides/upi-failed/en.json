@@ -1,0 +1,37 @@
+{
+  "title": "Payment failed, but money was cut",
+  "who": "For anyone who paid by UPI.",
+  "needs": ["The UPI app you paid with", "The date and the amount"],
+  "cost": "Free",
+  "time": "To a person: by the next day. To a shop: within 5 days.",
+  "steps": [
+    {
+      "text": "Wait a little. Do not pay again yet."
+    },
+    {
+      "text": "Open your UPI app and check the payment."
+    },
+    {
+      "text": "If it failed, the money comes back by itself."
+    },
+    {
+      "text": "Not back in time? Tap “Help” or “Raise Complaint”."
+    },
+    {
+      "text": "Save the complaint number."
+    },
+    {
+      "text": "Still not back? Call your bank and give that number.",
+      "warning": "Use the phone number on your bank card."
+    }
+  ],
+  "warnings": [
+    "Nobody needs your PIN to return money. Never share your PIN.",
+    "Do not search the internet for a UPI helpline. Fake ones steal money."
+  ],
+  "problems": [
+    "Money came back late? The bank must pay you ₹100 for each late day.",
+    "Not solved in 30 days? Complain at {site:rbi-complaints}."
+  ],
+  "searchWords": ["paisa kat gaya", "upi failed", "refund"]
+}

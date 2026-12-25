@@ -1,5 +1,8 @@
 ---
+import Logo from '../components/Logo.astro';
+import { guideWords } from '../i18n/guide-words.ts';
 import { languages, type LanguageCode } from '../i18n/languages.ts';
+import '../styles/fonts.css';
 import '../styles/base.css';
 
 interface Props {
@@ -8,28 +11,76 @@ interface Props {
   description: string;
   /** Path after the language code, such as "guides/pan-apply/". Empty for the home page. */
   path?: string;
+  /** Languages this page exists in. */
+  codes?: LanguageCode[];
+  /** Colours of the page. */
+  look?: 'brand' | 'papers' | 'money' | 'urgent';
+  /** The bar at the top. The language page has none. */
+  bar?: boolean;
 }
 
-const { lang, title, description, path = '' } = Astro.props;
+const {
+  lang,
+  title,
+  description,
+  path = '',
+  codes = languages.map(({ code }) => code),
+  look = 'brand',
+  bar = true,
+} = Astro.props;
 const language = languages.find((entry) => entry.code === lang);
+if (!language) throw new Error(`Unknown language "${lang}"`);
+const words = guideWords[lang];
+/** The file from fonts.css with this page's script, asked for early so words do not jump. */
+const fonts = {
+  Latin: 'latin',
+  Devanagari: 'devanagari',
+  Bengali: 'bangla',
+  Tamil: 'tamil',
+  Telugu: 'telugu',
+  Gujarati: 'gujarati',
+  Arabic: 'urdu',
+  Kannada: 'kannada',
+  Oriya: 'odia',
+  Malayalam: 'malayalam',
+  Gurmukhi: 'gurmukhi',
+};
 const url = (to: string) => new URL(to, Astro.site).href;
 ---
 
 <!doctype html>
-<html lang={lang} dir={language?.dir}>
+<html lang={lang} dir={language.dir} data-look={look}>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={url(Astro.url.pathname)} />
-    {languages.map(({ code }) => (
+    {codes.map((code) => (
       <link rel="alternate" hreflang={code} href={url(`/${code}/${path}`)} />
     ))}
     <link rel="alternate" hreflang="x-default" href={url(path ? `/en/${path}` : '/')} />
+    <link
+      rel="preload"
+      href={`/fonts/1/${fonts[language.script]}.woff2`}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
   </head>
   <body>
+    {bar && (
+      <header class="bar">
+        <a class="logo" href={`/${lang}/`}>
+          <Logo how={language.how} />
+        </a>
+        {words && <p>{words.notOfficial}</p>}
+        <a class="language" href="#languages">
+          {words?.language ?? 'Language'}
+        </a>
+      </header>
+    )}
     <slot />
   </body>
 </html>

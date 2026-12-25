@@ -1,8 +1,13 @@
 ---
-import Base from '../../layouts/Base.astro';
-import LanguageList from '../../layouts/LanguageList.astro';
+import Logo from '../../components/Logo.astro';
+import Picture from '../../components/Picture.astro';
+import { guidesIn } from '../../content/guides.ts';
+import { lookOf } from '../../content/show.ts';
+import { guideWords } from '../../i18n/guide-words.ts';
 import { languages } from '../../i18n/languages.ts';
 import { ui } from '../../i18n/ui.ts';
+import Base from '../../layouts/Base.astro';
+import LanguageList from '../../layouts/LanguageList.astro';
 
 export function getStaticPaths() {
   return languages.map((language) => ({ params: { lang: language.code }, props: { language } }));
@@ -10,21 +15,54 @@ export function getStaticPaths() {
 
 const { language } = Astro.props;
 const text = ui[language.code];
+const words = guideWords[language.code];
+const guides = guidesIn(language.code);
 ---
 
 <Base lang={language.code} title={`${language.how} · Kaise`} description={text.tagline}>
   <main>
-    <h1>{language.how}</h1>
-    <p class="name" lang="en" dir="ltr">
-      kaise
-    </p>
-    <p class="tagline">{text.tagline}</p>
-    <p>{text.comingSoon}</p>
-    {!language.checked && <p class="caution">{text.unchecked}</p>}
-    <p class="quiet">{text.notOfficial}</p>
-    <h2>{text.otherLanguages}</h2>
-    <nav aria-label={text.otherLanguages}>
-      <LanguageList except={language.code} />
-    </nav>
+    <section class="screen">
+      <div class="middle">
+        <h1 class="how">
+          <Logo how={language.how} />
+        </h1>
+        <p class="lead">{text.tagline}</p>
+        {!guides.length && <p>{text.comingSoon}</p>}
+      </div>
+      {words && guides.length > 0 && (
+        <a class="button" href="#guides">
+          {words.start}
+        </a>
+      )}
+      <p class="small">{text.notOfficial}</p>
+    </section>
+
+    {words && guides.length > 0 && (
+      <section class="screen paper" id="guides">
+        <div class="middle">
+          <h2>{words.help}</h2>
+          <ul class="tiles">
+            {guides.map(({ guide, text: { title } }) => (
+              <li data-look={lookOf(guide)}>
+                <a href={`/${language.code}/guides/${guide.id}/`}>
+                  <Picture name={guide.picture} />
+                  <span>{title}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    <section class="screen" id="languages">
+      <div class="middle">
+        <h2>{text.otherLanguages}</h2>
+        <nav aria-label={text.otherLanguages}>
+          <LanguageList except={language.code} />
+        </nav>
+        {!language.checked && <p class="small">{text.unchecked}</p>}
+      </div>
+    </section>
   </main>
 </Base>

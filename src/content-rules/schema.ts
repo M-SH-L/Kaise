@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { pictures } from './pictures.ts';
 
 const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'use small letters, digits and hyphens');
 const date = z.iso.date();
@@ -50,6 +51,10 @@ export const guideSchema = z.strictObject({
   status: z.enum(['draft', 'published']),
   /** True when the task touches an OTP, PIN or password. The text must then say never to share it. */
   secrets: z.boolean(),
+  /** Shown beside the guide's name. */
+  picture: z.enum(pictures),
+  /** One picture for each step, in order. */
+  stepPictures: z.array(z.enum(pictures)).min(1),
   contacts: z.array(id).min(1, 'needs at least one contact'),
   sources: z
     .array(

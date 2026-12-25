@@ -1,0 +1,38 @@
+{
+  "title": "Lost money to fraud? Act now",
+  "who": "For anyone cheated by phone, UPI, card or internet.",
+  "needs": ["Any phone", "The amount, date and time", "The transaction number from the SMS"],
+  "cost": "Free",
+  "time": "Call now. Every hour matters.",
+  "steps": [
+    {
+      "text": "Call {phone:cyber-fraud} now."
+    },
+    {
+      "text": "Say your bank, the amount and the time."
+    },
+    {
+      "text": "Call your bank. Ask them to block your card and UPI.",
+      "warning": "Use the phone number on your bank card."
+    },
+    {
+      "text": "Save the report number that comes by SMS."
+    },
+    {
+      "text": "Finish your report at {site:cyber-fraud}."
+    },
+    {
+      "text": "Keep every message and call record. Do not delete them."
+    }
+  ],
+  "warnings": [
+    "{phone:cyber-fraud} staff never ask for your PIN, OTP or password.",
+    "Someone wants a fee to get your money back? That is fraud too."
+  ],
+  "problems": [
+    "Line busy? Keep calling, and report on the website too.",
+    "Bank did not help in 30 days? Complain at {site:rbi-complaints}.",
+    "Shared your PIN or OTP? Report it anyway."
+  ],
+  "searchWords": ["fraud", "cyber crime", "thagi"]
+}

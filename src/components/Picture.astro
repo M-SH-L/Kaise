@@ -1,0 +1,175 @@
+---
+import type { PictureName } from '../content-rules/pictures.ts';
+
+interface Props {
+  name: PictureName;
+}
+
+const { name } = Astro.props;
+const onPhone = [
+  'tap',
+  'code',
+  'payment',
+  'help',
+  'save-number',
+  'call',
+  'call-now',
+  'money-stuck',
+].includes(name);
+---
+
+{/* Drawn for Kaise. The words beside a picture always say the same thing, so it is hidden from
+    screen readers. Colours come from the area: see .picture in base.css. */}
+<svg class="picture" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+  <circle class="disc" cx="80" cy="80" r="78"></circle>
+  {onPhone && <rect class="white" x="47" y="18" width="66" height="124" rx="14" />}
+  {onPhone && <path d="M73 131h14" />}
+  {name === 'aadhaar' && (
+    <>
+      <rect class="white" x="26" y="46" width="108" height="70" rx="10" />
+      <circle class="pop" cx="54" cy="73" r="10" />
+      <path class="pop" d="M38 102c0-20 32-20 32 0z" />
+      <path d="M84 68h34M84 84h22M84 100h34" />
+    </>
+  )}
+  {name === 'money-stuck' && (
+    <>
+      <path class="line-pop" d="M80 40v32M80 88v2" />
+      <circle class="pop" cx="112" cy="104" r="26" />
+      <path d="M103 93h19M103 101h19M107 93c14 0 14 16 0 16h-4l13 12" />
+    </>
+  )}
+  {name === 'alarm' && (
+    <>
+      <path class="pop" d="M80 28l56 98H24z" />
+      <path d="M80 64v28M80 108v1" class="thick" />
+    </>
+  )}
+  {name === 'website' && (
+    <>
+      <rect class="white" x="24" y="38" width="112" height="84" rx="12" />
+      <path d="M24 62h112" />
+      <path d="M38 50h1M50 50h1" />
+      <rect class="pop" x="40" y="76" width="80" height="20" rx="10" />
+      <path d="M54 86h34" />
+    </>
+  )}
+  {name === 'tap' && (
+    <>
+      <rect class="pop" x="57" y="60" width="46" height="20" rx="10" />
+      <path d="M59 38h28" />
+      <path
+        class="white"
+        d="M88 118V84a7 7 0 0 1 14 0v18l20 5c6 2 8 6 7 12l-3 21a6 6 0 0 1-6 5H98a8 8 0 0 1-6-3l-14-18c-5-8 4-13 10-6z"
+      />
+    </>
+  )}
+  {name === 'code' && (
+    <>
+      <path
+        class="pop"
+        d="M36 42h88a8 8 0 0 1 8 8v30a8 8 0 0 1-8 8H72l-14 14V88H36a8 8 0 0 1-8-8V50a8 8 0 0 1 8-8z"
+      />
+      <path class="thick" d="M46 65h1M63 65h1M80 65h1M97 65h1M114 65h1" />
+    </>
+  )}
+  {name === 'file-locked' && (
+    <>
+      <path class="white" d="M42 24h50l26 26v78a8 8 0 0 1-8 8H42a8 8 0 0 1-8-8V32a8 8 0 0 1 8-8z" />
+      <path d="M92 24v26h26M52 64h36M52 80h22" />
+      <path d="M90 100V90a14 14 0 0 1 28 0v10" />
+      <rect class="pop" x="80" y="100" width="48" height="36" rx="8" />
+      <path d="M104 114v8" />
+    </>
+  )}
+  {name === 'password' && (
+    <>
+      <rect class="white" x="18" y="60" width="58" height="42" rx="10" />
+      <rect class="pop" x="84" y="60" width="58" height="42" rx="10" />
+      <path d="M31 90l7-18 7 18M33 85h10M53 72v18h6a5 5 0 0 0 0-9h-6 5a4.500 4.500 0 0 0 0-9z" />
+      <path d="M97 76l5-4v18M125 78a6 6 0 1 1-12 0a6 6 0 1 1 12 0c0 6-3 10-8 12" />
+    </>
+  )}
+  {name === 'wait' && (
+    <>
+      <circle class="white" cx="80" cy="80" r="50" />
+      <path class="pop" d="M80 80V38a42 42 0 0 1 42 42z" />
+      <path d="M80 48v32h24" class="thick" />
+    </>
+  )}
+  {name === 'payment' && (
+    <>
+      <path d="M59 42h42M59 58h24" />
+      <circle class="pop" cx="94" cy="92" r="24" />
+      <path d="M112 110l18 18" class="thick" />
+      <path d="M85 82h18M85 89h18M89 82c13 0 13 14 0 14h-4l11 10" />
+    </>
+  )}
+  {name === 'money-back' && (
+    <>
+      <circle class="pop" cx="80" cy="84" r="30" />
+      <path d="M70 72h21M70 81h21M75 72c15 0 15 18 0 18h-5l15 13" />
+      <path d="M122 66A48 48 0 1 0 126 98" class="thick" />
+      <path d="M126 44v24h-24" class="thick" />
+    </>
+  )}
+  {name === 'help' && (
+    <>
+      <path d="M59 38h28M59 52h42" />
+      <circle class="pop" cx="80" cy="92" r="26" />
+      <path d="M71 85c0-13 19-12 18-1 0 7-9 7-9 14M80 107v1" class="thick" />
+    </>
+  )}
+  {name === 'save-number' && (
+    <>
+      <path d="M59 40h42" />
+      <rect class="pop" x="30" y="58" width="100" height="40" rx="10" />
+      <path d="M46 71l-3 14M55 71l-3 14M41 75h16M40 81h16M70 78h1M84 78h1M98 78h1M112 78h1" />
+    </>
+  )}
+  {(name === 'call' || name === 'call-now') && (
+    <>
+      <path
+        class="pop"
+        d="M68 58c4-4 9-3 11 1l5 9c2 3 1 6-1 8l-4 4c3 7 7 11 14 14l4-4c2-2 5-3 8-1l9 5c4 2 5 7 1 11-5 6-12 8-20 5-16-6-27-17-33-33-2-8 0-14 6-19z"
+      />
+    </>
+  )}
+  {name === 'call-now' && (
+    <path d="M122 40c8 6 12 14 13 24M116 54c4 3 6 7 7 12M38 40c-8 6-12 14-13 24" class="thick" />
+  )}
+  {name === 'tell' && (
+    <>
+      <circle class="white" cx="54" cy="68" r="20" />
+      <path class="white" d="M22 128c0-40 64-40 64 0z" />
+      <path
+        class="pop"
+        d="M92 36h34a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8h-20l-14 12V78a8 8 0 0 1-8-8V44a8 8 0 0 1 8-8z"
+      />
+      <path d="M98 51h22M98 64h12" />
+    </>
+  )}
+  {name === 'block' && (
+    <>
+      <rect class="white" x="24" y="44" width="104" height="68" rx="10" />
+      <path d="M24 64h104" class="thick" />
+      <path d="M38 94h24" />
+      <circle class="pop" cx="112" cy="106" r="24" />
+      <path d="M96 90l32 32" class="thick" />
+    </>
+  )}
+  {name === 'report' && (
+    <>
+      <rect class="white" x="38" y="30" width="78" height="106" rx="10" />
+      <rect class="pop" x="60" y="22" width="34" height="18" rx="6" />
+      <path d="M54 64l5 5 9-10M54 88l5 5 9-10M80 64h22M80 88h22M54 113h48" />
+    </>
+  )}
+  {name === 'keep' && (
+    <>
+      <path class="white" d="M46 28h68v44H46z" />
+      <path d="M58 44h44M58 58h28" />
+      <path class="pop" d="M22 72h40l8 12h20l8-12h40v50a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8z" />
+    </>
+  )}
+</svg>

@@ -1,0 +1,19 @@
+---
+/** A sentence from a guide, with its phone numbers and websites made into links. */
+import { contacts } from '../content/guides.ts';
+import { splitText } from '../content/show.ts';
+
+interface Props {
+  text: string;
+}
+---
+
+{splitText(Astro.props.text, contacts).map(({ text, href }) =>
+  href ? (
+    <a href={href} dir="ltr">
+      {text}
+    </a>
+  ) : (
+    text
+  ),
+)}

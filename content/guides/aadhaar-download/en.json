@@ -1,0 +1,31 @@
+{
+  "title": "Download your Aadhaar",
+  "who": "For anyone who has an Aadhaar.",
+  "needs": ["Your Aadhaar number", "The phone linked to your Aadhaar"],
+  "cost": "Free",
+  "time": "You get it at once",
+  "steps": [
+    {
+      "text": "Open {site:aadhaar-online}."
+    },
+    {
+      "text": "Tap “Download Aadhaar”."
+    },
+    {
+      "text": "Type your Aadhaar number, then the OTP. The OTP is a code sent to your phone.",
+      "warning": "Never share this OTP with anyone."
+    },
+    {
+      "text": "Open the file. It asks for a password."
+    },
+    {
+      "text": "Type the first 4 letters of your name and your birth year. Suresh, born 1990, types SURE1990."
+    }
+  ],
+  "warnings": [
+    "Used a shop’s computer? Delete the file before you leave.",
+    "Share a masked Aadhaar when you can. It hides most of your number."
+  ],
+  "problems": ["Lost your Aadhaar number? You can find it on the same website."],
+  "searchWords": ["e-aadhaar", "aadhaar pdf", "aadhaar password"]
+}

@@ -3,13 +3,16 @@ import Base from '../layouts/Base.astro';
 import LanguageList from '../layouts/LanguageList.astro';
 ---
 
-<Base lang="en" title="Page not found · Kaise" description="This page does not exist.">
+<Base lang="en" title="Page not found · Kaise" description="This page does not exist." bar={false}>
   <main>
-    <h1>?</h1>
-    <p class="tagline">This page does not exist.</p>
-    <p>Choose a language to start again.</p>
-    <nav aria-label="Languages">
-      <LanguageList />
-    </nav>
+    <section class="screen">
+      <div class="middle">
+        <h1>This page does not exist.</h1>
+        <p class="lead">Choose a language to start again.</p>
+        <nav aria-label="Languages">
+          <LanguageList />
+        </nav>
+      </div>
+    </section>
   </main>
 </Base>
