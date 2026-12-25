@@ -1,0 +1,26 @@
+[
+  {
+    "id": "emergency",
+    "name": "Any emergency",
+    "phone": "112",
+    "site": "https://112.gov.in",
+    "source": "https://www.ncw.gov.in/other-useful-helplines/",
+    "calledOn": null
+  },
+  {
+    "id": "cyber-fraud",
+    "name": "Money lost to online fraud",
+    "phone": "1930",
+    "site": "https://cybercrime.gov.in",
+    "source": "https://www.ncw.gov.in/other-useful-helplines/",
+    "calledOn": null
+  },
+  {
+    "id": "aadhaar",
+    "name": "Aadhaar (UIDAI)",
+    "phone": "1947",
+    "site": "https://uidai.gov.in",
+    "source": "https://uidai.gov.in/en/aadhaar-online-services",
+    "calledOn": null
+  }
+]

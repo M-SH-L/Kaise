@@ -1,0 +1,119 @@
+/* Tokens from the plan's "Look" table. Phase 1 builds the full design system. */
+:root {
+  --ink: #1c1b1f;
+  --quiet: #55535c;
+  --paper: #ffffff;
+  --primary: #3a2e9e;
+  --caution-ink: #5c3b00;
+  --caution-paper: #fff1cc;
+  --line-height: 1.75;
+}
+
+:root:lang(en) {
+  --line-height: 1.6;
+}
+
+:root:lang(ur) {
+  --line-height: 2.2;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: system-ui, sans-serif;
+  font-size: 1.125rem;
+  line-height: var(--line-height);
+}
+
+main {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: 2.5rem 1rem 4rem;
+}
+
+h1 {
+  margin: 0;
+  color: var(--primary);
+  font-size: clamp(3rem, 16vw, 5rem);
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+:root:lang(en) h1 {
+  line-height: 1.1;
+}
+
+:root:lang(ur) h1 {
+  line-height: 2;
+}
+
+h2 {
+  margin: 2.5rem 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--primary);
+}
+
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.name {
+  margin: 0;
+  color: var(--quiet);
+}
+
+.tagline {
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+
+.quiet {
+  color: var(--quiet);
+}
+
+.caution {
+  padding: 0.5rem 1rem;
+  color: var(--caution-ink);
+  background: var(--caution-paper);
+  border-radius: 0.5rem;
+}
+
+.languages {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.languages a {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+  padding-inline: 1rem;
+  border: 1px solid #8a8792;
+  border-radius: 0.5rem;
+  line-height: 1.6;
+  text-decoration: none;
+}

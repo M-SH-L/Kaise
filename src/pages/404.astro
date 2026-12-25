@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import LanguageList from '../layouts/LanguageList.astro';
+---
+
+<Base lang="en" title="Page not found · Kaise" description="This page does not exist.">
+  <main>
+    <h1>?</h1>
+    <p class="tagline">This page does not exist.</p>
+    <p>Choose a language to start again.</p>
+    <nav aria-label="Languages">
+      <LanguageList />
+    </nav>
+  </main>
+</Base>

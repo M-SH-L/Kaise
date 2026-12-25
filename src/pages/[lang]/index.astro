@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import LanguageList from '../../layouts/LanguageList.astro';
+import { languages } from '../../i18n/languages.ts';
+import { ui } from '../../i18n/ui.ts';
+
+export function getStaticPaths() {
+  return languages.map((language) => ({ params: { lang: language.code }, props: { language } }));
+}
+
+const { language } = Astro.props;
+const text = ui[language.code];
+---
+
+<Base lang={language.code} title={`${language.how} · Kaise`} description={text.tagline}>
+  <main>
+    <h1>{language.how}</h1>
+    <p class="name" lang="en" dir="ltr">
+      kaise
+    </p>
+    <p class="tagline">{text.tagline}</p>
+    <p>{text.comingSoon}</p>
+    {!language.checked && <p class="caution">{text.unchecked}</p>}
+    <p class="quiet">{text.notOfficial}</p>
+    <h2>{text.otherLanguages}</h2>
+    <nav aria-label={text.otherLanguages}>
+      <LanguageList except={language.code} />
+    </nav>
+  </main>
+</Base>

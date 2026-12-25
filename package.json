@@ -1,0 +1,42 @@
+{
+  "name": "kaise",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "check:content": "node scripts/check-content.ts",
+    "check:types": "astro check",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "build": "node scripts/check-content.ts && astro build",
+    "preview": "astro preview",
+    "test:e2e": "playwright test",
+    "verify": "pnpm check:types && pnpm lint && pnpm test && pnpm build && pnpm test:e2e",
+    "check:live": "node scripts/check-live.ts"
+  },
+  "dependencies": {
+    "astro": "7.5.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@axe-core/playwright": "4.14.1",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "^24.19.5",
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2",
+    "wrangler": "4.177.0"
+  }
+}
