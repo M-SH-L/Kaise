@@ -24,38 +24,38 @@ importers:
       '@eslint/js':
         specifier: 10.0.1
         version: 10.0.1(eslint@10.17.0)
-      '@fontsource-variable/anek-bangla':
+      '@fontsource-variable/baloo-2':
         specifier: 5.3.1
         version: 5.3.1
-      '@fontsource-variable/anek-devanagari':
+      '@fontsource-variable/baloo-bhai-2':
         specifier: 5.3.1
         version: 5.3.1
-      '@fontsource-variable/anek-gujarati':
+      '@fontsource-variable/baloo-bhaijaan-2':
         specifier: 5.3.1
         version: 5.3.1
-      '@fontsource-variable/anek-gurmukhi':
+      '@fontsource-variable/baloo-bhaina-2':
         specifier: 5.3.1
         version: 5.3.1
-      '@fontsource-variable/anek-kannada':
+      '@fontsource-variable/baloo-chettan-2':
         specifier: 5.3.1
         version: 5.3.1
-      '@fontsource-variable/anek-malayalam':
+      '@fontsource-variable/baloo-da-2':
         specifier: 5.3.1
         version: 5.3.1
-      '@fontsource-variable/anek-odia':
+      '@fontsource-variable/baloo-paaji-2':
         specifier: 5.3.1
         version: 5.3.1
-      '@fontsource-variable/anek-tamil':
+      '@fontsource-variable/baloo-tamma-2':
         specifier: 5.3.1
         version: 5.3.1
-      '@fontsource-variable/anek-telugu':
+      '@fontsource-variable/baloo-tammudu-2':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/baloo-thambi-2':
         specifier: 5.3.1
         version: 5.3.1
       '@fontsource-variable/stack-sans-notch':
         specifier: 5.3.1
-        version: 5.3.1
-      '@fontsource/noto-nastaliq-urdu':
-        specifier: ^5.3.1
         version: 5.3.1
       '@playwright/test':
         specifier: 1.66.1
@@ -675,38 +675,38 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fontsource-variable/anek-bangla@5.3.1':
-    resolution: {integrity: sha512-kSHmEFRDcEFzOrytG9kNvt7nhTd3bEKVlzG1BrlfD05/GaRU9j6zW/9DRps/JK7tMSA+KwXnPOHmS2/XcPg2Lg==}
+  '@fontsource-variable/baloo-2@5.3.1':
+    resolution: {integrity: sha512-Hb/tOhwssg0B8uYDTqnqHDcLrOukyTsCDQJMwroGfKg55OnelriNvXiokHxwuru9HELliwkSUPwLshjLY+EosQ==}
 
-  '@fontsource-variable/anek-devanagari@5.3.1':
-    resolution: {integrity: sha512-TAYw8B7lqxYo58dq+ZXhyeq5m4v9f8afSSsjDdpyItmzZ2nKqcAOQHY2FlZ+Mm2zPgWVtBY8mjO3CznsYE99nA==}
+  '@fontsource-variable/baloo-bhai-2@5.3.1':
+    resolution: {integrity: sha512-OPEToyBypyKdCqs04iBPTslqbhW/jDUz76H2iMEz05ayQ4Ej033R4oBndc9oR7v7WqditEuXZTBjZPazE6l1HQ==}
 
-  '@fontsource-variable/anek-gujarati@5.3.1':
-    resolution: {integrity: sha512-+ja0mydrxJYap9z6QmyTf2XonaUUp/uojhhdPhhisTUmmlTFIcU9i/I98tXuq0UYjB1TTZ6ic+qKbaHNqL9JZw==}
+  '@fontsource-variable/baloo-bhaijaan-2@5.3.1':
+    resolution: {integrity: sha512-AJxgkrl33CLA3Xc5CsPCeSpTeyX6+4nSeMffi3qqZGVUz6Nbo3EWsIQUKUwFlX53nntZL2PI42xCOByoGic+8Q==}
 
-  '@fontsource-variable/anek-gurmukhi@5.3.1':
-    resolution: {integrity: sha512-f/mKNq7hPUFB+6cAH4On14uLuuUkmqGBWIPWZLz5sfvOxEsI7WaHzCD66XLi3Ddzxee9p9aUPAjSsBOJNhNKug==}
+  '@fontsource-variable/baloo-bhaina-2@5.3.1':
+    resolution: {integrity: sha512-FUyhO8Bp7MFrvq5pu2HBLnB8gf3Q/krZQyuFnOI8U4ls4aYwcwHTjSPY5MpEJkKrPyDkd8Fv9MjMqOUNdL3RjA==}
 
-  '@fontsource-variable/anek-kannada@5.3.1':
-    resolution: {integrity: sha512-keIk/5fZBdKM4moHNy+06iGHBxPyy/eJtt5rjhV+BSEeFoNrVwe8grSmzWDxf1qzXLlyL0BAfs9IuY0Ku3NT3Q==}
+  '@fontsource-variable/baloo-chettan-2@5.3.1':
+    resolution: {integrity: sha512-2UagJytjswXhfeKRqhw3JtcVraUAgJukJXby5JA6X6Upei9eXiAZwRQY44dSmUH3mos71+nYq4rhm3lKLh3F3Q==}
 
-  '@fontsource-variable/anek-malayalam@5.3.1':
-    resolution: {integrity: sha512-asuHZG22o31GyxZeotfkZLt0LqvJq+5x9x7Pc9wKIAY8JTd3PhG10sLcruosVrAM/XEI3rE9zYTWCoKeH/kplQ==}
+  '@fontsource-variable/baloo-da-2@5.3.1':
+    resolution: {integrity: sha512-mjeyKvBefknhZT1gT5K8YAlj73jOSDXZxLV397l2GWCB0uU5SRiibXD88lqY/2Good5pYymmCcXeSuStO0shgw==}
 
-  '@fontsource-variable/anek-odia@5.3.1':
-    resolution: {integrity: sha512-i5yIYTvZMhrdP2IRxgTRAWNRIKzrs57Qu5FD0w/rtLRkFNpUGGzPym7SmcTSsC2kGkISTSMVKQyzMb6crEcUQw==}
+  '@fontsource-variable/baloo-paaji-2@5.3.1':
+    resolution: {integrity: sha512-NcuahHi6k9tBcs07xMnhBfKcEJnO1woiLqMKTmjg3W+qNPYGUaN5knOtt1q46eZgP7D8lo6Xo3EcniVbjRDCHg==}
 
-  '@fontsource-variable/anek-tamil@5.3.1':
-    resolution: {integrity: sha512-jsGB3gI2Jyq1jEtgdGyFaeEVFrgqXPgk1Rlyu2bjY7iCf9x/pQlcPHeqPK0sCcS6BU5nvsapLAJ5mi1GQ1huOQ==}
+  '@fontsource-variable/baloo-tamma-2@5.3.1':
+    resolution: {integrity: sha512-2nNIpatBEfgTSR4CwEwA/cSKwZ5N/TAjgYzxChhdRMJatAq4yxWjrfR5L2HVSdQCYYPFdYSncu3wdzGnxi3M/A==}
 
-  '@fontsource-variable/anek-telugu@5.3.1':
-    resolution: {integrity: sha512-1VwrxdTOP5SnfwaYhrOncEX6J+AufjSPr03CBzNB5ndUD6fhxHHaDqTAtuRpIgs0GAM+tHqdq45P9Et97+2V9A==}
+  '@fontsource-variable/baloo-tammudu-2@5.3.1':
+    resolution: {integrity: sha512-/3V9T0SxEi5CzU1Z4yfFfrAQ/8t049JimbIeF4rtQvRc85zYSLh/F1TmkBA7CDN/zszd7H6E+whF1SXR0heJ3g==}
+
+  '@fontsource-variable/baloo-thambi-2@5.3.1':
+    resolution: {integrity: sha512-alCx/VHLsfBv80vNp32izBcBD9Z3tf5G31yIgPY7hNIHNyN3vSZAc1se8WpyevqbvsWUwxPVRSObMF+YgiShkA==}
 
   '@fontsource-variable/stack-sans-notch@5.3.1':
     resolution: {integrity: sha512-xl/Haej0odK4pouDRfj1yXz5qGBU4MTCJjh0osHgEd77V1tf9RqxnBufmuqxdi6/LtMzFMGjQQTbjwby8nvNKQ==}
-
-  '@fontsource/noto-nastaliq-urdu@5.3.1':
-    resolution: {integrity: sha512-Ie9n3oPY2oJSjX7+P00pjwErOjgLClWDve/5caTf1vU8OC7cf31b68TXEWO29sSZeu93r0yUIqylqkOlitOsxg==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -3431,27 +3431,27 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fontsource-variable/anek-bangla@5.3.1': {}
+  '@fontsource-variable/baloo-2@5.3.1': {}
 
-  '@fontsource-variable/anek-devanagari@5.3.1': {}
+  '@fontsource-variable/baloo-bhai-2@5.3.1': {}
 
-  '@fontsource-variable/anek-gujarati@5.3.1': {}
+  '@fontsource-variable/baloo-bhaijaan-2@5.3.1': {}
 
-  '@fontsource-variable/anek-gurmukhi@5.3.1': {}
+  '@fontsource-variable/baloo-bhaina-2@5.3.1': {}
 
-  '@fontsource-variable/anek-kannada@5.3.1': {}
+  '@fontsource-variable/baloo-chettan-2@5.3.1': {}
 
-  '@fontsource-variable/anek-malayalam@5.3.1': {}
+  '@fontsource-variable/baloo-da-2@5.3.1': {}
 
-  '@fontsource-variable/anek-odia@5.3.1': {}
+  '@fontsource-variable/baloo-paaji-2@5.3.1': {}
 
-  '@fontsource-variable/anek-tamil@5.3.1': {}
+  '@fontsource-variable/baloo-tamma-2@5.3.1': {}
 
-  '@fontsource-variable/anek-telugu@5.3.1': {}
+  '@fontsource-variable/baloo-tammudu-2@5.3.1': {}
+
+  '@fontsource-variable/baloo-thambi-2@5.3.1': {}
 
   '@fontsource-variable/stack-sans-notch@5.3.1': {}
-
-  '@fontsource/noto-nastaliq-urdu@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:

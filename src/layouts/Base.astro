@@ -31,20 +31,6 @@ const {
 const language = languages.find((entry) => entry.code === lang);
 if (!language) throw new Error(`Unknown language "${lang}"`);
 const words = guideWords[lang];
-/** The file from fonts.css with this page's script, asked for early so words do not jump. */
-const fonts = {
-  Latin: 'stack',
-  Devanagari: 'devanagari',
-  Bengali: 'bangla',
-  Tamil: 'tamil',
-  Telugu: 'telugu',
-  Gujarati: 'gujarati',
-  Arabic: 'urdu',
-  Kannada: 'kannada',
-  Oriya: 'odia',
-  Malayalam: 'malayalam',
-  Gurmukhi: 'gurmukhi',
-};
 const url = (to: string) => new URL(to, Astro.site).href;
 ---
 
@@ -62,7 +48,7 @@ const url = (to: string) => new URL(to, Astro.site).href;
     <link rel="alternate" hreflang="x-default" href={url(path ? `/en/${path}` : '/')} />
     <link
       rel="preload"
-      href={`/fonts/1/${fonts[language.script]}.woff2`}
+      href={`/fonts/2/${language.script.toLowerCase()}.woff2`}
       as="font"
       type="font/woff2"
       crossorigin

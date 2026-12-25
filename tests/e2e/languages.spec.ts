@@ -36,7 +36,7 @@ for (const { code, dir, how, english } of languages) {
 
     expect(bytes, 'page weight').toBeLessThan(40 * 1024);
     // Kept by the phone for a year. Slow connections show the phone's own letters meanwhile.
-    expect(lettering, 'lettering of one script and Latin').toBeLessThan(125 * 1024);
+    expect(lettering, 'lettering of one script, Latin and the logo').toBeLessThan(150 * 1024);
     const sideways = await page.evaluate(
       () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
     );
