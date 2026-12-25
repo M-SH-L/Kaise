@@ -18,7 +18,7 @@
     "preview": "astro preview",
     "test:e2e": "playwright test",
     "verify": "pnpm check:types && pnpm lint && pnpm test && pnpm build && pnpm test:e2e",
-    "pages": "node scripts/pages.ts"
+    "check:live": "node scripts/check-live.ts"
   },
   "dependencies": {
     "astro": "7.5.3",

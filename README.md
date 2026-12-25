@@ -24,15 +24,10 @@ pnpm dev
 | `content/glossary/`          | Fixed word list per language                                 |
 | `src/content-rules/`         | The rules every guide must pass, run by every build          |
 | `src/i18n/`                  | The 13 languages and the words of the site itself            |
-| `scripts/`                   | Content check, live-site check and rollback                  |
+| `scripts/`                   | Content check and live-site check                            |
 
 ## Deployment
 
-A merge to `main` goes live on Cloudflare Pages. Pull requests from this repository get a preview address. Both need two repository secrets:
+Cloudflare Pages is connected to this repository and builds every push with `pnpm build`. A merge to `main` goes live. Other branches get a preview address. No keys are stored in GitHub.
 
-- `CLOUDFLARE_ACCOUNT_ID`
-- `CLOUDFLARE_API_TOKEN`, with the permission Account > Cloudflare Pages > Edit
-
-Without them, the checks still run and nothing is deployed.
-
-After each deployment five live pages are opened. If one is wrong, the previous version goes live again. To go back by hand, run the "Checks and deployment" workflow with "Put the previous version live again" ticked.
+After a merge, the "Checks" workflow waits for the new version and opens five live pages. If one is wrong the workflow fails, and the previous version must be put back by hand: in Cloudflare, open the `kaise` project, then Deployments, and choose "Rollback" on the last good one.
