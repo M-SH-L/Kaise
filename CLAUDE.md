@@ -32,4 +32,5 @@ A free public website that explains everyday processes in simple words, in 13 la
 - In Claude Code on the web, run browser tests with `CHROMIUM_PATH=/opt/pw-browsers/chromium`.
 - Scripts run directly in Node, so relative imports in `.ts` files need the `.ts` ending and types must be erasable.
 - `public/_headers` allows no inline scripts or styles, and tells search engines to stay away until launch.
+- Cloudflare Pages project `kaise` builds this repository by itself: `main` goes to kaise.mishaalshetty.com, other branches to a preview on kaise-3qp.pages.dev (kaise.pages.dev is not ours). Going back a version is done in Cloudflare.
 - `languages.ts` marks which languages a native speaker has checked. Only a person's check changes that.
