@@ -19,6 +19,14 @@ for (const { code, dir, how, english } of languages) {
     await expect(page.locator('html')).toHaveAttribute('dir', dir);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(how);
 
+    // "loaded" means the page draws letters with it, so this fails if a script falls back
+    // to the phone's own font.
+    const used = await page.evaluate(() =>
+      [...document.fonts].filter((font) => font.status === 'loaded').map((font) => font.family),
+    );
+    const own = used.filter((family) => !/Kaise (Brand|Latin)/.test(family));
+    expect(own, 'main font of this script').toHaveLength(code === 'en' ? 0 : 1);
+
     const alternates = await page
       .locator('link[rel="alternate"]')
       .evaluateAll((links) =>

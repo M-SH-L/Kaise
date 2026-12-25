@@ -32,7 +32,8 @@ A free public website that explains everyday processes in simple words, in 13 la
 
 - Draft guides are built everywhere except on `main` (`showsDrafts` in `src/content/show.ts`), so the live site shows only published ones. High-risk translations also stay off `main` until enough people have checked them (`showsText`).
 - Never add scroll snapping. It stops links inside a page from working on iPhones (WebKit bug 272079).
-- Pictures are drawn in `src/components/Picture.astro` and named in `src/content-rules/pictures.ts`. The logo font is Stack Sans Notch (Latin only). The main font is Baloo 2, one family for every script including Urdu. `scripts/make-fonts.ts` makes the files.
+- Pictures are drawn in `src/components/Picture.astro` and named in `src/content-rules/pictures.ts`. The logo font is Stack Sans Notch (Latin only). The main font is Noto Sans in every script, and Noto Nastaliq for Urdu. `scripts/make-fonts.ts` makes the files.
+- Write `:lang()` with one language. Chrome ignores a rule with a list, such as `:lang(hi, mr)`.
 - TypeScript stays on 6.0. `astro check` and `typescript-eslint` do not accept 7 yet.
 - In Claude Code on the web, run browser tests with `CHROMIUM_PATH=/opt/pw-browsers/chromium`.
 - Scripts run directly in Node, so relative imports in `.ts` files need the `.ts` ending and types must be erasable.
