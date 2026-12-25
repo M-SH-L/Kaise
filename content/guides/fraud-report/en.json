@@ -32,7 +32,7 @@
   "problems": [
     "Line busy? Keep calling, and report on the website too.",
     "Bank did not help in 30 days? Complain at {site:rbi-complaints}.",
-    "Shared your PIN or OTP? Report it anyway."
+    "Shared your PIN or OTP? Tell your bank and {phone:cyber-fraud} within 5 days. You may get some money back."
   ],
   "searchWords": ["fraud", "cyber crime", "thagi"]
 }

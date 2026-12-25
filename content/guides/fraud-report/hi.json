@@ -32,12 +32,12 @@
   "problems": [
     "लाइन व्यस्त है? कॉल करते रहें, और वेबसाइट पर भी शिकायत करें।",
     "बैंक ने 30 दिन में मदद नहीं की? {site:rbi-complaints} पर शिकायत करें।",
-    "PIN या OTP बता दिया था? फिर भी शिकायत करें।"
+    "PIN या OTP बता दिया था? 5 दिन के अंदर बैंक और {phone:cyber-fraud} को बताएँ। कुछ पैसे वापस मिल सकते हैं।"
   ],
   "searchWords": ["thagi", "ठगी"],
   "translation": {
     "status": "checked",
     "reviewers": ["Mishaal", "A. Chandra"],
-    "englishVersion": "ba0337cf77d3"
+    "englishVersion": "b14c4e7746a3"
   }
 }

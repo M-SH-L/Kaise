@@ -32,12 +32,12 @@
   "problems": [
     "لائن مصروف ہے؟ کال کرتے رہیں، اور ویب سائٹ پر بھی شکایت کریں۔",
     "بینک نے 30 دن میں مدد نہیں کی؟ {site:rbi-complaints} پر شکایت کریں۔",
-    "PIN یا OTP بتا دیا تھا؟ پھر بھی شکایت کریں۔"
+    "PIN یا OTP بتا دیا تھا؟ 5 دن کے اندر بینک اور {phone:cyber-fraud} کو بتائیں۔ کچھ پیسے واپس مل سکتے ہیں۔"
   ],
   "searchWords": ["fraud"],
   "translation": {
     "status": "machine",
     "reviewers": [],
-    "englishVersion": "ba0337cf77d3"
+    "englishVersion": "b14c4e7746a3"
   }
 }

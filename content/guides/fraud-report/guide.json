@@ -12,17 +12,22 @@
   "stepPictures": ["call-now", "tell", "block", "save-number", "report", "keep"],
   "contacts": ["cyber-fraud", "rbi-complaints"],
   "recheckDays": 30,
-  "changesOn": "2027-01-01",
   "sources": [
     {
-      "title": "How to report cyber fraud on 1930",
-      "url": "https://righttoinformation.wiki/cyber/report-cyber-fraud-1930",
-      "kind": "other",
+      "title": "Home Ministry: how 1930 and cybercrime.gov.in work",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec03936824c0191953647ec609b4f49b/uploads/2026/06/2026061955.pdf",
+      "kind": "official",
       "readOn": "2026-12-25"
     },
     {
-      "title": "RBI: telling your bank about fraud",
+      "title": "RBI: rules on fraud from 1 January 2027",
       "url": "https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Delhi Police: what to keep for a cyber complaint",
+      "url": "https://cyber.delhipolice.gov.in/compdocument.html",
       "kind": "official",
       "readOn": "2026-12-25"
     },
