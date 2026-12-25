@@ -35,7 +35,7 @@ export const languages = [
     dir: 'ltr',
     script: 'Devanagari',
     wave: 1,
-    checked: false,
+    checked: true,
   },
   {
     code: 'bn',

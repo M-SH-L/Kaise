@@ -30,7 +30,7 @@
   "searchWords": ["aadhaar download kaise kare", "आधार पासवर्ड"],
   "translation": {
     "status": "machine",
-    "reviewers": [],
+    "reviewers": ["Mishaal"],
     "englishVersion": "b8d78c2c7faa"
   }
 }

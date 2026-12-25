@@ -33,6 +33,23 @@ test('Next leads through every screen, and Back returns', async ({ page }) => {
   await expect(page).toHaveURL(/#problem$/);
 });
 
+test('a tap on Next moves the page on a phone', async ({ browser }) => {
+  const context = await browser.newContext({
+    baseURL: 'http://localhost:4321',
+    viewport: { width: 390, height: 664 },
+    hasTouch: true,
+    isMobile: true,
+  });
+  const page = await context.newPage();
+  await page.goto('/en/guides/upi-failed/#step-1');
+  // iPhone browsers ignore links inside a page that snaps: https://bugs.webkit.org/show_bug.cgi?id=272079
+  const snap = await page.evaluate(() => getComputedStyle(document.documentElement).scrollSnapType);
+  expect(snap).toBe('none');
+  await page.locator('#step-1').getByRole('link', { name: 'Next' }).tap();
+  await expect(page.locator('#step-2').getByRole('heading')).toBeInViewport({ ratio: 1 });
+  await context.close();
+});
+
 test('an urgent guide offers the call before anything else', async ({ page }) => {
   await page.goto('/hi/guides/fraud-report/');
   const first = page.locator('main a').first();

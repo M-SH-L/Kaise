@@ -36,6 +36,19 @@ export function splitText(text: string, contacts: Map<string, Contact>): Piece[]
  */
 export const showsDrafts = (branch: string | undefined) => branch !== 'main';
 
+/**
+ * A high-risk translation goes live only when people have checked it. Other machine translations
+ * go live with a note that says so. Previews show everything.
+ */
+export function showsText(
+  code: string,
+  status: 'machine' | 'checked' | undefined,
+  risk: Guide['risk'],
+  branch: string | undefined,
+) {
+  return branch !== 'main' || code === 'en' || status === 'checked' || risk === 'normal';
+}
+
 /** Which colours a guide uses. Urgent guides look urgent, whatever their area. */
 export function lookOf({ urgent, area }: Pick<Guide, 'urgent' | 'area'>) {
   if (urgent) return 'urgent';

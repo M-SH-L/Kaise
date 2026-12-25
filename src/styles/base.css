@@ -1,5 +1,6 @@
 /*
  * One idea per screen, centred at any width and height. See "Look" in the plan.
+ * No scroll snapping: it stops links inside a page from working on iPhones (WebKit bug 272079).
  * Movement: only the press of a button and the slide to the next screen.
  */
 :root {
@@ -70,7 +71,6 @@ html {
   color: var(--on-field);
   background: var(--field);
   scroll-padding-top: var(--bar);
-  scroll-snap-type: y proximity;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
@@ -184,7 +184,6 @@ a {
   min-height: calc(100svh - var(--bar));
   padding: 1rem var(--edge) max(1.5rem, env(safe-area-inset-bottom));
   text-align: center;
-  scroll-snap-align: start;
 }
 
 .middle {

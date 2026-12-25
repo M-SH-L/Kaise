@@ -2,7 +2,7 @@ import rawContacts from '../../content/contacts.json';
 import { checkContacts } from '../content-rules/rules.ts';
 import { guideSchema, textSchema, type Guide, type GuideText } from '../content-rules/schema.ts';
 import { languages, type LanguageCode } from '../i18n/languages.ts';
-import { showsDrafts } from './show.ts';
+import { showsDrafts, showsText } from './show.ts';
 
 export interface LoadedGuide {
   guide: Guide;
@@ -17,18 +17,23 @@ const files = import.meta.glob<unknown>('../../content/guides/*/*.json', {
   import: 'default',
 });
 
+const branch = process.env['CF_PAGES_BRANCH'];
+
 const all = Object.entries(files)
   .filter(([path]) => path.endsWith('/guide.json'))
   .map(([path, raw]): LoadedGuide => {
+    const guide = guideSchema.parse(raw);
     const texts = new Map<LanguageCode, GuideText>();
     for (const { code } of languages) {
-      const text = files[path.replace('guide.json', `${code}.json`)];
-      if (text) texts.set(code, textSchema.parse(text));
+      const file = files[path.replace('guide.json', `${code}.json`)];
+      if (!file) continue;
+      const text = textSchema.parse(file);
+      if (showsText(code, text.translation?.status, guide.risk, branch)) texts.set(code, text);
     }
-    return { guide: guideSchema.parse(raw), texts };
+    return { guide, texts };
   });
 
-const drafts = showsDrafts(process.env['CF_PAGES_BRANCH']);
+const drafts = showsDrafts(branch);
 
 /** The guides this build shows. Urgent ones come first. */
 export const guides = all

@@ -2,7 +2,7 @@
   "id": "aadhaar-download",
   "launch": true,
   "byState": false,
-  "status": "draft",
+  "status": "published",
   "checkedOn": "2026-12-25",
   "area": "identity-papers",
   "risk": "high",

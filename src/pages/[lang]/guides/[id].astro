@@ -34,7 +34,7 @@ const stepName = (n: number) =>
 const checkedOn = new Intl.DateTimeFormat(`${code}-IN-u-nu-latn`, { dateStyle: 'long' }).format(
   new Date(`${guide.checkedOn}T12:00:00Z`),
 );
-const unchecked = code !== 'en' && text.translation?.status !== 'checked';
+const unchecked = code !== 'en' && !text.translation?.reviewers.length;
 ---
 
 <Base

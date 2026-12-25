@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { checkContacts } from '../../src/content-rules/rules.ts';
-import { leadSentence, showsDrafts, splitText, telephone } from '../../src/content/show.ts';
+import {
+  leadSentence,
+  showsDrafts,
+  showsText,
+  splitText,
+  telephone,
+} from '../../src/content/show.ts';
 
 const { contacts } = checkContacts([
   {
@@ -42,6 +48,16 @@ describe('drafts', () => {
     expect(showsDrafts('main')).toBe(false);
     expect(showsDrafts('claude/some-branch')).toBe(true);
     expect(showsDrafts(undefined)).toBe(true);
+  });
+});
+
+describe('translations on the live site', () => {
+  it('hides a high-risk one until people have checked it', () => {
+    expect(showsText('hi', 'machine', 'high', 'main')).toBe(false);
+    expect(showsText('hi', 'checked', 'high', 'main')).toBe(true);
+    expect(showsText('hi', 'machine', 'normal', 'main')).toBe(true);
+    expect(showsText('en', undefined, 'high', 'main')).toBe(true);
+    expect(showsText('hi', 'machine', 'high', 'claude/some-branch')).toBe(true);
   });
 });
 

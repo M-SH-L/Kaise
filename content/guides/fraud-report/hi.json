@@ -37,7 +37,7 @@
   "searchWords": ["thagi", "ठगी"],
   "translation": {
     "status": "machine",
-    "reviewers": [],
+    "reviewers": ["Mishaal"],
     "englishVersion": "ba0337cf77d3"
   }
 }
