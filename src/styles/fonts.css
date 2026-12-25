@@ -1,14 +1,15 @@
 /*
- * Our lettering: Anek and Noto Nastaliq Urdu, cut down by scripts/make-fonts.ts.
+ * Our lettering: Stack Sans Notch for Latin letters, digits and the question mark, Anek for
+ * Indian scripts, and Noto Nastaliq Urdu. All cut down by scripts/make-fonts.ts.
  * Each page downloads only its own script. "fallback" keeps the phone's own font when the
  * connection is slow, so words are never hidden for long.
  */
 @font-face {
-  font-family: 'Kaise Latin';
-  src: url('/fonts/1/latin.woff2') format('woff2');
+  font-family: 'Kaise Brand';
+  src: url('/fonts/1/stack.woff2') format('woff2');
   font-weight: 100 900;
   font-display: fallback;
-  unicode-range: U+0020-007E, U+00B7, U+2013-2014, U+2018-201D, U+2026, U+20B9;
+  unicode-range: U+0020-007E, U+00B7, U+2013-2014, U+2018-201D, U+2026;
 }
 
 @font-face {
@@ -92,45 +93,45 @@
 }
 
 :root {
-  --display: 'Kaise Latin', system-ui, sans-serif;
+  --display: 'Kaise Brand', system-ui, sans-serif;
 }
 
 :root:lang(hi, mr) {
-  --display: 'Kaise Latin', 'Kaise Devanagari', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Devanagari', system-ui, sans-serif;
 }
 
 :root:lang(bn, as) {
-  --display: 'Kaise Latin', 'Kaise Bengali', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Bengali', system-ui, sans-serif;
 }
 
 :root:lang(ta) {
-  --display: 'Kaise Latin', 'Kaise Tamil', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Tamil', system-ui, sans-serif;
 }
 
 :root:lang(te) {
-  --display: 'Kaise Latin', 'Kaise Telugu', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Telugu', system-ui, sans-serif;
 }
 
 :root:lang(gu) {
-  --display: 'Kaise Latin', 'Kaise Gujarati', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Gujarati', system-ui, sans-serif;
 }
 
 :root:lang(kn) {
-  --display: 'Kaise Latin', 'Kaise Kannada', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Kannada', system-ui, sans-serif;
 }
 
 :root:lang(or) {
-  --display: 'Kaise Latin', 'Kaise Odia', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Odia', system-ui, sans-serif;
 }
 
 :root:lang(ml) {
-  --display: 'Kaise Latin', 'Kaise Malayalam', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Malayalam', system-ui, sans-serif;
 }
 
 :root:lang(pa) {
-  --display: 'Kaise Latin', 'Kaise Punjabi', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Punjabi', system-ui, sans-serif;
 }
 
 :root:lang(ur) {
-  --display: 'Kaise Latin', 'Kaise Urdu', system-ui, sans-serif;
+  --display: 'Kaise Brand', 'Kaise Urdu', system-ui, sans-serif;
 }

@@ -166,6 +166,7 @@ a {
 }
 
 .mark {
+  margin-inline-start: 0.03em;
   color: var(--yellow);
 }
 

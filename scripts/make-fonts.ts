@@ -1,5 +1,6 @@
 /**
- * Makes the small font files in public/fonts from Anek and Noto Nastaliq Urdu (both OFL 1.1).
+ * Makes the small font files in public/fonts from Stack Sans Notch (our brand font, Latin only),
+ * Anek for Indian scripts, and Noto Nastaliq Urdu. All three are OFL 1.1.
  * Each holds one script at one weight. Run it again only when a font or a weight changes,
  * and then raise the folder number here and in src/styles/fonts.css: browsers keep them for a year.
  */
@@ -12,7 +13,6 @@ const letters = (from: number, to: number) =>
 const joiners = '\u200c\u200d';
 
 const anek: [family: string, script: string, letters: string][] = [
-  ['latin', 'latin', letters(0x20, 0x7e) + '·‘’“”–…₹'],
   ['devanagari', 'devanagari', letters(0x900, 0x97f) + joiners],
   ['bangla', 'bengali', letters(0x980, 0x9ff) + '।' + joiners],
   ['tamil', 'tamil', letters(0xb80, 0xbff) + joiners],
@@ -36,6 +36,12 @@ async function make(name: string, source: string, text: string, weight?: number)
   console.log(`${name}: ${Math.round(font.length / 1024)} KB`);
 }
 
+await make(
+  'stack',
+  '@fontsource-variable/stack-sans-notch/files/stack-sans-notch-latin-wght-normal.woff2',
+  letters(0x20, 0x7e) + '·‘’“”–…',
+  600,
+);
 for (const [family, script, text] of anek) {
   const file = `@fontsource-variable/anek-${family}/files/anek-${family}-${script}-wght-normal.woff2`;
   await make(family, file, text, 600);

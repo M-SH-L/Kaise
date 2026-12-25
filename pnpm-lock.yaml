@@ -39,9 +39,6 @@ importers:
       '@fontsource-variable/anek-kannada':
         specifier: 5.3.1
         version: 5.3.1
-      '@fontsource-variable/anek-latin':
-        specifier: 5.3.1
-        version: 5.3.1
       '@fontsource-variable/anek-malayalam':
         specifier: 5.3.1
         version: 5.3.1
@@ -52,6 +49,9 @@ importers:
         specifier: 5.3.1
         version: 5.3.1
       '@fontsource-variable/anek-telugu':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource-variable/stack-sans-notch':
         specifier: 5.3.1
         version: 5.3.1
       '@fontsource/noto-nastaliq-urdu':
@@ -690,9 +690,6 @@ packages:
   '@fontsource-variable/anek-kannada@5.3.1':
     resolution: {integrity: sha512-keIk/5fZBdKM4moHNy+06iGHBxPyy/eJtt5rjhV+BSEeFoNrVwe8grSmzWDxf1qzXLlyL0BAfs9IuY0Ku3NT3Q==}
 
-  '@fontsource-variable/anek-latin@5.3.1':
-    resolution: {integrity: sha512-lDmFd9E4p4hd9d7gB/2MTGTHrXElLiT/uJQ/tVaBCGjA7A95l00i3DusqIStikvd+f7+J3cvwIMEwa1JXT51Yw==}
-
   '@fontsource-variable/anek-malayalam@5.3.1':
     resolution: {integrity: sha512-asuHZG22o31GyxZeotfkZLt0LqvJq+5x9x7Pc9wKIAY8JTd3PhG10sLcruosVrAM/XEI3rE9zYTWCoKeH/kplQ==}
 
@@ -704,6 +701,9 @@ packages:
 
   '@fontsource-variable/anek-telugu@5.3.1':
     resolution: {integrity: sha512-1VwrxdTOP5SnfwaYhrOncEX6J+AufjSPr03CBzNB5ndUD6fhxHHaDqTAtuRpIgs0GAM+tHqdq45P9Et97+2V9A==}
+
+  '@fontsource-variable/stack-sans-notch@5.3.1':
+    resolution: {integrity: sha512-xl/Haej0odK4pouDRfj1yXz5qGBU4MTCJjh0osHgEd77V1tf9RqxnBufmuqxdi6/LtMzFMGjQQTbjwby8nvNKQ==}
 
   '@fontsource/noto-nastaliq-urdu@5.3.1':
     resolution: {integrity: sha512-Ie9n3oPY2oJSjX7+P00pjwErOjgLClWDve/5caTf1vU8OC7cf31b68TXEWO29sSZeu93r0yUIqylqkOlitOsxg==}
@@ -3441,8 +3441,6 @@ snapshots:
 
   '@fontsource-variable/anek-kannada@5.3.1': {}
 
-  '@fontsource-variable/anek-latin@5.3.1': {}
-
   '@fontsource-variable/anek-malayalam@5.3.1': {}
 
   '@fontsource-variable/anek-odia@5.3.1': {}
@@ -3450,6 +3448,8 @@ snapshots:
   '@fontsource-variable/anek-tamil@5.3.1': {}
 
   '@fontsource-variable/anek-telugu@5.3.1': {}
+
+  '@fontsource-variable/stack-sans-notch@5.3.1': {}
 
   '@fontsource/noto-nastaliq-urdu@5.3.1': {}
 

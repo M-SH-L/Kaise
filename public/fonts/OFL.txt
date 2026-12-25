@@ -1,5 +1,6 @@
 The fonts in this folder are cut-down copies, made by scripts/make-fonts.ts, of:
 
+- Stack Sans Notch: Copyright 2025 The Stack Sans Project Authors (https://github.com/DylanYoungKoto/Stack-Sans)
 - Anek: Copyright 2021 The Anek Project Authors (https://github.com/EkType/Anek)
 - Noto Nastaliq Urdu: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/nastaliq)
 
