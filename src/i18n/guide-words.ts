@@ -1,3 +1,4 @@
+import type { SectionId } from '../content/sections.ts';
 import type { LanguageCode } from './languages.ts';
 
 /** Words around a guide. A language needs these before it can have guides. */
@@ -26,6 +27,15 @@ export interface GuideWords {
   neverAsks: string;
   allGuides: string;
   draft: string;
+  /** The three parts of the site. */
+  sections: Record<SectionId, string>;
+  /** Shown on a part that has no guides yet. */
+  soon: string;
+  search: string;
+  searchHint: string;
+  /** {n} is how many. */
+  found: string;
+  notFound: string;
 }
 
 export const guideWords: Partial<Record<LanguageCode, GuideWords>> = {
@@ -50,6 +60,16 @@ export const guideWords: Partial<Record<LanguageCode, GuideWords>> = {
     neverAsks: 'Kaise never asks for your OTP, PIN, password or money.',
     allGuides: 'All guides',
     draft: 'Draft. We are still checking this guide.',
+    sections: {
+      official: 'Government and bank',
+      tech: 'Phone, internet and AI',
+      everyday: 'Everyday life',
+    },
+    soon: 'Coming soon',
+    search: 'Search all guides',
+    searchHint: 'Type a word, like Aadhaar',
+    found: 'Guides found: {n}',
+    notFound: 'No guide found. Try another word.',
   },
   hi: {
     notOfficial: 'मुफ़्त गाइड, सरकारी वेबसाइट नहीं',
@@ -72,6 +92,12 @@ export const guideWords: Partial<Record<LanguageCode, GuideWords>> = {
     neverAsks: 'Kaise कभी OTP, PIN, पासवर्ड या पैसे नहीं माँगता।',
     allGuides: 'सारी गाइड',
     draft: 'ड्राफ़्ट। इस गाइड की जाँच अभी चल रही है।',
+    sections: { official: 'सरकारी काम और बैंक', tech: 'फ़ोन, इंटरनेट और AI', everyday: 'रोज़मर्रा के काम' },
+    soon: 'जल्द आ रहा है',
+    search: 'गाइड खोजें',
+    searchHint: 'कोई शब्द लिखें, जैसे आधार',
+    found: 'गाइड मिलीं: {n}',
+    notFound: 'कोई गाइड नहीं मिली। दूसरा शब्द लिखें।',
   },
   bn: {
     notOfficial: 'বিনামূল্যের গাইড, সরকারি ওয়েবসাইট নয়',
@@ -94,6 +120,16 @@ export const guideWords: Partial<Record<LanguageCode, GuideWords>> = {
     neverAsks: 'Kaise কখনও OTP, PIN, পাসওয়ার্ড বা টাকা চায় না।',
     allGuides: 'সব গাইড',
     draft: 'খসড়া। এই গাইড এখনও যাচাই করা হচ্ছে।',
+    sections: {
+      official: 'সরকারি কাজ ও ব্যাঙ্ক',
+      tech: 'ফোন, ইন্টারনেট ও AI',
+      everyday: 'রোজকার কাজ',
+    },
+    soon: 'শীঘ্রই আসছে',
+    search: 'গাইড খুঁজুন',
+    searchHint: 'একটি শব্দ লিখুন, যেমন আধার',
+    found: 'গাইড পাওয়া গেছে: {n}',
+    notFound: 'কোনও গাইড পাওয়া যায়নি। অন্য শব্দ লিখুন।',
   },
   ta: {
     notOfficial: 'இலவச வழிகாட்டி, அரசு தளம் அல்ல',
@@ -116,6 +152,12 @@ export const guideWords: Partial<Record<LanguageCode, GuideWords>> = {
     neverAsks: 'Kaise ஒருபோதும் OTP, PIN, கடவுச்சொல், பணம் கேட்காது.',
     allGuides: 'எல்லா வழிகாட்டிகளும்',
     draft: 'வரைவு. இந்த வழிகாட்டியை இன்னும் சரிபார்க்கிறோம்.',
+    sections: { official: 'அரசு மற்றும் வங்கி', tech: 'போன், இணையம், AI', everyday: 'அன்றாட வாழ்க்கை' },
+    soon: 'விரைவில் வரும்',
+    search: 'வழிகாட்டி தேடு',
+    searchHint: 'ஒரு சொல் எழுதுங்கள். உதாரணம்: ஆதார்',
+    found: 'கிடைத்த வழிகாட்டிகள்: {n}',
+    notFound: 'வழிகாட்டி கிடைக்கவில்லை. வேறு சொல் எழுதுங்கள்.',
   },
   ur: {
     notOfficial: 'مفت گائیڈ، سرکاری ویب سائٹ نہیں',
@@ -138,5 +180,15 @@ export const guideWords: Partial<Record<LanguageCode, GuideWords>> = {
     neverAsks: 'Kaise کبھی OTP، PIN، پاس ورڈ یا پیسے نہیں مانگتا۔',
     allGuides: 'ساری گائیڈ',
     draft: 'مسودہ۔ اس گائیڈ کی جانچ ابھی جاری ہے۔',
+    sections: {
+      official: 'سرکاری کام اور بینک',
+      tech: 'فون، انٹرنیٹ اور AI',
+      everyday: 'روزمرہ کے کام',
+    },
+    soon: 'جلد آ رہا ہے',
+    search: 'گائیڈ تلاش کریں',
+    searchHint: 'کوئی لفظ لکھیں، جیسے آدھار',
+    found: 'گائیڈ ملیں: {n}',
+    notFound: 'کوئی گائیڈ نہیں ملی۔ دوسرا لفظ لکھیں۔',
   },
 };

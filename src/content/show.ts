@@ -1,4 +1,5 @@
 import type { Contact, Guide } from '../content-rules/schema.ts';
+import { sectionOf, sections, type Look } from './sections.ts';
 
 /** A run of text, with a link when it stands for a phone number or a website. */
 export interface Piece {
@@ -50,11 +51,12 @@ export function showsText(
 }
 
 /** Which colours a guide uses. Urgent guides look urgent, whatever their area. */
-export function lookOf({ urgent, area }: Pick<Guide, 'urgent' | 'area'>) {
+export function lookOf({ urgent, area }: Pick<Guide, 'urgent' | 'area'>): Look {
   if (urgent) return 'urgent';
-  return ['bank-account', 'upi-online-banking', 'loans-savings-insurance'].includes(area)
-    ? 'money'
-    : 'papers';
+  if (['bank-account', 'upi-online-banking', 'loans-savings-insurance'].includes(area)) {
+    return 'money';
+  }
+  return sections.find(({ id }) => id === sectionOf(area))?.look ?? 'papers';
 }
 
 /** Splits a step into the action, shown large, and what follows. A question keeps its answer. */

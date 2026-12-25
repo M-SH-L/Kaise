@@ -24,7 +24,7 @@ A free public website that explains everyday processes in simple words, in 13 la
 - Editor notes never go in `content/`. The checks refuse unknown fields.
 - Collect no personal data from readers. No third-party scripts except those the plan names.
 - Text on the page is one action per step, 15 words a sentence, in words a first-time phone user knows.
-- One idea per screen, centred, with one button. A step is one sentence and one picture. If a screen needs scrolling at 360 x 640 in English or Hindi, cut words.
+- One idea per screen, centred, with one button. A step is one sentence and one picture. If a screen needs scrolling at 360 x 640 in English or Hindi, cut words. Only the library is a list that scrolls.
 - Only the press of a button and the slide to the next screen move.
 - Use `start` and `end` in CSS, never `left` and `right`, so Urdu mirrors by itself.
 
@@ -32,6 +32,7 @@ A free public website that explains everyday processes in simple words, in 13 la
 
 - Draft guides are built everywhere except on `main` (`showsDrafts` in `src/content/show.ts`), so the live site shows only published ones. High-risk translations also stay off `main` until enough people have checked them (`showsText`).
 - Never add scroll snapping. It stops links inside a page from working on iPhones (WebKit bug 272079).
+- The site has three parts, in this order: official, tech, everyday (`src/content/sections.ts`). Every area belongs to one. The library page lists and searches all guides on the phone itself, so nothing typed is sent.
 - Pictures are drawn in `src/components/Picture.astro` and named in `src/content-rules/pictures.ts`. The logo font is Stack Sans Notch (Latin only). The main font is Noto Sans in every script, and Noto Nastaliq for Urdu. `scripts/make-fonts.ts` makes the files.
 - Write `:lang()` with one language. Chrome ignores a rule with a list, such as `:lang(hi, mr)`.
 - TypeScript stays on 6.0. `astro check` and `typescript-eslint` do not accept 7 yet.

@@ -15,6 +15,7 @@ const onPhone = [
   'call',
   'call-now',
   'money-stuck',
+  'phone',
 ].includes(name);
 ---
 
@@ -170,6 +171,31 @@ const onPhone = [
       <path class="white" d="M46 28h68v44H46z" />
       <path d="M58 44h44M58 58h28" />
       <path class="pop" d="M22 72h40l8 12h20l8-12h40v50a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8z" />
+    </>
+  )}
+  {name === 'building' && (
+    <>
+      <path class="pop" d="M80 28l52 28v10H28V56z" />
+      <path class="white" d="M38 66h84v46H38z" />
+      <path d="M54 72v34M71 72v34M89 72v34M106 72v34" class="thick" />
+      <path class="white" d="M28 112h104v16H28z" />
+    </>
+  )}
+  {name === 'phone' && (
+    <>
+      <rect class="pop" x="58" y="36" width="18" height="18" rx="5" />
+      <rect class="white" x="84" y="36" width="18" height="18" rx="5" />
+      <rect class="white" x="58" y="62" width="18" height="18" rx="5" />
+      <rect class="pop" x="84" y="62" width="18" height="18" rx="5" />
+      <path d="M66 112a20 20 0 0 1 28 0M73 104h14M80 118v1" />
+    </>
+  )}
+  {name === 'basket' && (
+    <>
+      <path d="M52 68l18-34M108 68L90 34" class="thick" />
+      <path class="pop" d="M32 76h96l-10 48a8 8 0 0 1-8 6H50a8 8 0 0 1-8-6z" />
+      <rect class="white" x="24" y="64" width="112" height="18" rx="9" />
+      <path d="M62 94v22M80 94v22M98 94v22" />
     </>
   )}
 </svg>

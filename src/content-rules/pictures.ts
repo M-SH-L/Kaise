@@ -19,6 +19,10 @@ export const pictures = [
   'block',
   'report',
   'keep',
+  // Sections of the site
+  'building',
+  'phone',
+  'basket',
 ] as const;
 
 export type PictureName = (typeof pictures)[number];

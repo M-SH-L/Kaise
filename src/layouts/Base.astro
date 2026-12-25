@@ -1,5 +1,6 @@
 ---
 import Logo from '../components/Logo.astro';
+import type { Look } from '../content/sections.ts';
 import { guideWords } from '../i18n/guide-words.ts';
 import { languages, type LanguageCode } from '../i18n/languages.ts';
 import '../styles/fonts.css';
@@ -14,7 +15,7 @@ interface Props {
   /** Languages this page exists in. */
   codes?: LanguageCode[];
   /** Colours of the page. */
-  look?: 'brand' | 'papers' | 'money' | 'urgent';
+  look?: Look;
   /** The bar at the top. The language page has none. */
   bar?: boolean;
 }

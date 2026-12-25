@@ -40,6 +40,11 @@ export const guides = all
   .filter(({ guide }) => drafts || guide.status === 'published')
   .sort((a, b) => Number(b.guide.urgent) - Number(a.guide.urgent));
 
+/** Languages with at least one guide. Only these have a library. */
+export const libraryCodes = languages
+  .map(({ code }) => code)
+  .filter((code) => guides.some(({ texts }) => texts.has(code)));
+
 export const guidesIn = (code: LanguageCode) =>
   guides.flatMap(({ guide, texts }) => {
     const text = texts.get(code);
