@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import LanguageList from '../layouts/LanguageList.astro';
+import { ui } from '../i18n/ui.ts';
+---
+
+<Base lang="en" title="Kaise · Choose your language" description={ui.en.tagline}>
+  <main>
+    <h1>How?</h1>
+    <p class="name">kaise</p>
+    <p class="tagline">Choose your language</p>
+    <nav aria-label="Languages">
+      <LanguageList />
+    </nav>
+  </main>
+</Base>

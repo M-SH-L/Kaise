@@ -1,0 +1,35 @@
+# Kaise
+
+A free public website that explains everyday processes in simple words, in 13 languages. The plan is the single source of truth: https://claude.ai/artifact/TWxqUDNtgS6ngPcBBWg7Un. Where a skill or a habit disagrees with the plan, the plan wins.
+
+## Commands
+
+- `pnpm install`, then `pnpm dev`
+- `pnpm verify` runs everything a pull request must pass. While working, run only the check for what you changed: `pnpm check:content`, `pnpm check:types`, `pnpm lint`, `pnpm test`, or `pnpm build && pnpm test:e2e`.
+
+## How to work
+
+1. One work package from the plan is one branch and one pull request. Read its row first.
+2. Write a short task list in `docs/plans/` for anything larger than a small fix.
+3. For search, the API, the import script and the content rules, write the failing test first.
+4. Look at every screen at 320 px and 390 px, in English, Hindi and Urdu, before calling it done.
+5. Mishaal merges. A merge to `main` goes live.
+
+## Rules that must not break
+
+- A wrong helpline is the worst bug here. Phone numbers and web addresses live only in `content/contacts.json`. In text, write `{phone:contact-id}` or `{site:contact-id}`.
+- Never set `calledOn` unless a person called the number. Never add a reviewer's name unless that person approved the text.
+- Never weaken a rule in `src/content-rules/` to make a guide pass. Fix the guide.
+- Never invent a step, fee, date or number. If no source supports it, leave it out.
+- Editor notes never go in `content/`. The checks refuse unknown fields.
+- Collect no personal data from readers. No third-party scripts except those the plan names.
+- Text on the page is one action per step, 15 words a sentence, in words a first-time phone user knows.
+- Use `start` and `end` in CSS, never `left` and `right`, so Urdu mirrors by itself.
+
+## Facts worth knowing
+
+- TypeScript stays on 6.0. `astro check` and `typescript-eslint` do not accept 7 yet.
+- In Claude Code on the web, run browser tests with `CHROMIUM_PATH=/opt/pw-browsers/chromium`.
+- Scripts run directly in Node, so relative imports in `.ts` files need the `.ts` ending and types must be erasable.
+- `public/_headers` allows no inline scripts or styles, and tells search engines to stay away until launch.
+- `languages.ts` marks which languages a native speaker has checked. Only a person's check changes that.
