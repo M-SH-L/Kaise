@@ -84,27 +84,29 @@ for (const [width, height] of [
   });
 }
 
-test('every guide fits a small phone, in English', async ({ page }) => {
-  test.setTimeout(120_000);
-  const faults: string[] = [];
-  for (const id of readdirSync('content/guides')) {
-    await page.setViewportSize({ width: 360, height: 640 });
-    await page.goto(`/en/guides/${id}/`);
-    await page.evaluate(() => document.fonts.ready.then(() => undefined));
-    const tall = await page.evaluate(() => {
-      const room = innerHeight - (document.querySelector('.bar')?.clientHeight ?? 0);
-      return [...document.querySelectorAll<HTMLElement>('.screen:not(#languages)')]
-        .filter((screen) => screen.offsetHeight > room + 2)
-        .map((screen) => screen.id || 'first');
-    });
-    await page.setViewportSize({ width: 320, height: 568 });
-    const sideways = await page.evaluate(
-      () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
-    );
-    if (tall.length || sideways) faults.push(`${id} ${tall.join(' ')} ${sideways}`);
-  }
-  expect(faults).toEqual([]);
-});
+for (const code of ['en', 'hi']) {
+  test(`every guide fits a small phone, in ${code}`, async ({ page }) => {
+    test.setTimeout(120_000);
+    const faults: string[] = [];
+    for (const id of readdirSync('content/guides')) {
+      await page.setViewportSize({ width: 360, height: 640 });
+      await page.goto(`/${code}/guides/${id}/`);
+      await page.evaluate(() => document.fonts.ready.then(() => undefined));
+      const tall = await page.evaluate(() => {
+        const room = innerHeight - (document.querySelector('.bar')?.clientHeight ?? 0);
+        return [...document.querySelectorAll<HTMLElement>('.screen:not(#languages)')]
+          .filter((screen) => screen.offsetHeight > room + 2)
+          .map((screen) => screen.id || 'first');
+      });
+      await page.setViewportSize({ width: 320, height: 568 });
+      const sideways = await page.evaluate(
+        () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
+      );
+      if (tall.length || sideways) faults.push(`${id} ${tall.join(' ')} ${sideways}`);
+    }
+    expect(faults).toEqual([]);
+  });
+}
 
 test('an untested guide says so, and so does a number nobody has called', async ({ page }) => {
   await page.goto('/en/guides/pan-apply/');

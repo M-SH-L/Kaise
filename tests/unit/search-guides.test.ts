@@ -3,11 +3,24 @@ import { expect, it } from 'vitest';
 import { textSchema } from '../../src/content-rules/schema.ts';
 import { makeSearch } from '../../src/search/search.ts';
 
+const read = (id: string, code: string) =>
+  textSchema.parse(JSON.parse(readFileSync(`content/guides/${id}/${code}.json`, 'utf8')));
+
+const ids = readdirSync('content/guides');
+
 const find = makeSearch(
-  readdirSync('content/guides').map((id) => {
-    const file = readFileSync(`content/guides/${id}/en.json`, 'utf8');
-    const { title, who, searchWords } = textSchema.parse(JSON.parse(file));
+  ids.map((id) => {
+    const { title, who, searchWords } = read(id, 'en');
     return { id, title, words: [title, who, ...searchWords].join(' ') };
+  }),
+);
+
+/** The Hindi library finds a guide by its Hindi words and by its English ones. */
+const findInHindi = makeSearch(
+  ids.map((id) => {
+    const texts = [read(id, 'hi'), read(id, 'en')];
+    const words = texts.flatMap(({ title, who, searchWords }) => [title, who, ...searchWords]);
+    return { id, title: read(id, 'hi').title, words: words.join(' ') };
   }),
 );
 
@@ -65,4 +78,32 @@ it.each([
   ['naukri', 'daily-find-job'],
 ])('finds "%s" in the first three', (query, id) => {
   expect(find(query)?.slice(0, 3)).toContain(id);
+});
+
+it.each([
+  ['आधार डाउनलोड', 'aadhaar-download'],
+  ['आधार में पता', 'aadhaar-update'],
+  ['पैन कार्ड', 'pan-apply'],
+  ['वोटर कार्ड', 'voter-register'],
+  ['राशन कार्ड', 'ration-card'],
+  ['जन्म प्रमाण पत्र', 'birth-certificate'],
+  ['आयुष्मान कार्ड', 'ayushman-card'],
+  ['पीएफ निकालना', 'epf-withdraw'],
+  ['खाता खोलना', 'bank-open'],
+  ['एटीएम', 'atm-use'],
+  ['गलत नंबर पर पैसे', 'upi-wrong-person'],
+  ['फोन चोरी', 'phone-lost-stolen'],
+  ['हिंदी कीबोर्ड', 'phone-language'],
+  ['व्हाट्सएप हैक', 'net-whatsapp-hacked'],
+  ['जीमेल पासवर्ड', 'net-recover-account'],
+  ['झूठी खबर', 'net-fake-news'],
+  ['चैटजीपीटी', 'ai-start'],
+  ['अनुवाद', 'ai-translate'],
+  ['ट्रेन टिकट', 'daily-train-ticket'],
+  ['गैस सिलेंडर', 'daily-gas-cylinder'],
+  ['नौकरी', 'daily-find-job'],
+  ['pan card', 'pan-apply'],
+  ['naukri', 'daily-find-job'],
+])('finds "%s" in the first three on the Hindi page', (query, id) => {
+  expect(findInHindi(query)?.slice(0, 3)).toContain(id);
 });

@@ -27,9 +27,9 @@
     "Fake websites sell birth certificates. Real ones end in “dot gov dot in”."
   ],
   "problems": [
-    "21 to 30 days late? You pay a late fee.",
-    "More than 30 days late? You also need the District Registrar’s permission.",
-    "More than 1 year late? A magistrate must give an order."
+    "21 to 30 days after the birth? You pay a late fee.",
+    "More than 30 days after? You also need the District Registrar’s permission.",
+    "More than 1 year after? A magistrate must give an order."
   ],
   "searchWords": ["janam praman patra", "birth certificate", "janm", "baby registration"]
 }
