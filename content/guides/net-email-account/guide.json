@@ -1,0 +1,29 @@
+{
+  "id": "net-email-account",
+  "area": "internet",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "mail",
+  "stepPictures": ["phone", "report", "mail", "password", "save-number", "tap", "paper"],
+  "contacts": ["account-help"],
+  "sources": [
+    {
+      "title": "Google, create an account for Gmail",
+      "url": "https://support.google.com/mail/answer/56256?hl=en",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, send attachments",
+      "url": "https://support.google.com/mail/answer/6584?hl=en&co=GENIE.Platform%3DAndroid",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

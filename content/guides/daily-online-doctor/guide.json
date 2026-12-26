@@ -1,0 +1,41 @@
+{
+  "id": "daily-online-doctor",
+  "area": "everyday",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "doctor",
+  "stepPictures": ["website", "phone", "report", "wait", "doctor", "download"],
+  "contacts": ["esanjeevani", "emergency"],
+  "sources": [
+    {
+      "title": "Delhi Health Department, eSanjeevani steps",
+      "url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/pamphlet_esanjeevni.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, how eSanjeevani OPD works (2020)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1635174&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "National Health Mission Maharashtra, telemedicine",
+      "url": "https://nhm.maharashtra.gov.in/en/scheme/telemedicine/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "All India Radio News, eSanjeevani, 6 Oct 2026",
+      "url": "https://newsonair.gov.in/esanjeevani-achieves-milestone-of-50-cr-teleconsultations-from-across-the-country/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

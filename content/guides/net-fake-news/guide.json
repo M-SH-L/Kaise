@@ -1,0 +1,29 @@
+{
+  "id": "net-fake-news",
+  "area": "internet",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "read",
+  "stepPictures": ["wait", "search", "website", "camera", "tell"],
+  "contacts": ["fact-check"],
+  "sources": [
+    {
+      "title": "PIB Fact Check FAQ",
+      "url": "https://www.pib.gov.in/FAQ_fact.aspx?reg=3&lang=1",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Meta, deepfake tipline launch",
+      "url": "https://about.fb.com/news/2024/02/mcas-whatsapp-helpline-curbing-the-spread-of-ai-generated-misinformation/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

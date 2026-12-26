@@ -1,0 +1,39 @@
+{
+  "title": "Spot online tricks",
+  "who": "For everyone.",
+  "needs": ["Nothing"],
+  "cost": "Free",
+  "time": "5 minutes to read",
+  "steps": [
+    {
+      "text": "“Police” keep you on a video call? Hang up."
+    },
+    {
+      "text": "“Your parcel has drugs”? Hang up."
+    },
+    {
+      "text": "A wedding card ends in “apk”? Do not open it."
+    },
+    {
+      "text": "“Power cut tonight, call us”? Check your own bill."
+    },
+    {
+      "text": "Easy work, then they ask you to pay? Stop."
+    },
+    {
+      "text": "“I am in trouble, send money”? Call their old number."
+    },
+    {
+      "text": "Not sure? Stop and ask someone you trust."
+    }
+  ],
+  "warnings": [
+    "Fear and hurry are the main signs of a trick.",
+    "Never share an OTP, PIN or your screen."
+  ],
+  "problems": [
+    "Money gone? Call {phone:cyber-fraud} at once.",
+    "Opened an app file? Turn off the internet. Call your bank."
+  ],
+  "searchWords": ["scam", "thagi", "digital arrest", "apk", "fake message", "fraud", "dhokha"]
+}

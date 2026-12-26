@@ -1,0 +1,47 @@
+{
+  "id": "daily-shop-online",
+  "area": "everyday",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "parcel",
+  "stepPictures": ["download", "search", "read", "check", "cash", "camera"],
+  "contacts": ["consumer", "cyber-fraud"],
+  "sources": [
+    {
+      "title": "ISEA (Government of India), safe online shopping",
+      "url": "https://infosecawareness.in/concept/online-shopping",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "RBI, BE(A)WARE booklet on frauds",
+      "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "CERT-In, Digital Safety Compass handbook",
+      "url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Consumer Protection (E-Commerce) Rules, 2020",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, online shopping rules from 1 January 2027",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

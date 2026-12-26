@@ -1,0 +1,46 @@
+{
+  "title": "Report a cybercrime",
+  "who": "For anyone facing hacking, threats, fake profiles or online abuse.",
+  "needs": ["Screenshots and web links", "The dates", "Your phone number"],
+  "cost": "Free",
+  "time": "20 to 30 minutes",
+  "steps": [
+    {
+      "text": "Money gone? Call {phone:cyber-fraud} first."
+    },
+    {
+      "text": "Save proof. Do not delete the chats."
+    },
+    {
+      "text": "Open {site:cyber-fraud}. Tap “File a complaint”."
+    },
+    {
+      "text": "Choose the kind of crime."
+    },
+    {
+      "text": "Sign in with your number and the OTP.",
+      "warning": "Never share this OTP with anyone."
+    },
+    {
+      "text": "Say what happened. Add your proof."
+    },
+    {
+      "text": "Submit. Save the complaint ID."
+    }
+  ],
+  "warnings": [
+    "Use only this official site.",
+    "The complaint ID is not an FIR. For a serious crime, go to the police."
+  ],
+  "problems": [
+    "Want to follow it? Sign in again and tap “Check status”.",
+    "Site not working? Take your proof to the police station."
+  ],
+  "searchWords": [
+    "cyber crime complaint",
+    "online shikayat",
+    "fake profile",
+    "blackmail",
+    "hacking"
+  ]
+}

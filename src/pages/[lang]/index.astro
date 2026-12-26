@@ -2,7 +2,7 @@
 import Logo from '../../components/Logo.astro';
 import Picture from '../../components/Picture.astro';
 import { guidesIn } from '../../content/guides.ts';
-import { lookOf } from '../../content/show.ts';
+import { sectionOf, sections } from '../../content/sections.ts';
 import { guideWords } from '../../i18n/guide-words.ts';
 import { languages } from '../../i18n/languages.ts';
 import { ui } from '../../i18n/ui.ts';
@@ -17,6 +17,9 @@ const { language } = Astro.props;
 const text = ui[language.code];
 const words = guideWords[language.code];
 const guides = guidesIn(language.code);
+const urgent = guides.find(({ guide }) => guide.urgent);
+const library = `/${language.code}/library/`;
+const filled = new Set(guides.map(({ guide }) => sectionOf(guide.area)));
 ---
 
 <Base lang={language.code} title={`${language.how} · Kaise`} description={text.tagline}>
@@ -42,16 +45,37 @@ const guides = guidesIn(language.code);
         <div class="middle">
           <h2>{words.help}</h2>
           <ul class="tiles">
-            {guides.map(({ guide, text: { title } }) => (
-              <li data-look={lookOf(guide)}>
-                <a href={`/${language.code}/guides/${guide.id}/`}>
-                  <Picture name={guide.picture} />
-                  <span>{title}</span>
+            {urgent && (
+              <li data-look="urgent">
+                <a href={`/${language.code}/guides/${urgent.guide.id}/`}>
+                  <Picture name={urgent.guide.picture} />
+                  <span>{urgent.text.title}</span>
                 </a>
+              </li>
+            )}
+            {sections.map(({ id, picture, look }) => (
+              <li data-look={look}>
+                {filled.has(id) ? (
+                  <a href={`${library}#${id}`}>
+                    <Picture name={picture} />
+                    <span>{words.sections[id]}</span>
+                  </a>
+                ) : (
+                  <p>
+                    <Picture name={picture} />
+                    <span>
+                      {words.sections[id]}
+                      <small>{words.soon}</small>
+                    </span>
+                  </p>
+                )}
               </li>
             ))}
           </ul>
         </div>
+        <a class="button" href={library}>
+          {words.search}
+        </a>
       </section>
     )}
 

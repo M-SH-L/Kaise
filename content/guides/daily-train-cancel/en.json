@@ -1,0 +1,37 @@
+{
+  "title": "Cancel a train ticket",
+  "who": "For anyone who cannot travel, or whose train is late.",
+  "needs": ["Your PNR", "The account you booked with"],
+  "cost": "The earlier you cancel, the less you lose.",
+  "time": "5 minutes. Refunds take days.",
+  "steps": [
+    {
+      "text": "Open RailOne or {site:irctc}. Go to “My bookings”."
+    },
+    {
+      "text": "Choose the ticket. Tap “Cancel”."
+    },
+    {
+      "text": "Pick the passengers."
+    },
+    {
+      "text": "More than 72 hours before? Only a small fee is cut."
+    },
+    {
+      "text": "72 to 24 hours before? You lose 25%. Later, 50%."
+    },
+    {
+      "text": "Less than 8 hours before? There is no refund."
+    }
+  ],
+  "warnings": [
+    "Never share an OTP or card number to get a refund.",
+    "A confirmed Tatkal ticket gets no refund."
+  ],
+  "problems": [
+    "Railway cancelled the train? An online ticket is refunded by itself.",
+    "Over 3 hours late? File a “TDR” before the train leaves.",
+    "Stuck? Call {phone:rail} with your PNR."
+  ],
+  "searchWords": ["ticket cancel", "train refund", "tdr", "rail ticket wapas"]
+}

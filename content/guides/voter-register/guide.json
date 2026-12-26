@@ -1,0 +1,47 @@
+{
+  "id": "voter-register",
+  "area": "identity-papers",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "people",
+  "stepPictures": ["search", "website", "report", "camera", "save-number", "wait", "download"],
+  "contacts": ["voter", "voter-search"],
+  "sources": [
+    {
+      "title": "Election Commission of India, page 1",
+      "url": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Election Commission of India, page 2",
+      "url": "https://www.eci.gov.in/eci/public/api/document?id=17560",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Election Commission of India, page 3",
+      "url": "https://www.eci.gov.in/eci/public/api/document?id=17556",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Chief Electoral Officer, Delhi",
+      "url": "https://ceodelhi.gov.in/PDFFolders/2026/FAQ_SIR2026.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Ghaziabad district",
+      "url": "https://ghaziabad.nic.in/en/door-to-door-voter-verification-campaign-26-october-2026/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

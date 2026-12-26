@@ -1,0 +1,35 @@
+{
+  "id": "ai-ask-well",
+  "area": "ai",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "chat",
+  "stepPictures": ["people", "tell", "paper", "report", "chat"],
+  "contacts": ["gemini-help"],
+  "sources": [
+    {
+      "title": "Google Workspace, writing effective prompts",
+      "url": "https://workspace.google.com/resources/ai/writing-effective-prompts/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Anthropic, get started with Claude",
+      "url": "https://support.claude.com/en/articles/8114491-get-started-with-claude",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Anthropic, can you trust what AI tells you?",
+      "url": "https://academy.claude.com/tutorials/can-you-trust-what-ai-tells-you",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Understand a paper with AI",
+  "who": "For anyone with a letter or bill that is hard to read.",
+  "needs": ["An AI app that takes photos"],
+  "cost": "Free, with a daily limit",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Cover names, account numbers and Aadhaar."
+    },
+    {
+      "text": "Open the app. Tap the plus or camera sign."
+    },
+    {
+      "text": "Take a clear photo in good light."
+    },
+    {
+      "text": "Ask “What is this? What must I do, and by when?”"
+    },
+    {
+      "text": "Check the dates and amounts on the paper yourself."
+    }
+  ],
+  "warnings": [
+    "It can misread numbers, stamps and handwriting.",
+    "Never take a medicine dose from AI. Ask the doctor or chemist."
+  ],
+  "problems": [
+    "Still not clear? Take it to the office that sent it.",
+    "A Common Service Centre can also help."
+  ],
+  "searchWords": ["chitthi samajhna", "bill padhna", "notice", "document padhna", "photo se"]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ai-write-letter",
+  "area": "ai",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "paper",
+  "stepPictures": ["report", "chat", "paper", "read", "tell", "keep"],
+  "contacts": ["legal-aid"],
+  "sources": [
+    {
+      "title": "OpenAI, writing with ChatGPT",
+      "url": "https://openai.com/academy/writing/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "OpenAI, terms of use",
+      "url": "https://openai.com/policies/row-terms-of-use/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google Workspace, writing effective prompts",
+      "url": "https://workspace.google.com/resources/ai/writing-effective-prompts/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

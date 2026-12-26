@@ -1,0 +1,49 @@
+{
+  "title": "Change your address in Aadhaar",
+  "who": "For anyone whose Aadhaar address is old or wrong.",
+  "needs": [
+    "Your Aadhaar number",
+    "The phone number linked to Aadhaar",
+    "A paper that shows the new address"
+  ],
+  "cost": "₹75",
+  "time": "Track it with your request number.",
+  "steps": [
+    {
+      "text": "Open {site:aadhaar-online} and log in."
+    },
+    {
+      "text": "Type the OTP sent to your phone.",
+      "warning": "Never share this OTP with anyone."
+    },
+    {
+      "text": "Choose address update. Type your new address."
+    },
+    {
+      "text": "Upload a clear photo of your paper."
+    },
+    {
+      "text": "Pay ₹75 and submit."
+    },
+    {
+      "text": "Save the request number. Use it to check the status."
+    }
+  ],
+  "warnings": [
+    "Use only the official site or the official Aadhaar app.",
+    "Never give your OTP to someone who calls you."
+  ],
+  "problems": [
+    "Number not linked? Link your phone first, or go to a centre.",
+    "Refused? Apply again with a clearer paper that matches what you typed.",
+    "Birth date, photo or fingerprints? Go to an Aadhaar centre with original papers."
+  ],
+  "searchWords": [
+    "pata badalna",
+    "address change",
+    "aadhaar update",
+    "name correction",
+    "date of birth",
+    "naam sudhar"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "daily-train-cancel",
+  "area": "everyday",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "train",
+  "stepPictures": ["phone", "tap", "people", "money-back", "money-stuck", "wait"],
+  "contacts": ["rail", "irctc"],
+  "sources": [
+    {
+      "title": "All India Radio News, railway refund reform",
+      "url": "https://newsonair.gov.in/railways-minister-ashwini-vaishnaw-launches-five-reforms-in-railways-52-reforms-in-52-weeks-drive/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "New India Samachar, April 2026",
+      "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Apr/2nd/English/files/basic-html/page7.html",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "RailSeatGap, charges by class",
+      "url": "https://railseatgap.in/ticket-cancellation-and-refund-rules",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

@@ -1,0 +1,35 @@
+{
+  "id": "pan-apply",
+  "area": "identity-papers",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "card",
+  "stepPictures": ["website", "tap", "file-locked", "save-number", "code", "download"],
+  "contacts": ["income-tax"],
+  "sources": [
+    {
+      "title": "Income Tax Department, page 1",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/Instant%20e-PAN-faq?mobile-app=1",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Income Tax Department, page 2",
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-93-94-95-96-faqs",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "businesstoday.in",
+      "url": "https://www.businesstoday.in/personal-finance/news/story/new-pan-card-rules-from-april-1-2026-how-to-apply-via-protean-e-filing-portal-523997-2026-04-03",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

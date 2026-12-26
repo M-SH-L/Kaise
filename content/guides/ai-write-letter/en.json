@@ -1,0 +1,33 @@
+{
+  "title": "Write a letter with AI",
+  "who": "For anyone who needs a letter, application or complaint.",
+  "needs": ["An AI app", "The facts"],
+  "cost": "Free",
+  "time": "10 minutes",
+  "steps": [
+    {
+      "text": "Write the facts: who, what, when and where."
+    },
+    {
+      "text": "Ask “Write a polite application to my bank manager”."
+    },
+    {
+      "text": "Leave blanks for account numbers. Fill them by hand."
+    },
+    {
+      "text": "Read every line. Remove what is not true."
+    },
+    {
+      "text": "Ask for it in your language too."
+    },
+    {
+      "text": "Copy it, sign it and keep a photo."
+    }
+  ],
+  "warnings": [
+    "AI may add a law or date that is not real.",
+    "You are responsible for what you sign."
+  ],
+  "problems": ["Court or police matter? For a free lawyer, call {phone:legal-aid}."],
+  "searchWords": ["application likhna", "chitthi", "letter", "ai se likhna", "prarthana patra"]
+}

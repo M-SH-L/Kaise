@@ -1,0 +1,23 @@
+{
+  "id": "bank-aadhaar-dbt",
+  "area": "bank-account",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "money-back",
+  "stepPictures": ["building", "tell", "report", "wait", "aadhaar", "money-back"],
+  "contacts": ["npci", "aadhaar"],
+  "sources": [
+    {
+      "title": "National Scholarship Portal",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/npci_base.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

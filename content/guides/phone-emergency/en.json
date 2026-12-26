@@ -1,0 +1,33 @@
+{
+  "title": "Set up emergency help on your phone",
+  "who": "For everyone.",
+  "needs": ["An Android phone", "One or two family numbers"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Open Settings, then “Safety and emergency”."
+    },
+    {
+      "text": "Tap “Emergency SOS”, then “Start setup”."
+    },
+    {
+      "text": "Add one or two family numbers."
+    },
+    {
+      "text": "Add your blood group and illnesses."
+    },
+    {
+      "text": "To use it, press the power button five times."
+    }
+  ],
+  "warnings": [
+    "It does not work in airplane mode or with Battery Saver on.",
+    "Show children how it works, so they do not call by mistake."
+  ],
+  "problems": [
+    "In danger now? Call {phone:emergency} from any phone.",
+    "No answer? Go to the nearest police station or hospital."
+  ],
+  "searchWords": ["sos", "emergency", "112", "panic button", "power button"]
+}

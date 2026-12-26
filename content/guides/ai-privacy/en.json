@@ -1,0 +1,33 @@
+{
+  "title": "What never to tell AI",
+  "who": "For everyone who uses AI.",
+  "needs": ["Your AI app"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Never type Aadhaar, PAN, card numbers or an OTP."
+    },
+    {
+      "text": "Taking a photo of a paper? Cover names and numbers."
+    },
+    {
+      "text": "ChatGPT: open Settings, then “Data controls”."
+    },
+    {
+      "text": "Turn off “Improve the model for everyone”."
+    },
+    {
+      "text": "Gemini: open its history settings. Turn “History” off."
+    }
+  ],
+  "warnings": [
+    "Never share a password or PIN with AI.",
+    "People may read some Gemini chats, even after you delete them."
+  ],
+  "problems": [
+    "Shared a password? Change it now.",
+    "Shared a card number? Ask your bank to block the card."
+  ],
+  "searchWords": ["ai privacy", "chat delete", "private", "chatgpt data"]
+}

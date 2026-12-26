@@ -1,0 +1,35 @@
+{
+  "title": "Keep your papers on your phone",
+  "who": "For anyone who wants Aadhaar, PAN or marksheets on the phone.",
+  "needs": ["Aadhaar with a linked phone number"],
+  "cost": "Free",
+  "time": "A few minutes",
+  "steps": [
+    {
+      "text": "Install DigiLocker from the Play Store or App Store."
+    },
+    {
+      "text": "Sign up with your phone number and set a PIN.",
+      "warning": "Never share this PIN or an OTP."
+    },
+    {
+      "text": "Verify your Aadhaar."
+    },
+    {
+      "text": "Search for a paper, such as your driving licence."
+    },
+    {
+      "text": "Type its number. Tap “Get Document”."
+    },
+    {
+      "text": "Find it under “Issued Documents”. Show it from the app."
+    }
+  ],
+  "warnings": ["Each person needs their own account.", "Never share your DigiLocker PIN or OTP."],
+  "problems": [
+    "Paper not found? The name may not match Aadhaar.",
+    "Photos you upload yourself do not count as originals.",
+    "Some offices still ask for paper. Carry it for important work."
+  ],
+  "searchWords": ["digilocker", "driving licence phone", "marksheet download", "digital documents"]
+}

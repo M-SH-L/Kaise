@@ -1,0 +1,37 @@
+{
+  "title": "See which SIMs are in your name",
+  "who": "For everyone who has given an ID for a SIM.",
+  "needs": ["Your phone number"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Open {site:sanchar-saathi}."
+    },
+    {
+      "text": "Choose “Know mobile connections in your name”."
+    },
+    {
+      "text": "Type your number and the OTP.",
+      "warning": "Never share this OTP with anyone."
+    },
+    {
+      "text": "See the numbers taken on your ID."
+    },
+    {
+      "text": "Do not know one? Tick it and choose “Not my number”."
+    },
+    {
+      "text": "Tap “Report”. Save the reference."
+    }
+  ],
+  "warnings": [
+    "Crime with a SIM in your name can bring trouble to you.",
+    "Check a few times a year."
+  ],
+  "problems": [
+    "One person can hold up to nine numbers. Some states allow six.",
+    "Not working? Visit your mobile company’s shop with your ID."
+  ],
+  "searchWords": ["mere naam par sim", "kitne sim", "fake sim", "tafcop", "sim check"]
+}

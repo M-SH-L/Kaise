@@ -1,0 +1,36 @@
+{
+  "title": "Buy something online safely",
+  "who": "For first-time online shoppers.",
+  "needs": ["A phone", "Your address with PIN code"],
+  "cost": "The price and delivery",
+  "time": "15 minutes",
+  "steps": [
+    {
+      "text": "Use a known app from the Play Store."
+    },
+    {
+      "text": "Search the item. Compare price, seller and reviews."
+    },
+    {
+      "text": "Read the return rule before you buy."
+    },
+    {
+      "text": "Look at the final total. Remove extra items."
+    },
+    {
+      "text": "First order? Pay on delivery if you can."
+    },
+    {
+      "text": "Film the parcel while you open it. Keep the bill."
+    }
+  ],
+  "warnings": [
+    "Do not open links for prizes or big discounts.",
+    "Never share an OTP for a parcel you did not order."
+  ],
+  "problems": [
+    "Need help? Use “Help” inside the app, not a search result.",
+    "Problem with a seller? Call {phone:consumer}."
+  ],
+  "searchWords": ["online shopping", "amazon", "flipkart", "meesho", "saman mangana", "cod"]
+}

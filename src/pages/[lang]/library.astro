@@ -1,0 +1,107 @@
+---
+import Picture from '../../components/Picture.astro';
+import { guides as all, guidesIn, libraryCodes } from '../../content/guides.ts';
+import { groupByArea, sectionOf, sections } from '../../content/sections.ts';
+import { lookOf } from '../../content/show.ts';
+import { guideWords } from '../../i18n/guide-words.ts';
+import { ui } from '../../i18n/ui.ts';
+import Base from '../../layouts/Base.astro';
+import LanguageList from '../../layouts/LanguageList.astro';
+
+export function getStaticPaths() {
+  return libraryCodes.map((code) => ({ params: { lang: code }, props: { code } }));
+}
+
+const { code } = Astro.props;
+const words = guideWords[code];
+if (!words) throw new Error(`src/i18n/guide-words.ts has no words for "${code}"`);
+const guides = guidesIn(code);
+
+/** What else finds a guide: who it is for, other names, and its English name in every language. */
+const searchText = (id: string) => {
+  const texts = all.find(({ guide }) => guide.id === id)?.texts;
+  return [texts?.get(code), texts?.get('en')]
+    .flatMap((text) => (text ? [text.title, text.who, ...text.searchWords] : []))
+    .join(' ');
+};
+---
+
+<Base
+  lang={code}
+  title={`${words.allGuides} · Kaise`}
+  description={ui[code].tagline}
+  path="library/"
+  codes={libraryCodes}
+>
+  <main>
+    <section class="library paper">
+      <h1>{words.allGuides}</h1>
+      {/* Works only with a script, which shows it. Without one, the list below has every guide. */}
+      <form class="search" role="search" hidden>
+        <label for="query">{words.searchHint}</label>
+        <div class="box">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M10.5 4a6.5 6.5 0 1 0 0 13a6.5 6.5 0 1 0 0-13zM15.5 15.5L21 21"></path>
+          </svg>
+          <input
+            id="query"
+            type="search"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            enterkeyhint="search"
+          />
+        </div>
+        <p role="status" data-found={words.found} data-not-found={words.notFound}></p>
+      </form>
+      <ul class="tiles" id="results" hidden></ul>
+
+      <div id="sections">
+        {sections.map(({ id }) => {
+          const here = guides.filter(({ guide }) => sectionOf(guide.area) === id);
+          return (
+            <section id={id}>
+              <h2>{words.sections[id]}</h2>
+              {here.length ? (
+                groupByArea(id, here).map(({ area, guides: group }) => (
+                  <>
+                    {area && <h3>{words.areas[area]}</h3>}
+                    <ul class="tiles">
+                      {group.map(({ guide, text }) => (
+                        <li
+                          data-look={lookOf(guide)}
+                          data-guide={guide.id}
+                          data-words={searchText(guide.id)}
+                        >
+                          <a href={`/${code}/guides/${guide.id}/`}>
+                            <Picture name={guide.picture} />
+                            <span>{text.title}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                ))
+              ) : (
+                <p>{words.soon}</p>
+              )}
+            </section>
+          );
+        })}
+      </div>
+    </section>
+
+    <section class="screen" id="languages">
+      <div class="middle">
+        <h2>{ui[code].otherLanguages}</h2>
+        <nav aria-label={ui[code].otherLanguages}>
+          <LanguageList except={code} codes={libraryCodes} path="library/" />
+        </nav>
+      </div>
+    </section>
+  </main>
+</Base>
+
+<script>
+  import '../../search/library.ts';
+</script>

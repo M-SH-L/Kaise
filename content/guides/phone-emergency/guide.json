@@ -1,0 +1,35 @@
+{
+  "id": "phone-emergency",
+  "area": "phone",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "call-now",
+  "stepPictures": ["settings", "tap", "people", "doctor", "call-now"],
+  "contacts": ["emergency"],
+  "sources": [
+    {
+      "title": "Google, get help in an emergency",
+      "url": "https://support.google.com/android/answer/9319337?hl=en-IN",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, 112 emergency system",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1565239",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Sanchar Saathi portal",
+      "url": "https://www.sancharsaathi.gov.in/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

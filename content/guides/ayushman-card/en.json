@@ -1,0 +1,31 @@
+{
+  "title": "Get free hospital treatment",
+  "who": "For families on the government list, and everyone aged 70 or above.",
+  "needs": ["Aadhaar", "Your phone"],
+  "cost": "Free. It covers up to ₹5 lakh a year.",
+  "time": "The official pages give no fixed time.",
+  "steps": [
+    {
+      "text": "Open {site:ayushman-online}."
+    },
+    {
+      "text": "Check if your family can get the card."
+    },
+    {
+      "text": "Do e-KYC with Aadhaar."
+    },
+    {
+      "text": "Download the card."
+    },
+    {
+      "text": "Going to hospital? Check first that it is on the list."
+    }
+  ],
+  "warnings": ["The card is free. Pay no one for it."],
+  "problems": [
+    "No smartphone? Go to a Common Service Centre or a listed hospital.",
+    "Aged 70 or above? You can get it at any income.",
+    "Name not found? Call {phone:ayushman}, day or night."
+  ],
+  "searchWords": ["ayushman card", "golden card", "pmjay", "free ilaj", "hospital", "vay vandana"]
+}

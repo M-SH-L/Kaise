@@ -1,0 +1,33 @@
+{
+  "title": "Find a job, and avoid fake ones",
+  "who": "For anyone looking for work.",
+  "needs": ["A phone", "Your resume and ID"],
+  "cost": "Free. Never pay for a job.",
+  "time": "30 minutes to register",
+  "steps": [
+    {
+      "text": "Register at {site:jobs}. It is a free government site."
+    },
+    {
+      "text": "Fill in your skills."
+    },
+    {
+      "text": "Search for jobs near you."
+    },
+    {
+      "text": "Look up the company’s own website before you apply."
+    },
+    {
+      "text": "Go to interviews in an office. Tell someone where you are."
+    }
+  ],
+  "warnings": [
+    "A real employer never asks for a fee. Never share an OTP.",
+    "Paid to “like” videos? They will soon ask you to pay."
+  ],
+  "problems": [
+    "Paid for a fake job? Call {phone:cyber-fraud}.",
+    "Work abroad? Check the agent at {site:overseas-work} first."
+  ],
+  "searchWords": ["naukri", "job", "rojgar", "kaam", "fake job", "ncs"]
+}

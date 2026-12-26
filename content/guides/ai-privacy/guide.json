@@ -1,0 +1,29 @@
+{
+  "id": "ai-privacy",
+  "area": "ai",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "lock",
+  "stepPictures": ["block", "camera", "settings", "tap", "settings"],
+  "contacts": ["cyber-fraud"],
+  "sources": [
+    {
+      "title": "OpenAI, data controls",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, Gemini Apps Privacy Hub",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en-GB",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

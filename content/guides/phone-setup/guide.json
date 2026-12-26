@@ -1,0 +1,41 @@
+{
+  "id": "phone-setup",
+  "area": "phone",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "phone",
+  "stepPictures": ["sim", "tap", "signal", "phone", "mail", "lock", "settings"],
+  "contacts": ["android-help"],
+  "sources": [
+    {
+      "title": "Samsung, set up a new Galaxy A17",
+      "url": "https://www.samsung.com/us/support/answer/ANS10010129/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, copy data to a new Android",
+      "url": "https://support.google.com/android/answer/13761358",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, set a screen lock",
+      "url": "https://support.google.com/android/answer/9079129?hl=en",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, check and update Android",
+      "url": "https://support.google.com/android/answer/7680439?hl=en-GB",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

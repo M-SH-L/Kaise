@@ -1,0 +1,34 @@
+{
+  "title": "File a police complaint (FIR)",
+  "who": "For anyone who has faced or seen a crime.",
+  "needs": ["What happened, when and where", "Photos, messages or bills"],
+  "cost": "Free",
+  "time": "You get a free copy at once.",
+  "steps": [
+    {
+      "text": "In danger now? Call {phone:emergency}."
+    },
+    {
+      "text": "Go to any police station."
+    },
+    {
+      "text": "Tell them what happened. They write it down."
+    },
+    {
+      "text": "Listen as they read it back. Then sign."
+    },
+    {
+      "text": "Ask for your free copy."
+    }
+  ],
+  "warnings": [
+    "Real police do not ask for money on a call.",
+    "Did you send the report online? Sign it within 3 days."
+  ],
+  "problems": [
+    "Police refuse? Post your complaint to the Superintendent of Police.",
+    "Still nothing? Apply to the Magistrate.",
+    "For a free lawyer, call {phone:legal-aid}."
+  ],
+  "searchWords": ["fir", "police report", "thana", "shikayat", "complaint", "zero fir"]
+}

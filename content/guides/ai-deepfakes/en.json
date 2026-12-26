@@ -1,0 +1,36 @@
+{
+  "title": "Spot fake voices and videos",
+  "who": "For everyone, mainly parents and older people.",
+  "needs": ["Nothing"],
+  "cost": "Free",
+  "time": "10 minutes",
+  "steps": [
+    {
+      "text": "A voice can be copied. A known voice is not proof."
+    },
+    {
+      "text": "“Send money now”? Hang up. Call their old number."
+    },
+    {
+      "text": "Choose a family secret word today."
+    },
+    {
+      "text": "A famous person sells an investment? Do not trust it."
+    },
+    {
+      "text": "A fake of you online? Report it in the app first."
+    },
+    {
+      "text": "Then report it at {site:cyber-fraud}."
+    }
+  ],
+  "warnings": [
+    "Never share an OTP, even if the voice sounds like family.",
+    "Do not share a fake without saying it is fake."
+  ],
+  "problems": [
+    "Money gone? Call {phone:cyber-fraud} at once.",
+    "The app did not help? Appeal at {site:appeals}."
+  ],
+  "searchWords": ["deepfake", "nakli awaaz", "fake video", "ai voice", "ai scam"]
+}

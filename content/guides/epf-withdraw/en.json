@@ -1,0 +1,33 @@
+{
+  "title": "Take out PF money",
+  "who": "For PF members who need money, or who left work.",
+  "needs": ["Your active UAN", "Aadhaar, PAN and bank account linked to it"],
+  "cost": "Free. Tax may be cut in some cases.",
+  "time": "Within 20 days of a complete claim",
+  "steps": [
+    {
+      "text": "Check that your Aadhaar and bank account are approved."
+    },
+    {
+      "text": "Open UMANG or the EPFO member site."
+    },
+    {
+      "text": "Start a claim. Choose the reason, such as illness."
+    },
+    {
+      "text": "Submit the claim.",
+      "warning": "Never share an OTP or password."
+    },
+    {
+      "text": "Follow the claim at {site:epf-passbook}."
+    }
+  ],
+  "warnings": ["PF services are free. Do not pay an agent or cyber cafe."],
+  "problems": [
+    "You need 12 months of PF membership.",
+    "25% of the money must stay in the account.",
+    "Want everything after leaving work? The rule now needs 12 months without PF work.",
+    "Stuck? Call {phone:epfo}."
+  ],
+  "searchWords": ["pf nikalna", "pf withdrawal", "pf advance", "pf claim", "provident fund"]
+}

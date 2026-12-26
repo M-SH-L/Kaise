@@ -1,0 +1,33 @@
+{
+  "title": "Complain about a bank",
+  "who": "For anyone whose bank did not solve a problem.",
+  "needs": ["A copy of your complaint to the bank", "The reply from the bank, if any"],
+  "cost": "Free",
+  "time": "The bank gets 30 days. Then you have 90 days.",
+  "steps": [
+    {
+      "text": "Complain to the bank first, in writing."
+    },
+    {
+      "text": "Keep the complaint number and date."
+    },
+    {
+      "text": "Wait 30 days for an answer."
+    },
+    {
+      "text": "No answer? Open {site:rbi-complaints}."
+    },
+    {
+      "text": "Tap “File a Complaint”. Say what you want."
+    },
+    {
+      "text": "Save the number and track it."
+    }
+  ],
+  "warnings": ["It is free. You do not need a lawyer or an agent."],
+  "problems": [
+    "RBI says no if you did not ask the bank first.",
+    "Need help? Call {phone:rbi-complaints}, 8 am to 10 pm, Monday to Saturday."
+  ],
+  "searchWords": ["bank shikayat", "rbi complaint", "ombudsman", "lokpal", "bank problem"]
+}

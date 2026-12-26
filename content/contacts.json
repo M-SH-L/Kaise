@@ -38,5 +38,421 @@
     "site": "https://cms.rbi.org.in",
     "source": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf",
     "calledOn": "2026-12-25"
+  },
+  {
+    "id": "women",
+    "name": "Women’s helpline",
+    "phone": "181",
+    "site": null,
+    "source": "https://www.ncw.gov.in/other-useful-helplines/",
+    "calledOn": null
+  },
+  {
+    "id": "child",
+    "name": "Child helpline",
+    "phone": "1098",
+    "site": null,
+    "source": "https://www.ncw.gov.in/other-useful-helplines/",
+    "calledOn": null
+  },
+  {
+    "id": "ambulance",
+    "name": "Ambulance",
+    "phone": "108",
+    "site": null,
+    "source": "https://www.ncw.gov.in/other-useful-helplines/",
+    "calledOn": null
+  },
+  {
+    "id": "gas-leak",
+    "name": "Gas leak",
+    "phone": "1906",
+    "site": null,
+    "source": "https://www.pmuy.gov.in/faq.html",
+    "calledOn": null
+  },
+  {
+    "id": "elder",
+    "name": "Elderline, for older people",
+    "phone": "14567",
+    "site": null,
+    "source": "https://depwd.gov.in/en/others-helplines/",
+    "calledOn": null
+  },
+  {
+    "id": "tele-manas",
+    "name": "Tele MANAS, mental health",
+    "phone": "14416",
+    "site": null,
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557&reg=48&lang=2",
+    "calledOn": null
+  },
+  {
+    "id": "legal-aid",
+    "name": "Free legal help (NALSA)",
+    "phone": "15100",
+    "site": "https://nalsa.gov.in",
+    "source": "https://nalsa.gov.in/promoting-inclusive-legal-system/",
+    "calledOn": null
+  },
+  {
+    "id": "income-tax",
+    "name": "Income tax e-filing",
+    "phone": "1800 103 0025",
+    "site": "https://www.incometax.gov.in",
+    "source": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/link-aadhaar-um",
+    "calledOn": null
+  },
+  {
+    "id": "voter",
+    "name": "Voter helpline",
+    "phone": "1950",
+    "site": "https://voters.eci.gov.in",
+    "source": "https://ceodelhi.gov.in/PDFFolders/2026/FAQ_SIR2026.pdf",
+    "calledOn": null
+  },
+  {
+    "id": "voter-search",
+    "name": "Search the voter list",
+    "phone": null,
+    "site": "https://electoralsearch.eci.gov.in",
+    "source": "https://www.eci.gov.in/eci/public/api/document?id=17560",
+    "calledOn": null
+  },
+  {
+    "id": "food",
+    "name": "Ration helpline",
+    "phone": "1967",
+    "site": "https://nfsa.gov.in",
+    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335306&reg=1&lang=1",
+    "calledOn": null
+  },
+  {
+    "id": "digilocker",
+    "name": "DigiLocker",
+    "phone": null,
+    "site": "https://www.digilocker.gov.in",
+    "source": "https://www.digilocker.gov.in/assets/DIGILOCKER%20ASK%20EXPERT.pdf",
+    "calledOn": null
+  },
+  {
+    "id": "digilocker-help",
+    "name": "DigiLocker support",
+    "phone": null,
+    "site": "https://support.digilocker.gov.in",
+    "source": "https://www.digilocker.gov.in/assets/DIGILOCKER%20ASK%20EXPERT.pdf",
+    "calledOn": null
+  },
+  {
+    "id": "births",
+    "name": "Birth and death registration",
+    "phone": null,
+    "site": "https://dc.crsorgi.gov.in",
+    "source": "https://dc.crsorgi.gov.in/assets/download/FAQ_of_CRS_Latest.pdf",
+    "calledOn": null
+  },
+  {
+    "id": "myscheme",
+    "name": "myScheme",
+    "phone": "011-24303714",
+    "site": "https://www.myscheme.gov.in",
+    "source": "https://www.myscheme.gov.in/faqs",
+    "calledOn": null
+  },
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN",
+    "phone": "155261",
+    "site": "https://pmkisan.gov.in",
+    "source": "https://depwd.gov.in/en/others-helplines/",
+    "calledOn": null
+  },
+  {
+    "id": "ayushman",
+    "name": "Ayushman Bharat",
+    "phone": "14555",
+    "site": "https://pmjay.gov.in",
+    "source": "https://nha.gov.in/Contact-Us",
+    "calledOn": null
+  },
+  {
+    "id": "ayushman-online",
+    "name": "Ayushman card online",
+    "phone": null,
+    "site": "https://beneficiary.nha.gov.in",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&reg=48&lang=2",
+    "calledOn": null
+  },
+  {
+    "id": "epfo",
+    "name": "Provident fund (EPFO)",
+    "phone": "14470",
+    "site": "https://www.epfindia.gov.in",
+    "source": "https://www.epfindia.gov.in/site_en/Help.php",
+    "calledOn": null
+  },
+  {
+    "id": "epf-passbook",
+    "name": "PF passbook",
+    "phone": null,
+    "site": "https://passbook.epfindia.gov.in",
+    "source": "https://www.epfindia.gov.in/site_en/FAQ.php",
+    "calledOn": null
+  },
+  {
+    "id": "npci",
+    "name": "UPI (NPCI)",
+    "phone": null,
+    "site": "https://www.npci.org.in",
+    "source": "https://npci.org.in/what-we-do/upi/dispute-redressal-mechanism",
+    "calledOn": null
+  },
+  {
+    "id": "bhim",
+    "name": "BHIM app",
+    "phone": "1800-120-1740",
+    "site": "https://www.bhimupi.org.in",
+    "source": "https://www.bhimupi.org.in/faq-s.html",
+    "calledOn": null
+  },
+  {
+    "id": "sbi",
+    "name": "State Bank of India",
+    "phone": "1800-1234",
+    "site": null,
+    "source": "https://sbi.bank.in/web/customer-care/contact-centre",
+    "calledOn": null
+  },
+  {
+    "id": "rbi",
+    "name": "Reserve Bank of India",
+    "phone": null,
+    "site": "https://www.rbi.org.in",
+    "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287195",
+    "calledOn": null
+  },
+  {
+    "id": "sachet",
+    "name": "Report illegal lenders (RBI)",
+    "phone": null,
+    "site": "https://sachet.rbi.org.in",
+    "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287195",
+    "calledOn": null
+  },
+  {
+    "id": "android-help",
+    "name": "Android help",
+    "phone": null,
+    "site": "https://support.google.com/android",
+    "source": "https://support.google.com/android",
+    "calledOn": null
+  },
+  {
+    "id": "play-help",
+    "name": "Google Play help",
+    "phone": null,
+    "site": "https://support.google.com/googleplay",
+    "source": "https://support.google.com/googleplay",
+    "calledOn": null
+  },
+  {
+    "id": "account-help",
+    "name": "Google Account help",
+    "phone": null,
+    "site": "https://support.google.com/accounts",
+    "source": "https://support.google.com/accounts",
+    "calledOn": null
+  },
+  {
+    "id": "gemini-help",
+    "name": "Gemini help",
+    "phone": null,
+    "site": "https://support.google.com/gemini",
+    "source": "https://support.google.com/gemini",
+    "calledOn": null
+  },
+  {
+    "id": "translate-help",
+    "name": "Google Translate help",
+    "phone": null,
+    "site": "https://support.google.com/translate",
+    "source": "https://support.google.com/translate",
+    "calledOn": null
+  },
+  {
+    "id": "maps-help",
+    "name": "Google Maps help",
+    "phone": null,
+    "site": "https://support.google.com/maps",
+    "source": "https://support.google.com/maps",
+    "calledOn": null
+  },
+  {
+    "id": "drive-help",
+    "name": "Google Drive help",
+    "phone": null,
+    "site": "https://support.google.com/drive",
+    "source": "https://support.google.com/drive",
+    "calledOn": null
+  },
+  {
+    "id": "google-recover",
+    "name": "Get back your Google account",
+    "phone": null,
+    "site": "https://accounts.google.com/signin/recovery",
+    "source": "https://support.google.com/accounts/answer/7299973?hl=en",
+    "calledOn": null
+  },
+  {
+    "id": "google-security",
+    "name": "Google security check",
+    "phone": null,
+    "site": "https://myaccount.google.com/security-checkup",
+    "source": "https://support.google.com/accounts/answer/46526?hl=en",
+    "calledOn": null
+  },
+  {
+    "id": "find-hub",
+    "name": "Find Hub, for a lost phone",
+    "phone": null,
+    "site": "https://www.google.com/android/find",
+    "source": "https://support.google.com/android/answer/6160491?hl=en-IN",
+    "calledOn": null
+  },
+  {
+    "id": "mobile-company",
+    "name": "Your mobile company",
+    "phone": "198",
+    "site": null,
+    "source": "https://www.sancharsaathi.gov.in/",
+    "calledOn": null
+  },
+  {
+    "id": "sanchar-saathi",
+    "name": "Sanchar Saathi",
+    "phone": "011-20907480",
+    "site": "https://www.sancharsaathi.gov.in",
+    "source": "https://www.sancharsaathi.gov.in/",
+    "calledOn": null
+  },
+  {
+    "id": "foreign-call",
+    "name": "Foreign call with an Indian number",
+    "phone": "1963",
+    "site": null,
+    "source": "https://www.sancharsaathi.gov.in/",
+    "calledOn": null
+  },
+  {
+    "id": "dnd",
+    "name": "Stop sales calls (DND)",
+    "phone": "1909",
+    "site": "https://www.trai.gov.in",
+    "source": "https://www.trai.gov.in/faqcategory/unsolicited-commercial-communicationsucc",
+    "calledOn": null
+  },
+  {
+    "id": "whatsapp-help",
+    "name": "WhatsApp help",
+    "phone": null,
+    "site": "https://faq.whatsapp.com",
+    "source": "https://faq.whatsapp.com",
+    "calledOn": null
+  },
+  {
+    "id": "fact-check",
+    "name": "PIB Fact Check",
+    "phone": null,
+    "site": "https://factcheck.pib.gov.in",
+    "source": "https://www.pib.gov.in/FAQ_fact.aspx?reg=3&lang=1",
+    "calledOn": null
+  },
+  {
+    "id": "appeals",
+    "name": "Appeals about social media",
+    "phone": null,
+    "site": "https://gac.gov.in",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295500&reg=1&lang=1",
+    "calledOn": null
+  },
+  {
+    "id": "consumer",
+    "name": "National Consumer Helpline",
+    "phone": "1915",
+    "site": "https://consumerhelpline.gov.in",
+    "source": "https://consumeraffairs.gov.in/pages/nch",
+    "calledOn": null
+  },
+  {
+    "id": "consumer-case",
+    "name": "File a consumer case",
+    "phone": null,
+    "site": "https://e-jagriti.gov.in",
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026130774701.pdf",
+    "calledOn": null
+  },
+  {
+    "id": "irctc",
+    "name": "Train tickets (IRCTC)",
+    "phone": null,
+    "site": "https://www.irctc.co.in",
+    "source": "https://contents.irctc.co.in/en/Terms%20and%20conditions.pdf",
+    "calledOn": null
+  },
+  {
+    "id": "rail",
+    "name": "Railway helpline",
+    "phone": "139",
+    "site": "https://railmadad.indianrailways.gov.in",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2135694&reg=48&lang=2",
+    "calledOn": null
+  },
+  {
+    "id": "indane",
+    "name": "Indane booking",
+    "phone": "77189 55555",
+    "site": null,
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1744014&reg=48&lang=2",
+    "calledOn": null
+  },
+  {
+    "id": "hp-gas",
+    "name": "HP Gas booking",
+    "phone": "88888 23456",
+    "site": "https://myhpgas.in",
+    "source": "https://myhpgas.in/myHPGas/HPGas/BookRefill.aspx",
+    "calledOn": null
+  },
+  {
+    "id": "bharat-gas",
+    "name": "Bharat Gas booking",
+    "phone": "77150 12345",
+    "site": "https://my.ebharatgas.com",
+    "source": "https://my.ebharatgas.com/BookCylinder/IVRS",
+    "calledOn": null
+  },
+  {
+    "id": "esanjeevani",
+    "name": "eSanjeevani, doctors online",
+    "phone": null,
+    "site": "https://esanjeevani.mohfw.gov.in",
+    "source": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/pamphlet_esanjeevni.pdf",
+    "calledOn": null
+  },
+  {
+    "id": "jobs",
+    "name": "National Career Service",
+    "phone": "1514",
+    "site": "https://ncs.gov.in",
+    "source": "https://ncs.gov.in/",
+    "calledOn": null
+  },
+  {
+    "id": "overseas-work",
+    "name": "Work abroad",
+    "phone": "1800-11-3090",
+    "site": "https://emigrate.gov.in",
+    "source": "https://www.mea.gov.in/issues-of-intending-emigrants.htm",
+    "calledOn": null
   }
 ]

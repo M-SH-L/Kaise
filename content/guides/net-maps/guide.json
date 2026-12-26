@@ -1,0 +1,29 @@
+{
+  "id": "net-maps",
+  "area": "internet",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "map",
+  "stepPictures": ["search", "map", "tap", "download", "people"],
+  "contacts": ["maps-help", "emergency"],
+  "sources": [
+    {
+      "title": "Google Maps, share location",
+      "url": "https://support.google.com/maps/answer/15437054?hl=en&co=GENIE.Platform%3DAndroid",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google Maps, offline maps",
+      "url": "https://support.google.com/maps/answer/6291838?hl=en&co=GENIE.Platform%3DAndroid",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

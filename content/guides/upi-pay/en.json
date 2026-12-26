@@ -1,0 +1,35 @@
+{
+  "title": "Pay with UPI",
+  "who": "For anyone who has set up UPI.",
+  "needs": ["Your UPI app", "Your UPI PIN", "Internet"],
+  "cost": "Free for people",
+  "time": "Less than a minute",
+  "steps": [
+    {
+      "text": "At a shop? Tap “Scan and Pay”. Point at the QR code."
+    },
+    {
+      "text": "To a person? Tap “Send Money” and type their number."
+    },
+    {
+      "text": "Check the name on the screen.",
+      "warning": "Stop if it is not the right person."
+    },
+    {
+      "text": "Type the amount and tap “Pay”."
+    },
+    {
+      "text": "Type your UPI PIN.",
+      "warning": "Never share this PIN."
+    },
+    {
+      "text": "Wait for the message that says it is done."
+    }
+  ],
+  "warnings": [
+    "You never need a PIN or QR scan to get money.",
+    "Check the name first. Money sent wrongly is hard to get back."
+  ],
+  "problems": ["Payment failed but money was cut? See our guide on failed payments."],
+  "searchWords": ["paise bhejna", "qr code", "scan", "send money", "phonepe", "google pay"]
+}

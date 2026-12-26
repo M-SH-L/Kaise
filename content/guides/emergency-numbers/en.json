@@ -1,0 +1,49 @@
+{
+  "title": "Emergency numbers to save",
+  "who": "For everyone. Save these in your phone today.",
+  "needs": ["Any phone"],
+  "cost": "Free",
+  "time": "Call at once",
+  "steps": [
+    {
+      "text": "Any emergency? Call {phone:emergency} for police, fire or ambulance."
+    },
+    {
+      "text": "Money lost to online fraud? Call {phone:cyber-fraud}."
+    },
+    {
+      "text": "Woman in danger? Call {phone:women}."
+    },
+    {
+      "text": "Child in trouble? Call {phone:child}."
+    },
+    {
+      "text": "Ambulance? In most states, call {phone:ambulance}."
+    },
+    {
+      "text": "Gas leak? Go outside and call {phone:gas-leak}."
+    },
+    {
+      "text": "Feeling very low? Call Tele MANAS at {phone:tele-manas}."
+    },
+    {
+      "text": "Older person needing help? Call {phone:elder}, 8 am to 8 pm."
+    }
+  ],
+  "warnings": [
+    "Do not search the internet for bank or company helplines. Fake numbers are placed there."
+  ],
+  "problems": [
+    "No answer? Go to the nearest police station or hospital.",
+    "Free lawyer? Call {phone:legal-aid}."
+  ],
+  "searchWords": [
+    "112",
+    "police number",
+    "ambulance",
+    "helpline",
+    "madad",
+    "emergency",
+    "women helpline"
+  ]
+}

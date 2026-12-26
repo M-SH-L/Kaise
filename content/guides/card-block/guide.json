@@ -1,0 +1,29 @@
+{
+  "id": "card-block",
+  "area": "fraud-complaints",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "block",
+  "stepPictures": ["phone", "call-now", "block", "save-number", "sim", "money-stuck", "card"],
+  "contacts": ["sbi", "cyber-fraud"],
+  "sources": [
+    {
+      "title": "State Bank of India",
+      "url": "https://sbi.bank.in/web/customer-care/contact-centre",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

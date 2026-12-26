@@ -1,0 +1,35 @@
+{
+  "title": "Get a free PAN online",
+  "who": "For adults who have never had a PAN.",
+  "needs": ["Aadhaar with a linked phone number", "A paper with your birth date in DigiLocker"],
+  "cost": "Free. A plastic card costs extra.",
+  "time": "The online PAN is quick.",
+  "steps": [
+    {
+      "text": "Open {site:income-tax}."
+    },
+    {
+      "text": "Tap “Instant e-PAN”, then “Get New e-PAN”."
+    },
+    {
+      "text": "Let DigiLocker share your birth date paper."
+    },
+    {
+      "text": "Submit. Save the acknowledgement number."
+    },
+    {
+      "text": "Come back later and type the Aadhaar OTP.",
+      "warning": "Never share this OTP with anyone."
+    },
+    {
+      "text": "Download your PAN."
+    }
+  ],
+  "warnings": ["You can have only one PAN. Do not apply for a second one."],
+  "problems": [
+    "Name must match Aadhaar exactly. Fix Aadhaar first if it does not.",
+    "For a child or a plastic card, fill Form 93 at Protean or UTIITSL.",
+    "Stuck? Call {phone:income-tax}."
+  ],
+  "searchWords": ["pan card banana", "naya pan", "e-pan", "instant pan"]
+}

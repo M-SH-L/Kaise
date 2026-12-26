@@ -1,0 +1,47 @@
+{
+  "id": "ai-check-answers",
+  "area": "ai",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "check",
+  "stepPictures": ["chat", "website", "building", "report", "help"],
+  "contacts": ["fact-check"],
+  "sources": [
+    {
+      "title": "Anthropic, can you trust what AI tells you?",
+      "url": "https://academy.claude.com/tutorials/can-you-trust-what-ai-tells-you",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, about responses from Gemini",
+      "url": "https://support.google.com/gemini/answer/16279220?hl=en",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "OpenAI, terms of use",
+      "url": "https://openai.com/policies/row-terms-of-use/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "OpenAI, does ChatGPT tell the truth?",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Oxford University, chatbots and medical advice",
+      "url": "https://www.ox.ac.uk/news/2026-02-10-new-study-warns-risks-ai-chatbots-giving-medical-advice",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

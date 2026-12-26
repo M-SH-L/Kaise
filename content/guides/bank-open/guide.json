@@ -1,0 +1,23 @@
+{
+  "id": "bank-open",
+  "area": "bank-account",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "building",
+  "stepPictures": ["building", "tell", "report", "paper", "people", "card"],
+  "contacts": ["rbi-complaints"],
+  "sources": [
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13173",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

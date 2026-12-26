@@ -1,0 +1,41 @@
+{
+  "id": "net-whatsapp-safe",
+  "area": "internet",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "lock",
+  "stepPictures": ["password", "phone", "call", "people", "chat", "block"],
+  "contacts": ["whatsapp-help", "cyber-fraud"],
+  "sources": [
+    {
+      "title": "Nagpur Rural Police, WhatsApp takeover (Marathi)",
+      "url": "https://nagpurgraminpolice.gov.in/whatsapp-account-takeover-fraud-marathi/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "CERT-In, GhostPairing advisory",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2025-0055",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "WhatsApp, silence unknown callers",
+      "url": "https://faq.whatsapp.com/1238612517047244/?cms_platform=android",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "All India Radio News, MeitY advisory on GhostPairing",
+      "url": "https://www.newsonair.gov.in/meity-issues-advisory-on-ghostpairing-cyber-campaign-targeting-whatsapp-accounts",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

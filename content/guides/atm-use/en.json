@@ -1,0 +1,38 @@
+{
+  "title": "Take money from an ATM",
+  "who": "For anyone with an ATM card.",
+  "needs": ["Your ATM card", "Your 4 digit PIN"],
+  "cost": "5 free uses a month at your own bank. Then up to ₹23 and tax.",
+  "time": "2 minutes",
+  "steps": [
+    {
+      "text": "Look at the card slot. Is anything loose? Do not use it."
+    },
+    {
+      "text": "Put in the card and choose your language."
+    },
+    {
+      "text": "Choose “Withdraw Cash” and type the amount."
+    },
+    {
+      "text": "Type your PIN.",
+      "warning": "Cover the keys with your hand."
+    },
+    {
+      "text": "Take the cash, card and slip."
+    },
+    {
+      "text": "Check the SMS from your bank."
+    }
+  ],
+  "warnings": [
+    "Never take help from a stranger. They may swap your card.",
+    "Never tell anyone your PIN, even bank staff."
+  ],
+  "problems": [
+    "Money cut but no cash? The bank must return it in 5 days.",
+    "Still not back? Complain to your bank with the slip.",
+    "Card stuck? Block it at once in the bank app or by phone."
+  ],
+  "searchWords": ["atm se paise", "cash nikalna", "withdraw", "atm card", "debit card"]
+}

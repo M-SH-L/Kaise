@@ -229,10 +229,10 @@ export function checkGuide(raw: RawGuide, contacts: Map<string, Contact>): Probl
   for (const id of guide.contacts) {
     if (!contacts.has(id)) inGuide(`unknown contact "${id}"`);
   }
+  if (guide.status !== 'draft' && !guide.sources.some(({ kind }) => kind === 'official')) {
+    inGuide(`${guide.status} without an official source`);
+  }
   if (guide.status === 'published') {
-    if (!guide.sources.some((source) => source.kind === 'official')) {
-      inGuide('published without an official source');
-    }
     for (const id of guide.contacts) {
       const contact = contacts.get(id);
       if (contact?.phone && !contact.calledOn) {

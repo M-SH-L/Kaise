@@ -1,0 +1,35 @@
+{
+  "id": "ai-deepfakes",
+  "area": "ai",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "people",
+  "stepPictures": ["speak", "call", "people", "money-stuck", "report", "website"],
+  "contacts": ["cyber-fraud", "appeals"],
+  "sources": [
+    {
+      "title": "PIB, rules on AI deepfakes, 6 Aug 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295500&reg=1&lang=1",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Meta, deepfake tipline launch",
+      "url": "https://about.fb.com/news/2024/02/mcas-whatsapp-helpline-curbing-the-spread-of-ai-generated-misinformation/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, alert on blackmail and digital arrest",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2020570",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

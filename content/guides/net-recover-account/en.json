@@ -1,0 +1,37 @@
+{
+  "title": "Get back into your Google account",
+  "who": "For anyone locked out of Gmail.",
+  "needs": ["The phone you usually sign in from", "An old password, if you remember one"],
+  "cost": "Free",
+  "time": "Minutes to several days",
+  "steps": [
+    {
+      "text": "Open {site:google-recover}."
+    },
+    {
+      "text": "Type your email or phone number."
+    },
+    {
+      "text": "Answer what you can. A wrong guess does not lock you out."
+    },
+    {
+      "text": "Type the code only on Google’s own page.",
+      "warning": "Never share this code."
+    },
+    {
+      "text": "Back in? Change your password."
+    },
+    {
+      "text": "Add your phone number and a second email."
+    }
+  ],
+  "warnings": [
+    "Google does not call you to recover an account.",
+    "Someone asks for money or an OTP? They are cheating. Never share an OTP."
+  ],
+  "problems": [
+    "Not working? Try later from your usual phone and place.",
+    "Nothing works? Make a new account and tell your bank."
+  ],
+  "searchWords": ["gmail password bhul gaya", "account recovery", "google login", "forgot password"]
+}

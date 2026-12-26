@@ -1,0 +1,23 @@
+{
+  "id": "bank-complaint",
+  "area": "fraud-complaints",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "report",
+  "stepPictures": ["building", "keep", "wait", "website", "report", "save-number"],
+  "contacts": ["rbi-complaints"],
+  "sources": [
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

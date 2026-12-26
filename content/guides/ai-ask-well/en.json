@@ -1,0 +1,30 @@
+{
+  "title": "Ask AI a good question",
+  "who": "For anyone who gets poor answers from AI.",
+  "needs": ["An AI app"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Say who you are. “I run a small tea shop.”"
+    },
+    {
+      "text": "Say what you want. “Write a notice about our new timings.”"
+    },
+    {
+      "text": "Say how you want it. “Five lines, simple Hindi, polite.”"
+    },
+    {
+      "text": "Give the facts. “Open 6 am to 9 pm, closed Sunday.”"
+    },
+    {
+      "text": "Read it. Ask for one change at a time."
+    }
+  ],
+  "warnings": ["Leave out Aadhaar and account numbers. Never type a password."],
+  "problems": [
+    "Still poor? Start a new chat with shorter sentences.",
+    "Add this line: “If you are not sure, say so.”"
+  ],
+  "searchWords": ["ai se kaise puche", "prompt", "sawal", "better answer"]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "phone-spam-calls",
+  "area": "phone",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "block",
+  "stepPictures": ["call", "block", "wait", "report", "save-number"],
+  "contacts": ["dnd", "mobile-company"],
+  "sources": [
+    {
+      "title": "TRAI, spam calls and DND FAQ",
+      "url": "https://www.trai.gov.in/faqcategory/unsolicited-commercial-communicationsucc",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, TRAI spam rules, 2025 (7 days to complain)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102413&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "TRAI press release 119 of 2026 (15 days to appeal)",
+      "url": "https://www.trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Sanchar Saathi portal",
+      "url": "https://www.sancharsaathi.gov.in/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

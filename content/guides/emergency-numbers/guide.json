@@ -1,0 +1,68 @@
+{
+  "id": "emergency-numbers",
+  "area": "rights-complaints",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "call-now",
+  "stepPictures": [
+    "call-now",
+    "money-stuck",
+    "people",
+    "people",
+    "doctor",
+    "gas",
+    "tell",
+    "save-number"
+  ],
+  "contacts": ["emergency", "women"],
+  "sources": [
+    {
+      "title": "National Commission for Women",
+      "url": "https://www.ncw.gov.in/other-useful-helplines/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Ujjwala scheme",
+      "url": "https://www.pmuy.gov.in/faq.html",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "National Legal Services Authority",
+      "url": "https://nalsa.gov.in/promoting-inclusive-legal-system/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 1",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2284996",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Government helpline list",
+      "url": "https://depwd.gov.in/en/others-helplines/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 2",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 3",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1684546",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

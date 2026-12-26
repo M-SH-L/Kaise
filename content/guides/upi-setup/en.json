@@ -1,0 +1,38 @@
+{
+  "title": "Start using UPI",
+  "who": "For anyone with a bank account and a smartphone.",
+  "needs": [
+    "The SIM linked to your bank, in this phone",
+    "Your debit card, or Aadhaar with the same number"
+  ],
+  "cost": "Free",
+  "time": "10 minutes",
+  "steps": [
+    {
+      "text": "Install one UPI app, such as BHIM, from the Play Store."
+    },
+    {
+      "text": "Choose the SIM linked to your bank."
+    },
+    {
+      "text": "Pick your bank. The app finds your account."
+    },
+    {
+      "text": "Type the last 6 digits and end date of your card."
+    },
+    {
+      "text": "Type the OTP. Then choose a UPI PIN.",
+      "warning": "Never tell anyone this PIN."
+    }
+  ],
+  "warnings": [
+    "Never share your UPI PIN or OTP.",
+    "Do not install a screen sharing app for a caller."
+  ],
+  "problems": [
+    "No card? Use Aadhaar OTP, if both have the same number.",
+    "At first you can send only ₹5,000 for 24 hours.",
+    "Too many wrong PINs? Wait 24 hours."
+  ],
+  "searchWords": ["upi kaise banaye", "bhim", "phonepe", "google pay", "paytm", "upi pin"]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pm-kisan",
+  "area": "schemes-benefits",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "farm",
+  "stepPictures": ["help", "website", "building", "aadhaar", "code", "money-back"],
+  "contacts": ["pm-kisan"],
+  "sources": [
+    {
+      "title": "PM-KISAN",
+      "url": "https://pmkisan.gov.in/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 1",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026620898101.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 2",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237740&reg=3&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau, page 3",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1604017&reg=3&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Government helpline list",
+      "url": "https://depwd.gov.in/en/others-helplines/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

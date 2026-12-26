@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { checkContacts } from '../../src/content-rules/rules.ts';
 import {
   leadSentence,
-  showsDrafts,
+  showsGuide,
   showsText,
   splitText,
   telephone,
@@ -43,11 +43,16 @@ describe('text with contacts', () => {
   });
 });
 
-describe('drafts', () => {
-  it('are hidden on the live site only', () => {
-    expect(showsDrafts('main')).toBe(false);
-    expect(showsDrafts('claude/some-branch')).toBe(true);
-    expect(showsDrafts(undefined)).toBe(true);
+describe('guides on the live site', () => {
+  it('hides drafts, and shows untested guides with their note', () => {
+    expect(showsGuide('draft', 'main')).toBe(false);
+    expect(showsGuide('untested', 'main')).toBe(true);
+    expect(showsGuide('published', 'main')).toBe(true);
+  });
+
+  it('shows drafts on previews', () => {
+    expect(showsGuide('draft', 'claude/some-branch')).toBe(true);
+    expect(showsGuide('draft', undefined)).toBe(true);
   });
 });
 

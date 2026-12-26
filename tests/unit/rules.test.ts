@@ -109,6 +109,17 @@ describe('guide rules', () => {
     expect(checkGuide({ ...raw, guide: { ...guide, status: 'draft' } }, uncalled)).toEqual([]);
   });
 
+  it('lets an untested guide have uncalled helplines, but not go without an official source', () => {
+    const uncalled = checkContacts([{ ...rawContacts[0], calledOn: null }]).contacts;
+    const raw = { folder: 'fraud-report', guide, texts: { en: english, hi: hindi } };
+    const untested = { ...guide, status: 'untested' };
+    expect(checkGuide({ ...raw, guide: untested }, uncalled)).toEqual([]);
+    const sources = [{ ...guide.sources[0], kind: 'other' }];
+    expect(errors({ guide: { status: 'untested', sources } })).toContain(
+      'without an official source',
+    );
+  });
+
   it('refuses a folder with another name, or without English', () => {
     expect(errors({}, 'other')).toContain('does not match the folder');
     const raw = { folder: 'fraud-report', guide, texts: { hi: hindi } };

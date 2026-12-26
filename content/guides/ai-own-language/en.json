@@ -1,0 +1,30 @@
+{
+  "title": "Talk to AI in your language",
+  "who": "For anyone more comfortable in an Indian language.",
+  "needs": ["An AI app", "A quiet place"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Open the app. Tap the microphone. In Gemini, tap “Live”."
+    },
+    {
+      "text": "Speak in your language. You can mix in English words."
+    },
+    {
+      "text": "Say “Answer in simple Marathi, in short sentences”."
+    },
+    {
+      "text": "It answers in English? Say your language again."
+    }
+  ],
+  "warnings": [
+    "Do not speak private details aloud in public.",
+    "Check important facts in a second place."
+  ],
+  "problems": [
+    "Some languages work less well than others.",
+    "Cannot speak? Type in English letters, like “mujhe batao”."
+  ],
+  "searchWords": ["hindi mein ai", "awaaz se", "voice", "gemini live", "apni bhasha"]
+}

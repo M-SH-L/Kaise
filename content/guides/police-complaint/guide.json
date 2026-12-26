@@ -1,0 +1,47 @@
+{
+  "id": "police-complaint",
+  "area": "rights-complaints",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": true,
+  "status": "untested",
+  "secrets": false,
+  "picture": "report",
+  "stepPictures": ["call-now", "building", "tell", "read", "paper"],
+  "contacts": ["emergency", "legal-aid"],
+  "sources": [
+    {
+      "title": "Home Ministry",
+      "url": "https://bprd.mha.gov.in/uploads/pdf/SOP_on_Zero_FIR%20&%20eFIR%20-%20NCL%202023.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/may/doc2024522337501.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "CERT-In",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&amp=&VLCODE=CIAD-2024-0050",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "National Commission for Women",
+      "url": "https://www.ncw.gov.in/other-useful-helplines/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "National Legal Services Authority",
+      "url": "https://nalsa.gov.in/promoting-inclusive-legal-system/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

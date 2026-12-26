@@ -1,0 +1,30 @@
+{
+  "title": "Translate speech, text and signs",
+  "who": "For travellers, workers, patients and shopkeepers.",
+  "needs": ["Google Translate, or the government’s Bhashini app"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Install Google Translate or Bhashini from the Play Store."
+    },
+    {
+      "text": "Choose the two languages."
+    },
+    {
+      "text": "A sign or paper? Tap “Camera” and point at the words."
+    },
+    {
+      "text": "Talking? Tap the microphone. Say one short sentence."
+    },
+    {
+      "text": "Show or play the answer to the other person."
+    }
+  ],
+  "warnings": ["Do not depend on it for hospital or court papers."],
+  "problems": [
+    "Poor result? Use shorter sentences and simple words.",
+    "Travelling? Download your languages first in Google Translate."
+  ],
+  "searchWords": ["anuvad", "translate", "bhashini", "dusri bhasha", "google translate"]
+}

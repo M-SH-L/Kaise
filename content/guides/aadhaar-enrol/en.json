@@ -1,0 +1,38 @@
+{
+  "title": "Get a new Aadhaar",
+  "who": "For anyone in India without an Aadhaar, even a baby.",
+  "needs": [
+    "Adults: papers that prove your name, address and birth date",
+    "Child: birth certificate, and a parent with Aadhaar"
+  ],
+  "cost": "Free",
+  "time": "Often 10 to 14 days. It can take 30.",
+  "steps": [
+    {
+      "text": "Find an Aadhaar centre at {site:aadhaar}."
+    },
+    {
+      "text": "Take your original papers. A parent must come with a child."
+    },
+    {
+      "text": "Staff take your photo, fingerprints and eye scan. For a small child, only a photo."
+    },
+    {
+      "text": "Check your name and birth date on the screen.",
+      "warning": "Say yes only when the spelling is right."
+    },
+    {
+      "text": "Keep the slip. Its number shows if your Aadhaar is ready."
+    },
+    {
+      "text": "Download your Aadhaar when it is ready."
+    }
+  ],
+  "warnings": ["A new Aadhaar is free. Do not pay an agent."],
+  "problems": [
+    "Spelling must match your other papers. If not, PAN and other work can fail.",
+    "Children need a free update from age 5 to 7, then 15 to 17.",
+    "Stuck? Call {phone:aadhaar}."
+  ],
+  "searchWords": ["naya aadhaar", "aadhar card banana", "bal aadhaar", "baby aadhaar", "enrolment"]
+}

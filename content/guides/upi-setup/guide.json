@@ -1,0 +1,47 @@
+{
+  "id": "upi-setup",
+  "area": "upi-online-banking",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "phone",
+  "stepPictures": ["download", "sim", "building", "card", "password"],
+  "contacts": ["bhim", "rbi-complaints"],
+  "sources": [
+    {
+      "title": "BHIM",
+      "url": "https://www.bhimupi.org.in/faq-s.html",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "NPCI",
+      "url": "https://www.npci.org.in/uploads/UPI_Consolidated_Circular_f9c023a0ef.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Punjab & Sind Bank",
+      "url": "https://punjabandsind.bank.in/document/digital-banking/BHIM-User-Manual.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "State Bank of India",
+      "url": "https://sbi.bank.in/web/customer-care/upi1",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

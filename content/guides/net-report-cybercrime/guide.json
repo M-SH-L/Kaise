@@ -1,0 +1,29 @@
+{
+  "id": "net-report-cybercrime",
+  "area": "internet",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "report",
+  "stepPictures": ["money-stuck", "keep", "website", "tap", "code", "report", "save-number"],
+  "contacts": ["cyber-fraud", "women"],
+  "sources": [
+    {
+      "title": "Home Ministry citizen manual, report other cybercrime",
+      "url": "https://www.nicdc.in/images/MHA-CitizenManualReportOtherCyberCrime-v10.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Sanchar Saathi portal",
+      "url": "https://www.sancharsaathi.gov.in/",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 90
+}

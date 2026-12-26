@@ -1,0 +1,41 @@
+{
+  "id": "aadhaar-update",
+  "area": "identity-papers",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "aadhaar",
+  "stepPictures": ["website", "code", "tap", "camera", "payment", "save-number"],
+  "contacts": ["aadhaar", "aadhaar-online"],
+  "sources": [
+    {
+      "title": "UIDAI, page 1",
+      "url": "https://mndc.uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "UIDAI, page 2",
+      "url": "https://uidai.gov.in/en/aadhaar-online-services",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "businesstoday.in",
+      "url": "https://www.businesstoday.in/latest/trends/photo/uidais-new-app-changes-everything-heres-how-to-update-aadhaar-from-home-in-5-steps-542574-2026-07-13",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "UIDAI, page 3",
+      "url": "https://uidai.gov.in/images/OM_dated_18-06-2026.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

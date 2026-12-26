@@ -1,0 +1,36 @@
+{
+  "title": "Book a gas cylinder",
+  "who": "For homes with a gas connection.",
+  "needs": ["The phone number registered with your gas company"],
+  "cost": "The cylinder price. Booking is free.",
+  "time": "2 minutes",
+  "steps": [
+    {
+      "text": "Use the phone number registered for gas."
+    },
+    {
+      "text": "Indane? Call {phone:indane}."
+    },
+    {
+      "text": "HP Gas? Call {phone:hp-gas}."
+    },
+    {
+      "text": "Bharat Gas? Call {phone:bharat-gas}."
+    },
+    {
+      "text": "Check the seal. Ask them to weigh it."
+    },
+    {
+      "text": "Give the delivery code only after you have the cylinder."
+    }
+  ],
+  "warnings": [
+    "Smell gas? Do not touch any switch. Open the doors.",
+    "Close the cylinder, go outside and call {phone:gas-leak}."
+  ],
+  "problems": [
+    "Too early? You can book 25 days after the last cylinder.",
+    "Not delivered? Complain to the distributor in writing."
+  ],
+  "searchWords": ["gas booking", "cylinder", "lpg", "indane", "bharat gas", "hp gas", "refill"]
+}

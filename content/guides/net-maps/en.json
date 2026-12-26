@@ -1,0 +1,33 @@
+{
+  "title": "Find your way with Google Maps",
+  "who": "For anyone travelling or meeting people.",
+  "needs": ["A smartphone with location on"],
+  "cost": "Free",
+  "time": "5 minutes",
+  "steps": [
+    {
+      "text": "Open Google Maps. Type or speak the place."
+    },
+    {
+      "text": "Tap “Directions”. Choose walk, bus, bike or car."
+    },
+    {
+      "text": "Tap “Start”."
+    },
+    {
+      "text": "Going without internet? At home, download an offline map."
+    },
+    {
+      "text": "Share where you are? Tap your picture, then “Location sharing”."
+    }
+  ],
+  "warnings": [
+    "Share your live location only with people you trust.",
+    "Maps can be wrong in villages and hills. Ask local people."
+  ],
+  "problems": [
+    "Wrong place shown? Turn on Location and step outside.",
+    "Stop sharing? Open the same page and tap “Stop”."
+  ],
+  "searchWords": ["rasta", "google map", "location bhejna", "direction", "live location"]
+}

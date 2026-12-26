@@ -1,0 +1,35 @@
+{
+  "id": "net-whatsapp-start",
+  "area": "internet",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "chat",
+  "stepPictures": ["download", "phone", "code", "people", "chat", "speak", "call"],
+  "contacts": ["whatsapp-help"],
+  "sources": [
+    {
+      "title": "WhatsApp, register your phone number",
+      "url": "https://faq.whatsapp.com/684051319521343/?helpref=faq_content&cms_platform=android",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, SIM binding from 1 January 2027",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348812&reg=48&lang=1",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PCQuest, SIM-binding rule",
+      "url": "https://www.pcquest.com/security-products/whatsapp-sim-binding-rule-india-12876834",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

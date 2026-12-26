@@ -1,0 +1,35 @@
+{
+  "id": "phone-backup-move",
+  "area": "phone",
+  "launch": true,
+  "risk": "normal",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": false,
+  "picture": "phone",
+  "stepPictures": ["settings", "tap", "chat", "phone", "wait", "chat"],
+  "contacts": ["android-help", "whatsapp-help"],
+  "sources": [
+    {
+      "title": "Google, copy data to a new Android",
+      "url": "https://support.google.com/android/answer/13761358",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, back up or restore",
+      "url": "https://support.google.com/android/answer/2819582?hl=en",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "Google, transfer WhatsApp to a new Android",
+      "url": "https://support.google.com/android/answer/14669513",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 180
+}

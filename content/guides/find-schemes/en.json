@@ -1,0 +1,30 @@
+{
+  "title": "Find government schemes for you",
+  "who": "For anyone who wants to know what help they can get.",
+  "needs": ["Your age, state, income and work"],
+  "cost": "Free",
+  "time": "About 5 minutes",
+  "steps": [
+    {
+      "text": "Open {site:myscheme}."
+    },
+    {
+      "text": "Choose “Find Schemes”."
+    },
+    {
+      "text": "Answer the questions about you."
+    },
+    {
+      "text": "See the schemes that fit you."
+    },
+    {
+      "text": "Open one to see how to apply."
+    }
+  ],
+  "warnings": ["Many schemes sent on WhatsApp are fake. Search the name on this site first."],
+  "problems": [
+    "The site only finds schemes. You often apply somewhere else.",
+    "Need help? Call {phone:myscheme}, 9 am to 5:30 pm."
+  ],
+  "searchWords": ["yojana", "sarkari yojana", "schemes", "labh", "subsidy", "myscheme"]
+}

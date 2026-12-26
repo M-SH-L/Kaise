@@ -1,0 +1,42 @@
+{
+  "title": "Open a free bank account",
+  "who": "For anyone without a bank account.",
+  "needs": [
+    "Aadhaar or another ID",
+    "PAN, or Form 60 without a PAN",
+    "A photo",
+    "Your phone number"
+  ],
+  "cost": "Free, with no minimum balance",
+  "time": "Often the same day",
+  "steps": [
+    {
+      "text": "Go to any bank branch or its Bank Mitra."
+    },
+    {
+      "text": "Ask for a “Basic Savings” account. Jan Dhan is one of these."
+    },
+    {
+      "text": "Fill the form. Ask staff to help you write."
+    },
+    {
+      "text": "Give your ID and photo."
+    },
+    {
+      "text": "Name a nominee. That person gets the money if you die."
+    },
+    {
+      "text": "Ask for the free ATM card and passbook."
+    }
+  ],
+  "warnings": [
+    "Never let others use your account for money. It is a crime.",
+    "Never tell anyone your PIN or OTP."
+  ],
+  "problems": [
+    "You can have only one basic account in all banks.",
+    "Have a normal account? Ask in writing to change it.",
+    "Bank refuses? Complain to it first. Then call {phone:rbi-complaints}."
+  ],
+  "searchWords": ["khata kholna", "bank account", "jan dhan", "zero balance", "bsbd"]
+}

@@ -2,7 +2,7 @@ import rawContacts from '../../content/contacts.json';
 import { checkContacts } from '../content-rules/rules.ts';
 import { guideSchema, textSchema, type Guide, type GuideText } from '../content-rules/schema.ts';
 import { languages, type LanguageCode } from '../i18n/languages.ts';
-import { showsDrafts, showsText } from './show.ts';
+import { showsGuide, showsText } from './show.ts';
 
 export interface LoadedGuide {
   guide: Guide;
@@ -33,12 +33,19 @@ const all = Object.entries(files)
     return { guide, texts };
   });
 
-const drafts = showsDrafts(branch);
+/** Urgent guides come first, and tested ones before untested ones. */
+const rank = ({ guide }: LoadedGuide) =>
+  Number(guide.urgent) * 2 + Number(guide.status === 'published');
 
-/** The guides this build shows. Urgent ones come first. */
+/** The guides this build shows. */
 export const guides = all
-  .filter(({ guide }) => drafts || guide.status === 'published')
-  .sort((a, b) => Number(b.guide.urgent) - Number(a.guide.urgent));
+  .filter(({ guide }) => showsGuide(guide.status, branch))
+  .sort((a, b) => rank(b) - rank(a));
+
+/** Languages with at least one guide. Only these have a library. */
+export const libraryCodes = languages
+  .map(({ code }) => code)
+  .filter((code) => guides.some(({ texts }) => texts.has(code)));
 
 export const guidesIn = (code: LanguageCode) =>
   guides.flatMap(({ guide, texts }) => {

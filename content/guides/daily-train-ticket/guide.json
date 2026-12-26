@@ -1,0 +1,47 @@
+{
+  "id": "daily-train-ticket",
+  "area": "everyday",
+  "launch": true,
+  "risk": "high",
+  "urgent": false,
+  "byState": false,
+  "status": "untested",
+  "secrets": true,
+  "picture": "train",
+  "stepPictures": ["download", "aadhaar", "search", "read", "people", "payment", "save-number"],
+  "contacts": ["rail", "irctc"],
+  "sources": [
+    {
+      "title": "IRCTC, terms and conditions",
+      "url": "https://contents.irctc.co.in/en/Terms%20and%20conditions.pdf",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, Aadhaar for Tatkal booking",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2135694&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, Aadhaar for opening-day booking",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2166889&reg=48&lang=2",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "PIB, RailOne app, 22 Jul 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287719&reg=3&lang=1",
+      "kind": "official",
+      "readOn": "2026-12-25"
+    },
+    {
+      "title": "The Live Nagpur, IRCTC rules, 17 Dec 2026",
+      "url": "https://thelivenagpur.com/2026/12/17/irctc-new-rules-60-day-booking-window-aadhaar-mandatory-for-tatkal-tickets/",
+      "kind": "other",
+      "readOn": "2026-12-25"
+    }
+  ],
+  "checkedOn": "2026-12-25",
+  "recheckDays": 30
+}

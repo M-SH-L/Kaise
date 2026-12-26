@@ -1,0 +1,42 @@
+{
+  "title": "Start using an AI helper",
+  "who": "For first-time users.",
+  "needs": ["A phone with internet", "A Google account or phone number"],
+  "cost": "Free to start",
+  "time": "10 minutes",
+  "steps": [
+    {
+      "text": "Pick one: ChatGPT, Claude, Gemini or Meta AI."
+    },
+    {
+      "text": "Install it from the Play Store. Check who made it."
+    },
+    {
+      "text": "Sign in. Skip any paid offer."
+    },
+    {
+      "text": "Ask one simple question. “What is a fixed deposit?”"
+    },
+    {
+      "text": "Not clear? Say “Make it shorter” or “Give an example”."
+    }
+  ],
+  "warnings": [
+    "Never type an OTP, PIN or password.",
+    "Each app has an age rule. Children need a parent’s help."
+  ],
+  "problems": [
+    "Asks for money at once? It may be fake. Remove it.",
+    "Limit reached? Wait, or use another app. You need not pay.",
+    "Took a free trial? Cancel it in Play Store “Subscriptions”."
+  ],
+  "searchWords": [
+    "chatgpt",
+    "chatgpt app",
+    "chatgpt kaise chalaye",
+    "gemini",
+    "claude",
+    "meta ai",
+    "ai app"
+  ]
+}
