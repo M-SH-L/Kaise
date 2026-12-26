@@ -110,6 +110,8 @@ test('an untested guide says so, and so does a number nobody has called', async 
   await page.goto('/en/guides/pan-apply/');
   await expect(page.getByText('Not tested yet.')).toBeInViewport();
   await expect(page.locator('#help')).toContainText('We have not called this number yet');
+  await page.goto('/en/guides/daily-gas-cylinder/');
+  await expect(page.locator('#step-2')).toContainText('We have not called this number yet');
   await page.goto('/en/guides/upi-failed/');
   await expect(page.getByText('Not tested yet.')).toHaveCount(0);
   await expect(page.locator('#help')).not.toContainText('We have not called this number yet');

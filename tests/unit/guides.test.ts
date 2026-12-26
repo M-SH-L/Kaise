@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkContacts } from '../../src/content-rules/rules.ts';
 import {
+  hasUncalledPhone,
   leadSentence,
   showsGuide,
   showsText,
@@ -36,6 +37,13 @@ describe('text with contacts', () => {
 
   it('stops the build when a contact is missing', () => {
     expect(() => splitText('Call {phone:nobody}.', contacts)).toThrow('nobody');
+  });
+
+  it('knows when a text gives a number that nobody has called', () => {
+    expect(hasUncalledPhone('Call {phone:fraud}.', contacts)).toBe(true);
+    expect(hasUncalledPhone('Open {site:fraud}.', contacts)).toBe(false);
+    const called = new Map([...contacts].map(([id, c]) => [id, { ...c, calledOn: '2026-12-25' }]));
+    expect(hasUncalledPhone('Call {phone:fraud}.', called)).toBe(false);
   });
 
   it('strips spaces and hyphens from a number to dial', () => {

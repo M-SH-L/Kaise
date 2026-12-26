@@ -348,6 +348,11 @@ h2,
   overflow-wrap: anywhere;
 }
 
+.list small {
+  display: block;
+  font-size: 0.9375rem;
+}
+
 .facts {
   display: flex;
   flex-wrap: wrap;
