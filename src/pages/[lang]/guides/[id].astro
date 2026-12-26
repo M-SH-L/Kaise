@@ -2,7 +2,13 @@
 import Picture from '../../../components/Picture.astro';
 import Words from '../../../components/Words.astro';
 import { contacts, guides } from '../../../content/guides.ts';
-import { leadSentence, lookOf, siteName, telephone } from '../../../content/show.ts';
+import {
+  hasUncalledPhone,
+  leadSentence,
+  lookOf,
+  siteName,
+  telephone,
+} from '../../../content/show.ts';
 import { guideWords } from '../../../i18n/guide-words.ts';
 import { ui } from '../../../i18n/ui.ts';
 import Base from '../../../layouts/Base.astro';
@@ -27,7 +33,8 @@ const urgentPhone = guide.urgent && help.find(({ phone }) => phone)?.phone;
 const total = text.steps.length;
 const steps = text.steps.map(({ text: words, warning }) => {
   const [lead, rest] = leadSentence(words);
-  return { lead, rest, warning };
+  const uncalled = hasUncalledPhone(`${words} ${warning ?? ''}`, contacts);
+  return { lead, rest, warning, uncalled };
 });
 const stepName = (n: number) =>
   words.step.replace('{n}', String(n)).replace('{total}', String(total));
@@ -104,6 +111,7 @@ const unchecked = code !== 'en' && !text.translation?.reviewers.length;
                 <Words text={step.rest} />
               </p>
             )}
+            {step.uncalled && <p class="small">{words.notCalled}</p>}
             {step.warning && (
               <p class="note">
                 <Words text={step.warning} />
@@ -124,6 +132,7 @@ const unchecked = code !== 'en' && !text.translation?.reviewers.length;
           {text.warnings.map((warning) => (
             <li>
               <Words text={warning} />
+              {hasUncalledPhone(warning, contacts) && <small>{words.notCalled}</small>}
             </li>
           ))}
         </ul>
@@ -140,6 +149,7 @@ const unchecked = code !== 'en' && !text.translation?.reviewers.length;
           {text.problems.map((problem) => (
             <li>
               <Words text={problem} />
+              {hasUncalledPhone(problem, contacts) && <small>{words.notCalled}</small>}
             </li>
           ))}
         </ul>

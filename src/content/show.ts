@@ -31,6 +31,10 @@ export function splitText(text: string, contacts: Map<string, Contact>): Piece[]
     });
 }
 
+/** True when a text gives a number that nobody at Kaise has called. The page then says so. */
+export const hasUncalledPhone = (text: string, contacts: Map<string, Contact>) =>
+  [...text.matchAll(/\{phone:([a-z0-9-]+)\}/g)].some(([, id = '']) => !contacts.get(id)?.calledOn);
+
 /**
  * Drafts are built everywhere except on the live site. Untested guides are live, with a note.
  * Cloudflare Pages gives the branch name while it builds.
