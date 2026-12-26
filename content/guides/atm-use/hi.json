@@ -36,8 +36,8 @@
   ],
   "searchWords": ["एटीएम", "पैसे निकालना", "नकद"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "dec03a578830"
   }
 }

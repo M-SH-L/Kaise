@@ -34,8 +34,8 @@
   ],
   "searchWords": ["गैस बुकिंग", "सिलेंडर", "रसोई गैस"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "cbc04c87c556"
   }
 }

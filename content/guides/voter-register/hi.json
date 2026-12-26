@@ -38,8 +38,8 @@
   ],
   "searchWords": ["वोटर कार्ड", "मतदाता पहचान पत्र", "वोट", "फ़ॉर्म 6"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "322e53bab3d5"
   }
 }

@@ -29,8 +29,8 @@
   ],
   "searchWords": ["गलत नंबर पर पैसे", "गलत यूपीआई", "पैसे वापस"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "a29bcf3c98da"
   }
 }

@@ -33,8 +33,8 @@
   "problems": ["पेमेंट फेल हुआ पर पैसे कट गए? उस पर हमारी अलग गाइड देखें।"],
   "searchWords": ["पैसे भेजना", "क्यूआर कोड", "स्कैन"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "358630844dd8"
   }
 }

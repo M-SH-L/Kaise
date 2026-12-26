@@ -33,8 +33,8 @@
   ],
   "searchWords": ["नया आधार", "आधार कार्ड बनवाना", "बच्चे का आधार"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "c43ea04b1ffd"
   }
 }

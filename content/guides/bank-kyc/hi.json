@@ -32,8 +32,8 @@
   ],
   "searchWords": ["केवाईसी", "खाता बंद", "बैंक केवाईसी"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "42f160bc1452"
   }
 }

@@ -35,8 +35,8 @@
   ],
   "searchWords": ["कार्ड खो गया", "कार्ड बंद", "कार्ड चोरी"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "045933e0cf98"
   }
 }

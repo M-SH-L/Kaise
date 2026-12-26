@@ -35,8 +35,8 @@
   ],
   "searchWords": ["पीएफ बैलेंस", "पीएफ देखना", "यूएएन"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "c02ba8908c7a"
   }
 }

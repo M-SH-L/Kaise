@@ -38,8 +38,8 @@
   ],
   "searchWords": ["फ़ोन चोरी", "फ़ोन खो गया", "सिम बंद", "फ़ोन ब्लॉक"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "e1bddfb76472"
   }
 }

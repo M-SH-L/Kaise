@@ -31,8 +31,8 @@
   ],
   "searchWords": ["नौकरी", "रोज़गार", "काम", "नकली नौकरी"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "41aa38428357"
   }
 }

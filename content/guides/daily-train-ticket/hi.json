@@ -36,8 +36,8 @@
   ],
   "searchWords": ["ट्रेन टिकट", "रेल टिकट", "तत्काल", "रिज़र्वेशन"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "2b44a3fa95cd"
   }
 }

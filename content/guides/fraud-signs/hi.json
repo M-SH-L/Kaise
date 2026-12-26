@@ -37,8 +37,8 @@
   ],
   "searchWords": ["ठगी", "धोखा", "फ़्रॉड", "डिजिटल अरेस्ट"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "6db4ed6e7bfe"
   }
 }
