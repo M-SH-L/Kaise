@@ -32,8 +32,8 @@
   ],
   "searchWords": ["डीबीटी", "आधार बैंक लिंक", "सब्सिडी नहीं आई"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "b920ea938ea0"
   }
 }

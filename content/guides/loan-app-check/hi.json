@@ -30,8 +30,8 @@
   ],
   "searchWords": ["लोन ऐप", "कर्ज़", "उधार", "नकली लोन"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "9d0a5f54c276"
   }
 }

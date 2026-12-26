@@ -36,8 +36,8 @@
   ],
   "searchWords": ["पता बदलना", "आधार अपडेट", "नाम सुधार"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "794cd775634f"
   }
 }

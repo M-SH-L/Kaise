@@ -30,8 +30,8 @@
   ],
   "searchWords": ["यूपीआई बनाना", "यूपीआई पिन", "भीम"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "ee4934d5a848"
   }
 }

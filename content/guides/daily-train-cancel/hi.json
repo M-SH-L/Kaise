@@ -32,8 +32,8 @@
   ],
   "searchWords": ["टिकट कैंसल", "ट्रेन रिफ़ंड", "टिकट वापस"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "fdbf6bb9ed9b"
   }
 }

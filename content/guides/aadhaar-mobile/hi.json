@@ -32,8 +32,8 @@
   ],
   "searchWords": ["मोबाइल नंबर बदलना", "आधार में नंबर", "नंबर जोड़ना"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "5c9adafc4328"
   }
 }

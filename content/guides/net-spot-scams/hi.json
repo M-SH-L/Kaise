@@ -34,8 +34,8 @@
   ],
   "searchWords": ["ठगी", "धोखा", "डिजिटल अरेस्ट", "नकली मैसेज"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "8e22cd2d867c"
   }
 }

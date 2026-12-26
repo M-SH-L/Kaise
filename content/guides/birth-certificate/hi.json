@@ -33,8 +33,8 @@
   ],
   "searchWords": ["जन्म प्रमाण पत्र", "बच्चे का जन्म"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "b417a9be4ed1"
   }
 }

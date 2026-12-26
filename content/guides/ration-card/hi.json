@@ -32,8 +32,8 @@
   ],
   "searchWords": ["राशन कार्ड", "अनाज", "राशन ई-केवाईसी"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "9c48e23be328"
   }
 }

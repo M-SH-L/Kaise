@@ -36,8 +36,8 @@
   ],
   "searchWords": ["आयकर रिटर्न", "आईटीआर", "टैक्स रिफ़ंड"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "3c7973ae33eb"
   }
 }

@@ -34,8 +34,8 @@
   ],
   "searchWords": ["डीपफ़ेक", "नकली आवाज़", "नकली वीडियो"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "b36886eb2f00"
   }
 }

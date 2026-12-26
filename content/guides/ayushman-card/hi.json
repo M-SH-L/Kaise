@@ -29,8 +29,8 @@
   ],
   "searchWords": ["आयुष्मान कार्ड", "मुफ़्त इलाज", "गोल्डन कार्ड"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "5559e9209259"
   }
 }

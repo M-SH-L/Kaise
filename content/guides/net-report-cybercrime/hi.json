@@ -38,8 +38,8 @@
   ],
   "searchWords": ["साइबर शिकायत", "नकली प्रोफ़ाइल", "ब्लैकमेल", "हैकिंग"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "48827f08adb1"
   }
 }

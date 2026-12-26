@@ -32,8 +32,8 @@
   ],
   "searchWords": ["खाता खोलना", "जन धन", "ज़ीरो बैलेंस"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "3a4a5abe8d1f"
   }
 }

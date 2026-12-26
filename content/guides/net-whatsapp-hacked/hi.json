@@ -32,8 +32,8 @@
   ],
   "searchWords": ["व्हाट्सएप हैक", "व्हाट्सएप वापस", "व्हाट्सएप चोरी"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "b81444c1cfe2"
   }
 }

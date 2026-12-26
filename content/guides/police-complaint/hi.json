@@ -29,8 +29,8 @@
   ],
   "searchWords": ["एफआईआर", "थाना", "पुलिस शिकायत", "रिपोर्ट"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "908495c4cc4c"
   }
 }

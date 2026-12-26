@@ -34,8 +34,8 @@
   "problems": ["कोई नहीं उठाता? पास के थाने या अस्पताल जाएँ।", "मुफ़्त वकील? {phone:legal-aid} पर कॉल करें।"],
   "searchWords": ["आपातकालीन नंबर", "पुलिस नंबर", "एम्बुलेंस", "हेल्पलाइन"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "33bcbb2bad0f"
   }
 }

@@ -36,8 +36,8 @@
   ],
   "searchWords": ["पैन आधार लिंक", "पैन जोड़ना", "पैन बंद"],
   "translation": {
-    "status": "machine",
-    "reviewers": [],
+    "status": "checked",
+    "reviewers": ["Mishaal", "A. Chandra"],
     "englishVersion": "bbcd0cac63d5"
   }
 }
