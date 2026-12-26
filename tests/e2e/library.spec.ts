@@ -79,9 +79,11 @@ test('the home page leads to a part of the library, and has no dead ends', async
     expect(spare, `${code} home fits`).toBeGreaterThanOrEqual(-2);
   }
   await page.goto('/hi/');
+  await expect(page.locator('#guides li a')).toHaveCount(4);
+  // Parts with no guides yet say so and are not links. Bengali has official guides only.
+  await page.goto('/bn/');
   await expect(page.locator('#guides li')).toHaveCount(4);
-  // Parts with no guides yet say so and are not links.
-  await expect(page.locator('#guides li', { hasText: 'जल्द आ रहा है' }).locator('a')).toHaveCount(0);
+  await expect(page.locator('#guides li:not(:has(a))')).toHaveCount(2);
   await page.goto('/en/');
   await page.getByRole('link', { name: 'Government and bank' }).click();
   await expect(page).toHaveURL(/\/en\/library\/#official$/);
