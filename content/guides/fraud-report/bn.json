@@ -32,12 +32,12 @@
   "problems": [
     "লাইন ব্যস্ত? ফোন করতে থাকুন, ওয়েবসাইটেও অভিযোগ করুন।",
     "30 দিনে ব্যাঙ্ক সাহায্য করেনি? {site:rbi-complaints}-এ অভিযোগ করুন।",
-    "PIN বা OTP বলে ফেলেছেন? তবুও অভিযোগ করুন।"
+    "PIN বা OTP বলে ফেলেছেন? 5 দিনের মধ্যে ব্যাঙ্ক ও {phone:cyber-fraud}-কে জানান। কিছু টাকা ফেরত পেতে পারেন।"
   ],
   "searchWords": ["protarona"],
   "translation": {
     "status": "machine",
     "reviewers": [],
-    "englishVersion": "ba0337cf77d3"
+    "englishVersion": "b14c4e7746a3"
   }
 }

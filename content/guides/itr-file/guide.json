@@ -21,7 +21,7 @@
       "title": "Income Tax Department, page 2",
       "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ",
       "kind": "official",
-      "readOn": "2026-12-25"
+      "readOn": "2027-01-01"
     },
     {
       "title": "Income Tax Department, page 3",
@@ -39,16 +39,22 @@
       "title": "Income Tax Department, page 5",
       "url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
       "kind": "official",
-      "readOn": "2026-12-25"
+      "readOn": "2027-01-01"
     },
     {
       "title": "Income Tax Department, page 6",
       "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/check-refund-status",
       "kind": "official",
       "readOn": "2026-12-25"
+    },
+    {
+      "title": "TaxGuru: returns from 1 January 2027",
+      "url": "https://taxguru.in/income-tax/income-tax-1-january-2027-itr-deadlines-revised-return-fee-fast-ds-tds-compliance.html",
+      "kind": "other",
+      "readOn": "2027-01-01"
     }
   ],
-  "checkedOn": "2026-12-25",
+  "checkedOn": "2027-01-01",
   "recheckDays": 30,
-  "changesOn": "2027-01-01"
+  "changesOn": "2027-04-01"
 }

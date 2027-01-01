@@ -2,8 +2,8 @@
   "title": "File your income tax return",
   "who": "For people who earn above the tax-free limit, or want tax money back.",
   "needs": ["PAN linked with Aadhaar", "Form 16 from your employer", "Bank account details"],
-  "cost": "Free. A late return costs ₹1,000 or ₹5,000.",
-  "time": "You can still file last year’s return until 31 December 2026.",
+  "cost": "Free on time. Correcting a return now costs ₹1,000 or ₹5,000.",
+  "time": "The last date for last year’s return was 31 December 2026.",
   "steps": [
     {
       "text": "Log in at {site:income-tax}."
@@ -31,6 +31,7 @@
   ],
   "problems": [
     "Not verified within 30 days? A late fee may apply.",
+    "Missed the last date? File “ITR-U”. You pay extra tax, and get no refund.",
     "Made a mistake? You can correct the return until 31 March 2027.",
     "Stuck? Call {phone:income-tax}."
   ],
